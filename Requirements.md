@@ -1,0 +1,4 @@
+geeMVC has been built on top of Java 8. The requirements therefore are:
+
+# **Java 8+.**
+# **Java 8+ compatible servlet container.**
