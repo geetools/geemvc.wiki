@@ -4,4 +4,4 @@ geeMVC is a fast lightweight **MVC-framework** written for **Java 8+**. Its main
 
 geeMVC allows you to create webapps quickly, ranging from simple CRUD websites to large dynamic multi tenancy SaaS applications.
 
-Check out our [motivation](https://github.com/commerceboard/geemvc/wiki/Motivation) behind creating geeMVC or jump straight to the ["Getting Started"](https://github.com/commerceboard/geemvc/wiki/Getting-Started) section.
+Check out our [motivation](https://github.com/commerceboard/geemvc/wiki/Motivation-Behind-geeMVC) behind creating geeMVC or jump straight to the ["Getting Started"](https://github.com/commerceboard/geemvc/wiki/Getting-Started) section.
