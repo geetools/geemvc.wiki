@@ -4,4 +4,4 @@ Geemvc is a fast lightweight *MVC-framework* written for *Java 8+*. Its main foc
 
 Geemvc allows you to create webapps quickly, ranging from simple CRUD websites to large dynamic multi tenancy SaaS applications.
 
-Check out our [motivation](https://github.com/commerceboard/geemvc/wiki/Motivation) behind creating Geemvc or jump straight to the [Getting Started section](https://github.com/commerceboard/geemvc/wiki/Motivation).
+Check out our [motivation](https://github.com/commerceboard/geemvc/wiki/Motivation) behind creating Geemvc or jump straight to the ["Getting Started" section](https://github.com/commerceboard/geemvc/wiki/Motivation).
