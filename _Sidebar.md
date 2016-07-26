@@ -30,12 +30,13 @@
     * Redirecting to another URI
       * Flash Variables
     * Streaming Data to the Client (Images, Files etc.)
-  * Working with Interceptors
-    * The Around Interceptor
-    * The Lifecycle Interceptor
+  * i18n
   * Working with Forms
     * Mapping a Form to a Request Handler
     * Using Geemvc Taglibs
     * Displaying Form Errors and Notices.
-  * Creating a Standard Reusable Layout for your Website
+  * Creating a Standard Reusable Layout for your Website  
+  * Working with Interceptors
+    * The Around Interceptor
+    * The Lifecycle Interceptor
   * Customizing Geemvc
