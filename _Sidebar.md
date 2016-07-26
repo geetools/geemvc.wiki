@@ -40,3 +40,11 @@
     * The Around Interceptor
     * The Lifecycle Interceptor
   * Customizing Geemvc
+    * Overriding Geemvc Classes
+    * Implementing your own Reflections Object
+    * Providing a Custom Injector
+    * Providing your own Caching Implementation
+    * Providing your own Logging Implementation
+    * Adding a custom Handler Resolver
+    * Adding a custom Binding Converter
+    * Adding a Handler Method Parameter Annotation
