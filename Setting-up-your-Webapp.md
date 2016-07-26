@@ -1,3 +1,5 @@
-The simplest way to get going is to use Maven for creating your webapp. We will keep it simple for now and start by creating a typical Maven directory structure.
+A good standard way to setup a web-application is to use Maven for building, packaging and resolving dependencies. We will therefore start by creating a simple, typical Maven directory structure.
+
+> If you are new to Maven please have a look at the ["Maven in 5 Minutes"](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) tutorial.
 
 ![Basic Maven webapp directory structure](https://raw.githubusercontent.com/commerceboard/geemvc/master/tutorial/img/webapp_directory_structure.PNG)
