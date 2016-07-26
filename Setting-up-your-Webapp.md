@@ -3,3 +3,8 @@ A good standard way to setup a web-application is to use Maven for building, pac
 > If you are new to Maven please have a look at the ["Maven in 5 Minutes"](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) tutorial.
 
 ![Basic Maven webapp directory structure](https://raw.githubusercontent.com/commerceboard/geemvc/master/tutorial/img/webapp_directory_structure.PNG)
+
+The contents of the web.xml looks like the following:
+
+
+A simple example of the pom.xml could look like this - just copy&paste for now:
