@@ -38,3 +38,4 @@
     * Using Geemvc Taglibs
     * Displaying Form Errors and Notices.
   * Creating a Standard Reusable Layout for your Website
+  * Customizing Geemvc
