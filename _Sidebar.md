@@ -15,4 +15,10 @@
     * @Cookie Annotation
     * @Session Annotation
     * @Header Annotation
-
+  * Binding a Bean to your Handler Method
+    * Automatically populating a JPA Bean
+  * Validating Incoming Parameters
+    * @Check Annotation
+    * javax.validation Annotations (@Size, @NotNull, ...)
+    * Creating a Custom Validator
+    * Handling Validation Errors
