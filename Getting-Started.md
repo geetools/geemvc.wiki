@@ -8,4 +8,4 @@ If you are using Maven you can simply add the latest version of geeMVC to your w
 </dependency>
 ```
 
-If you are not using Maven, you download the [latest release](/commerceboard/geemvc/releases/latest) directly from the "releases" section.
+If you are not using Maven, you can download the [latest release](/commerceboard/geemvc/releases/latest) directly from the "releases" section.
