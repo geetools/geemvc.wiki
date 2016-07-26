@@ -1,5 +1,5 @@
 * User's Guide
-  * Motivation
+  * [Motivation](https://github.com/commerceboard/geemvc/wiki/Motivation-Behind-geeMVC)
   * Requirements
   * Getting Started
     * Setting up your Webapp
