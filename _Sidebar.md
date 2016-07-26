@@ -8,4 +8,11 @@
   * Mapping Requests to your Controller
     * @Controller Annotation
     * @Request Annotation
-      * Advanced Mapping with Scripting Languages 
+    * Advanced Mapping with Scripting Languages
+  * Binding Parameters to your Handler Method
+    * @PathParam Annotation
+    * @Param Annotation
+    * @Cookie Annotation
+    * @Session Annotation
+    * @Header Annotation
+
