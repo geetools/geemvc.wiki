@@ -47,4 +47,8 @@
     * Providing your own Logging Implementation
     * Adding a custom Handler Resolver
     * Adding a custom Binding Converter
-    * Adding a Handler Method Parameter Annotation
+    * Adding your own Parameter Annotation
+    * Adding your own Validation Annotation
+    * Providing a custom View Adapter
+    * Implementing your own Script Evaluator
+    
