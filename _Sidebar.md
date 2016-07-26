@@ -24,10 +24,12 @@
     * javax.validation Annotations (@Size, @NotNull, ...)
     * Creating a Custom Validator
     * Handling Validation Errors
-  * Forwarding to a View
+  * Sending a Response to the Client
+    * Forwarding to a View
     * Binding Parameters to a View Object
-  * Redirecting to a View
-    * Flash Variables
+    * Redirecting to another URI
+      * Flash Variables
+    * Streaming Data to the Client (Images, Files etc.)
   * Working with Interceptors
     * The Around Interceptor
     * The Lifecycle Interceptor
