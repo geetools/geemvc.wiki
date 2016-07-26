@@ -1,7 +1,7 @@
 * User's Guide
   * [Motivation](https://github.com/commerceboard/geemvc/wiki/Motivation-Behind-geeMVC)
   * [Requirements](https://github.com/commerceboard/geemvc/wiki/Requirements)
-  * Getting Started
+  * [Getting Started](https://github.com/commerceboard/geemvc/wiki/Getting-Started)
     * Setting up your Webapp
     * Your first Controller
     * Your first Handler Method
