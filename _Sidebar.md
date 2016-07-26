@@ -15,6 +15,7 @@
     * @Cookie Annotation
     * @Session Annotation
     * @Header Annotation
+    * Binding Geemvc Context Objects (Request, Response, ...)
   * Binding a Bean to your Handler Method
     * Automatically populating a JPA Bean
   * Validating Incoming Parameters
@@ -22,3 +23,8 @@
     * javax.validation Annotations (@Size, @NotNull, ...)
     * Creating a Custom Validator
     * Handling Validation Errors
+  * Working with Interceptors
+    * The Around Interceptor
+    * The Lifecycle Interceptor
+  * Using JSR-311 javax.ws Annotations
+  * 
