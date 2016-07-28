@@ -40,4 +40,6 @@ This is simply because we told geeMVC so when setting up our servlet in the web.
 ```
 
 ***
+Now that we have created our first method handler and JSP page it is time to build the code and start our webserver.
+
 Want to find out more about JSP pages? [Then check this out](http://www.journaldev.com/2021/jsp-example-tutorial-for-beginners#jsp-overview).
