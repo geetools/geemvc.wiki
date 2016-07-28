@@ -1,6 +1,6 @@
 * User's Guide
   * [Motivation](https://github.com/commerceboard/geemvc/wiki/Motivation-Behind-geeMVC)
-  * [Requirements](https://github.com/commerceboard/geemvc/wiki/Requirements)
+  * [Prerequisites](https://github.com/commerceboard/geemvc/wiki/Prerequisites)
   * [Getting Started](https://github.com/commerceboard/geemvc/wiki/Getting-Started)
     * [Setting up your Webapp](https://github.com/commerceboard/geemvc/wiki/Setting-up-your-Webapp)
     * [Your first Controller](https://github.com/commerceboard/geemvc/wiki/Your-first-Controller)
