@@ -53,4 +53,4 @@
     * Providing a custom View Adapter
     * Implementing your own Script Evaluator
   * Working with Eclipse
-    * Converting your Project into a Maven Project
+    * [Converting your Project into a Maven Project](https://github.com/commerceboard/geemvc/wiki/Converting-your-Project-into-a-Maven-Project)
