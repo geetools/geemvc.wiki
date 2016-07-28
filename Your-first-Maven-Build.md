@@ -15,5 +15,5 @@ Now go to your browser and enter the URL: _http://localhost:8080/hello/world_.
 
 You should now see our hello-world website in action!
 
-![Hello World!](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/geemvc-helloworld-success.png)
+![Hello World!](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/geemvc-helloworld-success.PNG)
 
