@@ -1,8 +1,8 @@
 For the purpose of this wiki we will be setting up a simple hello-world project and then adding new bits and pieces in subsequent sections. By the end of the tutorial we should have a small, simple CRUD application and hopefully you will have learnt how easy it is to use geeMVC.
 
-A good standard way to set up a web-application is to use Maven for building, packaging and resolving dependencies. We will therefore start by creating a simple, typical Maven directory structure.
+> If you have not set up the JDK or Maven yet, please follow the instructions on the [prerequisites](https://github.com/commerceboard/geemvc/wiki/Prerequisites) page before starting with this guide.
 
-> If you are new to Maven please have a look at the ["Maven in 5 Minutes"](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) tutorial first. Alternatively, if you are not using maven, make sure that you have downloaded the latest geeMVC-jar and copied it to your WEB-INF/lib folder.
+A good standard way to set up a web-application is to use Maven for building, packaging and resolving dependencies. We will therefore start by creating a simple, typical Maven directory structure.
 
 ![Basic Maven webapp directory structure](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/webapp_directory_structure.PNG)
 
