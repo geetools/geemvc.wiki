@@ -6,6 +6,8 @@ A good standard way to set up a web-application is to use Maven for building, pa
 
 ![Basic Maven webapp directory structure](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/webapp_directory_structure.PNG)
 
+In order to have a more simplistic view of the directory structure we created a normal none-java project here. Before moving on, it is highly recommended to [convert the project into a Maven-Java one](https://github.com/commerceboard/geemvc/wiki/Converting-your-Project-into-a-Maven-Project).
+
 Below you will find the 2 only files currently existing in the project. Just copy&paste them for now and add them to the locations shown in the screenshot above.
 
 _**pom.xml**_:
