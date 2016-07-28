@@ -6,7 +6,9 @@ A good standard way to set up a web-application is to use Maven for building, pa
 
 ![Basic Maven webapp directory structure](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/webapp_directory_structure.PNG)
 
-The contents of the pom.xml looks like the following:
+Below you will find the 2 only files currently existing in the project. Just copy&paste them for now and add them to the locations shown in the screenshot above.
+
+_**pom.xml**_:
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -64,7 +66,7 @@ The contents of the pom.xml looks like the following:
 </project>
 ```
 
-A simple example of the web.xml looks like this:
+_**web.xml**_:
 
 ```xml
 <web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -125,5 +127,3 @@ A simple example of the web.xml looks like this:
 
 </web-app>
 ```
-
-Just copy&paste both files for now and add them to the new hello-world project.
