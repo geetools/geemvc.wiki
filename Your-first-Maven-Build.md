@@ -3,7 +3,8 @@ We have finally reached the stage where we can build our web-application and sta
 Lets start by opening up a command-prompt and then entering the following commands:
 
 1. mvn --version (If the command cannot be found re-visit [Maven in 5 Minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html))
-2. mvn mvn jetty:run
+2. cd path/to/project-directory
+3. mvn jetty:run
 
 Whether you are using windows or linux, the output should look something like this:
 
