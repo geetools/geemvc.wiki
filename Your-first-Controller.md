@@ -1,2 +1,22 @@
 A controller is a class containing handler methods that are mapped to specific requests. A handler-method is basically a simple none-static method within a controller that runs arbitrary code. What makes the method special is that you do not have to call it manually or programmatically yourself, but instead it is mapped to a request URL. For example: in our hello-world webapp we tell geeMVC that when someone enters the URL _http://localhost:8080/hello/world_ into their browser, we want our handler method _sayHello()_ to be executed. geeMVC takes care of this for you.
 
+Now lets dive straight into a concrete example. Check out the code:
+
+**HelloWorld.java**
+
+```java
+package com.example;
+
+import com.geemvc.annotation.Controller;
+import com.geemvc.annotation.Request;
+
+@Controller
+public class HelloWorld {
+	
+	@Request("/hello/world")
+	public String sayHello() {
+		return "forward: hello-world";
+	}
+}
+```
+
