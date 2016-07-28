@@ -1,10 +1,129 @@
-A good standard way to setup a web-application is to use Maven for building, packaging and resolving dependencies. We will therefore start by creating a simple, typical Maven directory structure.
+For the purpose of this wiki we will be setting up a simple hello-world project and then adding new bits and pieces in subsequent sections. By the end of the tutorial we should have a small, simple CRUD application and hopefully you will have learnt how easy it is to use geeMVC.
+
+A good standard way to set up a web-application is to use Maven for building, packaging and resolving dependencies. We will therefore start by creating a simple, typical Maven directory structure.
 
 > If you are new to Maven please have a look at the ["Maven in 5 Minutes"](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html) tutorial first. Alternatively, if you are not using maven, make sure that you have downloaded the latest geeMVC-jar and copied it to your WEB-INF/lib folder.
 
 ![Basic Maven webapp directory structure](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/webapp_directory_structure.PNG)
 
-The contents of the web.xml looks like the following:
+The contents of the pom.xml looks like the following:
 
+```xml
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+	<modelVersion>4.0.0</modelVersion>
 
-A simple example of the pom.xml could look like this - just copy&paste for now:
+	<name>geeMVC Example Webapp</name>
+	<groupId>com.geemvc.example</groupId>
+	<artifactId>hello-world-webapp</artifactId>
+	<version>1.0-SNAPSHOT</version>
+	<packaging>war</packaging>
+
+	<dependencies>
+		<!-- geeMVC Framework -->
+		<dependency>
+			<groupId>com.geetools.geemvc</groupId>
+			<artifactId>geemvc</artifactId>
+			<version>0.9.1-beta4</version>
+		</dependency>
+		<dependency>
+			<groupId>javax.servlet</groupId>
+			<artifactId>javax.servlet-api</artifactId>
+			<version>3.1.0</version>
+			<scope>provided</scope>
+		</dependency>
+		<dependency>
+			<groupId>javax.servlet</groupId>
+			<artifactId>jstl</artifactId>
+			<version>1.2</version>
+		</dependency>
+	</dependencies>
+
+	<!-- 
+		Embedded Jetty Webserver. This will allow us to test our 
+		hello-world application without having to install a webserver first.
+		
+		In order to start Jetty, simply execute "mvn jetty:run" on the command-line.
+		Then open up http://localhost:8080/hello/world in your browser.
+	-->
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.eclipse.jetty</groupId>
+				<artifactId>jetty-maven-plugin</artifactId>
+				<version>9.3.9.v20160517</version>
+				<configuration>
+					<scanIntervalSeconds>10</scanIntervalSeconds>
+					<webAppConfig>
+						<contextPath>/</contextPath>
+					</webAppConfig>
+				</configuration>
+			</plugin>
+		</plugins>
+	</build>
+</project>
+```
+
+A simple example of the web.xml looks like this:
+
+```xml
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+		 http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+	version="3.1">
+
+	<display-name>Hello World</display-name>
+	<description>
+      geeMVC hello-world example webapp.
+    </description>
+
+	<servlet-mapping>
+		<!-- Let the container handle favicons. -->
+		<servlet-name>default</servlet-name>
+		<url-pattern>*.ico</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<!-- The main entry point to geeMVC. -->
+		<servlet-name>geeMVC-Servlet</servlet-name>
+		<servlet-class>com.geemvc.DispatcherServlet</servlet-class>
+		<!-- Tell geeMVC in which folder JSPs or templates reside, relative to 
+			the WEB-INF directory. -->
+		<init-param>
+			<param-name>view-prefix</param-name>
+			<param-value>/jsp/pages</param-value>
+		</init-param>
+		<!-- Specifies the ending of JSP or template files. -->
+		<init-param>
+			<param-name>view-suffix</param-name>
+			<param-value>.jsp</param-value>
+		</init-param>
+		<!-- Which locales are supported? Used to filter the incoming browser locales. -->
+		<init-param>
+			<param-name>supported-locales</param-name>
+			<param-value>en, de</param-value>
+		</init-param>
+		<!-- Standard character encoding. Usually you should not need to change 
+			this. -->
+		<init-param>
+			<param-name>default-character-encoding</param-name>
+			<param-value>UTF-8</param-value>
+		</init-param>
+		<!-- What is the default content-type we send back to the client. Usually 
+			you should not need to change this. -->
+		<init-param>
+			<param-name>default-content-type</param-name>
+			<param-value>text/html</param-value>
+		</init-param>
+	</servlet>
+
+	<!-- Map the geeMVC servlet to '/'. -->
+	<servlet-mapping>
+		<servlet-name>geeMVC-Servlet</servlet-name>
+		<url-pattern>/</url-pattern>
+	</servlet-mapping>
+
+</web-app>
+```
+
+Just copy&paste both files for now and add them to the new hello-world project.
