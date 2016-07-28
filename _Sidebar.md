@@ -54,3 +54,4 @@
     * Implementing your own Script Evaluator
   * Working with Eclipse
     * [Converting your Project into a Maven Project](https://github.com/commerceboard/geemvc/wiki/Converting-your-Project-into-a-Maven-Project)
+    * [Creating a Class](https://github.com/commerceboard/geemvc/wiki/Creating-a-new-Class-in-Eclipse)
