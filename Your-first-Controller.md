@@ -29,3 +29,7 @@ In your Java-IDE it should look something like this:
 We have simply created a new java class, annotated it with _@Controller_ and implemented our first handler method _sayHello()_. So that geeMVC knows when to call this method, we have also annotated it with _@Request_ and mapped it to the URI "/hello/world".
 
 If you are new to eclipse and do not know how to create a class, [have a look here](https://github.com/commerceboard/geemvc/wiki/Creating-a-new-Class-in-Eclipse).
+
+***
+
+Now that we have created our first controller, lets tell geeMVC what to send back to the user. For that take a look at the next step [Your first JSP Page](https://github.com/commerceboard/geemvc/wiki/Your-first-JSP-Page).
