@@ -6,4 +6,6 @@
 
 ![Enter Package and Name of your Class in Eclipse](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/eclipse-new-controller-class-2.PNG)
 
-**> Back to [Your first Controller](https://github.com/commerceboard/geemvc/wiki/Your-first-Controller).**
+***
+
+**Back to [Your first Controller](https://github.com/commerceboard/geemvc/wiki/Your-first-Controller).**
