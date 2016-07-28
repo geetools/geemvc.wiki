@@ -13,6 +13,7 @@ Lets continue with a concrete example by creating a JSP page:
 In your Java-IDE it should look something like this:
 ![JSP Page](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/jsp-page.png)
 
+> "Hang on" you say, "how does geeMVC know which file to load when we have only specified 'forward: hello-world'" and not 'forward: hello-world**.jsp**'?
 
 ***
 Want to find out more about JSP pages? [Then check this out](http://www.journaldev.com/2021/jsp-example-tutorial-for-beginners#jsp-overview).
