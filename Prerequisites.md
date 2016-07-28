@@ -1,4 +1,4 @@
-geeMVC has been built on top of Java 8. The prerequisites therefore are:
+geeMVC has been built on top of Java 8. You will therefore need:
 
 * **Java 8+.**
 * **Java 8+ compatible servlet container.** (included in the maven-pom for the tutorial)
