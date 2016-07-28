@@ -3,6 +3,7 @@ geeMVC has been built on top of Java 8. You will therefore need:
 * **Java 8+.**
 * **Java 8+ compatible servlet container.** (included in the maven-pom for the tutorial)
 * **Apache Maven version 3.1 or greater**
+* **Recommended: A Java-Editor, like [Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/marsr).**
 
 ## Before we begin
 
