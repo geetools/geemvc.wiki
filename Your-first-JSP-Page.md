@@ -15,7 +15,7 @@ In your Java-IDE it should look something like this:
 
 > "Hang on" you say, "how does geeMVC know which file to load when we have only specified 'forward: hello-world'" and not 'forward: hello-world**.jsp**'?
 
-This is simply because we told geeMVC so when setting up our servlet in the web.xml:
+This is simply because we told geeMVC so when setting up our servlet in the web.xml, as shown in [Setting up your Webapp](https://github.com/commerceboard/geemvc/wiki/Setting-up-your-Webapp):
 
 ```xml
 <servlet>
