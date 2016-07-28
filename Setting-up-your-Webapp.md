@@ -127,3 +127,6 @@ _**web.xml**_:
 
 </web-app>
 ```
+
+Now that we have successfully created our project directory structure, lets move on to [creating our first controller](https://github.com/commerceboard/geemvc/wiki/Your-first-Controller).
+
