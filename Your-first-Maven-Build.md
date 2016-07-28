@@ -18,3 +18,6 @@ You should now see our hello-world website in action!
 
 ![Hello World!](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/geemvc-helloworld-success.PNG)
 
+***
+
+Well done! You have completed the _Getting Started_ guide. If you want to learn more about mapping requests to controllers, [read the next section](https://github.com/commerceboard/geemvc/wiki/Mapping-Requests-to-your-Controller).
