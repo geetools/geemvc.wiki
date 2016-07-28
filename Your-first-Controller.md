@@ -2,7 +2,7 @@
 
 A geeMVC controller is a class containing handler methods that are mapped to specific requests. A handler-method is basically a simple none-static method within a controller that runs arbitrary code. What makes the method special is that you do not have to call it manually or programmatically yourself, but instead it is mapped to a request URL. For example: in our hello-world webapp we tell geeMVC that when someone enters the URL _http://localhost:8080/hello/world_ into their browser, we want our handler method _sayHello()_ to be executed. geeMVC takes care of this for you.
 
-Normally of course you do not simply say "hello". A typical use-case would be to retrieve data from the database and show some information to the user, or to save the data that was sent from a HTML form to a database.
+Normally of course you would not simply say "hello". A typical use-case would be to retrieve data from the database and show some information to the user, or to save the data that was sent from a HTML form to a database.
 
 Now lets dive straight into a concrete example. Check out the code:
 
