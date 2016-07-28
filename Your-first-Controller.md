@@ -33,8 +33,8 @@ In this example our method-handler is returning a string, which tells geeMVC two
 1. Please "forward" the request to my view.
 2. Please take the user to my JSP page "hello-world.jsp" (more on that in the next section).
 
-If you are new to eclipse and do not know how to create a class, [have a look here](https://github.com/commerceboard/geemvc/wiki/Creating-a-new-Class-in-Eclipse).
-
 ***
 
 Now that we have created our first controller, lets tell geeMVC what to send back to the user. For that take a look at the next step [Your first JSP Page](https://github.com/commerceboard/geemvc/wiki/Your-first-JSP-Page).
+
+If you are new to eclipse and do not know how to create a class, [have a look here](https://github.com/commerceboard/geemvc/wiki/Creating-a-new-Class-in-Eclipse).
