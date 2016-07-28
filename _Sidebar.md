@@ -3,9 +3,9 @@
   * [Requirements](https://github.com/commerceboard/geemvc/wiki/Requirements)
   * [Getting Started](https://github.com/commerceboard/geemvc/wiki/Getting-Started)
     * [Setting up your Webapp](https://github.com/commerceboard/geemvc/wiki/Setting-up-your-Webapp)
-    * Your first Controller
-    * Your first Handler Method
-    * Your first JSP Page
+    * [Your first Controller](https://github.com/commerceboard/geemvc/wiki/Your-first-Controller)
+    * [Your first Handler Method](https://github.com/commerceboard/geemvc/wiki/Your-first-Handler-Method)
+    * [Your first JSP Page](https://github.com/commerceboard/geemvc/wiki/Your-first-JSP-Page)
   * Mapping Requests to your Controller
     * @Controller Annotation
     * @Request Annotation
