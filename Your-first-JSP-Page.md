@@ -15,5 +15,29 @@ In your Java-IDE it should look something like this:
 
 > "Hang on" you say, "how does geeMVC know which file to load when we have only specified 'forward: hello-world'" and not 'forward: hello-world**.jsp**'?
 
+This is simply because we told geeMVC so when setting up our servlet in the web.xml:
+
+```xml
+<servlet>
+        <!-- The main entry point to geeMVC. -->
+        <servlet-name>geeMVC-Servlet</servlet-name>
+        <servlet-class>com.geemvc.DispatcherServlet</servlet-class>
+        <!-- Tell geeMVC in which folder JSPs or templates reside, relative to 
+            the WEB-INF directory. -->
+        <init-param>
+            <param-name>view-prefix</param-name>
+            <param-value>/jsp/pages</param-value>
+        </init-param>
+        <!-- Specifies the ending of JSP or template files. -->
+        <init-param>
+            <param-name>view-suffix</param-name>
+            <param-value>.jsp</param-value>
+        </init-param>
+
+        <!-- [ ... ] -->
+
+<servlet>
+```
+
 ***
 Want to find out more about JSP pages? [Then check this out](http://www.journaldev.com/2021/jsp-example-tutorial-for-beginners#jsp-overview).
