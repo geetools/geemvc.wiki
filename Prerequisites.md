@@ -6,7 +6,7 @@ geeMVC has been built on top of Java 8. You will therefore need:
 
 ## Before we begin
 
-Before you move on to the [Getting Started](https://github.com/commerceboard/geemvc/wiki/Getting-Started) guide you must have a working JDK and Maven installation. If you have not, follow these steps:
+Before you move on to the [Getting Started](https://github.com/commerceboard/geemvc/wiki/Getting-Started) guide you must have a working JDK and Maven installation. If you have not yet, follow these steps:
 
 1. Download and install the **[Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)**.
 2. Download and install the **[Maven](https://maven.apache.org/download.cgi)**.
