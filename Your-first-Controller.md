@@ -20,3 +20,6 @@ public class HelloWorld {
 }
 ```
 
+In your Java-IDE it should look something like this:
+
+![HelloWorld.java](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/geemvc-hello-world-controller.PNG)
