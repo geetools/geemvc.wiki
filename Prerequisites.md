@@ -1,7 +1,12 @@
 geeMVC has been built on top of Java 8. The prerequisites therefore are:
 
 * **Java 8+.**
-* **Java 8+ compatible servlet container.**
+* **Java 8+ compatible servlet container.** (included in the maven-pom for the tutorial)
 * **Recommended: Apache Maven version 3.1 or greater**
 
 ## Before we begin
+
+Before you move on to the [Getting Started](https://github.com/commerceboard/geemvc/wiki/Getting-Started) guide you must have a working JDK and Maven installation. If you have not, follow these steps:
+
+1. Download and install the **[Java SDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)**.
+2. Download and install the **[Maven](https://maven.apache.org/download.cgi)**.
