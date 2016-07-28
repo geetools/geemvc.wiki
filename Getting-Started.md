@@ -1,4 +1,4 @@
-If you are an experienced Java webapp developer and just want to quickly paste the dependency into your POM, then use the following configuration-snippet.
+If you are an experienced Java webapp developer and just want to quickly paste the dependency into your POM, use the following configuration-snippet.
 
 ```xml
 <dependency>
