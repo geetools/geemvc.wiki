@@ -8,3 +8,12 @@ Lets start by opening up a command-prompt and then entering the following comman
 Whether you are using windows or linux, the output should look something like this:
 
 ![mvn jetty:run](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/maven_jetty_run.png)
+
+The final line of the output should say `[INFO] Started Jetty Server`.
+
+Now go to your browser and enter the URL: _http://localhost:8080/hello/world_.
+
+You should now see our hello-world website in action!
+
+![Hello World!](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/geemvc-helloworld-success.png)
+
