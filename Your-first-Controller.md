@@ -25,3 +25,7 @@ public class HelloWorld {
 In your Java-IDE it should look something like this:
 
 ![HelloWorld.java](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/geemvc-hello-world-controller.PNG)
+
+We have simply created a new java class, annotated it with _@Controller_ and implemented our first handler method _sayHello()_. So that geeMVC knows when to call this method, we have also annotated it with _@Request_ and mapped it to the URI "/hello/world".
+
+If you are new to eclipse and do not know how to create a class, [have a look here](https://github.com/commerceboard/geemvc/wiki/Creating-a-new-Class-in-Eclipse).
