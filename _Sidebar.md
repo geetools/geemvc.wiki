@@ -8,7 +8,7 @@
     * [Your first Maven Build](https://github.com/commerceboard/geemvc/wiki/Your-first-Maven-Build)
   * [Mapping Requests to your Controller](https://github.com/commerceboard/geemvc/wiki/Mapping-Requests-to-your-Controller)
     * [@Controller Annotation](https://github.com/commerceboard/geemvc/wiki/The-Controller-Annotation)
-    * @Request Annotation
+    * [@Request Annotation](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation)
     * Advanced Mapping with Scripting Languages
     * Using JSR-311 javax.ws Annotations
   * Binding Parameters to your Handler Method
