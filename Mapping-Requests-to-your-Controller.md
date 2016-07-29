@@ -1,4 +1,4 @@
-In this section you will learn how to map different types of request URIs to your request handlers. Whether you are dealing with RESTful type URIs, dynamic URIs with parameters or plain URIs, geeMVC can deal with all these cases. And if you need some very special routing you can even use Javascript, Groovy or MVEL to dynamically map your request handler.
+In this section you will learn how to map different types of request URIs to your request handlers. Whether you are dealing with RESTful type URIs, dynamic URIs with parameters or plain URIs, geeMVC can deal with all these cases. And if you need some very special routing you can even use Javascript, Groovy or MVEL to dynamically map your request handler. Later on we will also show you how to map your request handler depending on cookie, header, http-method or the content-type (application/json, application/xml, ...).
 
 Here are some URI examples that geeMVC can handle:
 
