@@ -7,7 +7,7 @@
     * [Your first JSP Page](https://github.com/commerceboard/geemvc/wiki/Your-first-JSP-Page)
     * [Your first Maven Build](https://github.com/commerceboard/geemvc/wiki/Your-first-Maven-Build)
   * [Mapping Requests to your Controller](https://github.com/commerceboard/geemvc/wiki/Mapping-Requests-to-your-Controller)
-    * @Controller Annotation
+    * [@Controller Annotation](https://github.com/commerceboard/geemvc/wiki/The-Controller-Annotation)
     * @Request Annotation
     * Advanced Mapping with Scripting Languages
     * Using JSR-311 javax.ws Annotations
