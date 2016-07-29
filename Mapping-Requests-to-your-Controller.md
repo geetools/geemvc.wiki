@@ -13,7 +13,7 @@ Here are some URI examples that geeMVC can handle:
 ```
 
 **URIs with Parameters**
-`
+```text
 /product/view?productId=12345
 /product/view/12345
 /delete-product/?id=12345
@@ -21,14 +21,14 @@ Here are some URI examples that geeMVC can handle:
 /category/view/12345?sortBy=name
 /category/view/12345?sortBy=name&page=3
 /category/view/12345/3?sortBy=name
-`
+```
 
 **RESTful type URIs**
-`
+```text
 GET /api/v1/products
 GET /api/v1/products?offset=40&limit=20
 GET /api/v1/products/12345
 POST /api/v1/products/12345
 PUT /api/v1/products/12345
 DELETE /api/v1/products/12345
-`
+```
