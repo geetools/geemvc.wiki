@@ -13,7 +13,7 @@ Lets continue with a concrete example by creating a JSP page:
 In your Java-IDE it should look something like this:
 ![JSP Page](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/jsp-page.png)
 
-> "Hang on" you say, "how does geeMVC know which file to load when we have only specified 'forward: hello-world'" and not 'forward: hello-world**.jsp**'?
+> "Hang on" you say, "how does geeMVC know which file to load when we have only specified 'forward: hello-world' and not 'forward: hello-world**.jsp**'?"
 
 This is simply because we told geeMVC so when setting up our servlet in the web.xml, as shown in [Setting up your Webapp](https://github.com/commerceboard/geemvc/wiki/Setting-up-your-Webapp):
 
