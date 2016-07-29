@@ -4,13 +4,13 @@ Here are some URI examples that geeMVC can handle:
 
 **Plain URIs**
 
-`
+```text
 /hello/world
 /hello-world.html
 /home
 /index.html
 /some/plain/uri
-`
+```
 
 **URIs with Parameters**
 `
