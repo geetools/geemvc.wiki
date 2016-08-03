@@ -68,6 +68,41 @@ public class ProductController {
 }
 ```
 
+**Using Wildcards in your Request Mapping**
+
+geeMVC allows you to use ant-like wildcard mapping for your paths. This enables you to create a single controller that matches various URIs where only a small portion is different. For example:
+
+`/*/b/c` and `/a/*/c` and `/a/b/*` would all match the URI `/a/b/c`.
+
+A single wildcard will not match a slash. For example `/a/*/d` would not match `/a/b/c/d`. For that you need the double-wildcard, like this:
+
+`/a/**/d` _would_ match `/a/b/c/d`.
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Maps to /products/view
+    @Request("view")
+    public String view() {
+        return "view";
+    }
+
+    // Maps to /products/list
+    @Request("list")
+    public String list() {
+        return "list";
+    }
+
+    // Maps to /products/delete
+    @Request("delete")
+    public String delete() {
+        return "delete";
+    }
+}
+```
+
 **Specifying the HTTP Method**
 
 Sometimes you may want to allow only specific HTTP methods or you are building a RESTful application where the paths can be the same and only the HTTP methods are different. This can be done by simply indicating the supported HTTP methods in the @Request annotation.
