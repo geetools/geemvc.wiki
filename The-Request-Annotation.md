@@ -67,3 +67,32 @@ public class ProductController {
     }
 }
 ```
+
+**Specifying the HTTP Method**
+
+Sometimes you may want to allow only specific HTTP methods or you are building a RESTful application where the paths can be the same and only the HTTP method is different. This can be done by simply indicating the supported HTTP methods in the @Request annotation.
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Maps to /products/view
+    @Request(path = "view", method = HttpMethod.GET)
+    public String view() {
+        return "view";
+    }
+
+    // Maps to /products/list
+    @Request(path = "list", method = HttpMethod.GET)
+    public String list() {
+        return "list";
+    }
+
+    // Maps to /products/delete
+    @Request(path = "delete", method = HttpMethod.POST)
+    public String delete() {
+        return "delete";
+    }
+}
+```
