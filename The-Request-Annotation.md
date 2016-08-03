@@ -83,20 +83,20 @@ A single wildcard will not match a slash. For example `/a/*/d` would not match `
 @Request("/products")
 public class ProductController {
 
-    // Maps to /products/view
-    @Request("view")
+    // Maps to /products/view/this
+    @Request("/**")
     public String view() {
         return "view";
     }
 
-    // Maps to /products/list
-    @Request("list")
+    // Maps to /products/list-products/p1
+    @Request("list*/*")
     public String list() {
         return "list";
     }
 
-    // Maps to /products/delete
-    @Request("delete")
+    // Maps to /products/12345/delete
+    @Request("/*/delete")
     public String delete() {
         return "delete";
     }
@@ -112,20 +112,20 @@ Sometimes you may want to allow only specific HTTP methods or you are building a
 @Request("/products")
 public class ProductController {
 
-    // Maps to /products/view/this
-    @Request("/**")
+    // Maps to GET /products/view
+    @Request(path = "view", method = HttpMethod.GET)
     public String view() {
         return "view";
     }
 
-    // Maps to /products/list-products/p1
-    @Request("list*/*")
+    // Maps to GET /products/list
+    @Request(path = "list", method = HttpMethod.GET)
     public String list() {
         return "list";
     }
 
-    // Maps to /products/12345/delete
-    @Request("/*/delete")
+    // Maps to POST /products/delete
+    @Request(path = "delete", method = HttpMethod.POST)
     public String delete() {
         return "delete";
     }
