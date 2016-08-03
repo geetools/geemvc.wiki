@@ -26,6 +26,7 @@ onError | String | N | Tells geeMVC to which view to forward to in case of a val
 @Controller
 @Request("/home")
 public class HomeController {
+
     @Request
     public void view() {
 
