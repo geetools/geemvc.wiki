@@ -39,7 +39,7 @@ public class HomeController {
 
 **Mapping the Request on the Controller and Method**
 
-Often it makes sense to group request handlers together into a single controller. Examples for this could be typical CRUD (create-update-delete) scenarios or where you have few related functionalities like list and view products.
+Often it makes sense to group request handlers together into a single controller. Examples for this would be typical CRUD (create-update-delete) scenarios or where you have few related functionalities like list and view products.
 
 Obviously in the example below you would normally pass some identification parameter in order to view or delete the right product. We'll be dealing with parameters in the next section.
 
