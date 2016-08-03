@@ -103,6 +103,35 @@ public class ProductController {
 }
 ```
 
+**Using Regular Expressions in your Request Mapping**
+
+If the wildcard path mapping does not solve your problem you can also use regular expressions. Paths containing a regular expression must begin with the caret character so that geeMVC knows that it is a pattern. For example:
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Maps to /products/view/12345
+    @Request("^/view/[0-9]+")
+    public String view() {
+        return "view";
+    }
+
+    // Maps to /products/list-products/p1
+    @Request("^/list.*/p[0-9]{1}$")
+    public String list() {
+        return "list";
+    }
+
+    // Maps to /products/12345/123/delete
+    @Request("^/[\\d]+/[\\d]+/delete")
+    public String delete() {
+        return "delete";
+    }
+}
+```
+
 **Specifying the HTTP Method**
 
 Sometimes you may want to allow only specific HTTP methods or you are building a RESTful application where the paths can be the same and only the HTTP methods are different. This can be done by simply indicating the supported HTTP methods in the @Request annotation.
