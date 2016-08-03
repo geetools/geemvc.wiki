@@ -20,7 +20,8 @@ onError | String | N | Tells geeMVC to which view to forward to in case of a val
 
 ### Examples
 
-### Mapping the Request on the Controller
+**Mapping the Request on the Controller**
+
 ```java
 @Controller
 @Request("/home")
