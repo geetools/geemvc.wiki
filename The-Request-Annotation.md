@@ -22,7 +22,7 @@ onError | String | N | Tells geeMVC to which view to forward to in case of a val
 
 **Mapping the Request on the Controller**
 
-In this example we create a very simple handler that simply processes "/home". For that we only need to specify a path on the class-level and then tell geeMVC which method is able to process the request.
+In this example we create a very simple handler that simply processes "/home". For that we only need to specify a path on the class-level and then tell geeMVC which method is able to handle the request.
 
 ```java
 @Controller
