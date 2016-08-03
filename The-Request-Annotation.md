@@ -160,3 +160,38 @@ public class ProductController {
     }
 }
 ```
+
+**Specifying a Request Header**
+
+geeMVC also lets you specify a header value in your request mapping. You may want a specific handler method to be called only when a certain header is set. Here is how:
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Plain text match and regex matching.
+    @Request(path = "view", headers = {"Accept=application/json", "version=^\\d+"})
+    public String view() {
+        return "view";
+    }
+
+    // JavaScript matching.
+    @Request(path = "view", headers = "js: version >= 2")
+    public String view() {
+        return "view";
+    }
+
+    // Groovy matching.
+    @Request(path = "view", headers = "groovy: (version as int) >= 2")
+    public String view() {
+        return "view";
+    }
+
+    // MVEL matching.
+    @Request(path = "view", headers = {"mvel: version >= 2"})
+    public String view() {
+        return "view";
+    }
+}
+```
