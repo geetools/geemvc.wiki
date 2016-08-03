@@ -1,6 +1,6 @@
 With the [@Controller annotation](https://github.com/commerceboard/geemvc/wiki/The-Controller-Annotation) we told geeMVC that our bean can handle an incoming request. Now we need to inform the framework _when_ the controller is reponsible - i.e. for which URI - and which method to call that can handle the incoming request.
 
-**The @Request Annotation**
+### The @Request Annotation
 
 Element | Type | Required | Description
 --- | --- | --- | ---
@@ -18,5 +18,6 @@ produces | String[] | N | Indicates which content-type is sent to the client.
 priority | int | N | If two mappings are so similar that geeMVC cannot decide which one to use, you can specify a priority. geeMVC will use the one with the highest priority.
 onError | String | N | Tells geeMVC to which view to forward to in case of a validation error. If not specified, geeMVC will call the handler method, whether there is an error or not.
 
+### Examples
 
 
