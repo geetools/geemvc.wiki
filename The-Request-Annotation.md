@@ -29,6 +29,7 @@ In this example we create a very simple handler that simply processes "/home". F
 @Request("/home")
 public class HomeController {
 
+    // Maps to /home
     @Request
     public void view() {
 
