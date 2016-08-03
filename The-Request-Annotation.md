@@ -112,20 +112,20 @@ Sometimes you may want to allow only specific HTTP methods or you are building a
 @Request("/products")
 public class ProductController {
 
-    // Maps to GET /products/view
-    @Request(path = "view", method = HttpMethod.GET)
+    // Maps to /products/view/this
+    @Request("/**")
     public String view() {
         return "view";
     }
 
-    // Maps to GET /products/list
-    @Request(path = "list", method = HttpMethod.GET)
+    // Maps to /products/list-products/p1
+    @Request("list*/*")
     public String list() {
         return "list";
     }
 
-    // Maps to POST /products/delete
-    @Request(path = "delete", method = HttpMethod.POST)
+    // Maps to /products/12345/delete
+    @Request("/*/delete")
     public String delete() {
         return "delete";
     }
