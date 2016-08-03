@@ -21,6 +21,7 @@ onError | String | N | Tells geeMVC to which view to forward to in case of a val
 ### Examples
 
 **Mapping the Request on the Controller**
+In this example we create a very simple handler that simply processes "/home". For that we only need to specify a path on the class-level and then tell geeMVC which method is able to process the request.
 
 ```java
 @Controller
@@ -30,6 +31,31 @@ public class HomeController {
     @Request
     public void view() {
 
+    }
+}
+```
+
+**Mapping the Request on the Controller and Method**
+Often it makes sense to group request handlers together into a single controller. Examples for this could be typical CRUD (create-update-delete) scenarios or where you have few related functionalities like list and view products.
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    @Request("view")
+    public String view() {
+        return "view";
+    }
+
+    @Request("list")
+    public String list() {
+        return "list";
+    }
+
+    @Request("delete")
+    public String delete() {
+        return "delete";
     }
 }
 ```
