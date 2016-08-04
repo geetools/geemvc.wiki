@@ -161,9 +161,44 @@ public class ProductController {
 }
 ```
 
+**Specifying a Request Query Parameter**
+
+Sometimes you may want to target a specific request handler by one or more query parameters. geeMVC offers a very easy way to do this and you can even use regular expressions, JavaScript, Groovy or MVEL for parameter evaluation. Check the following examples:
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Plain text match and regex matching.
+    @Request(path = "view", params = {"myParam=myValue", "page=^\\d+"})
+    public String view() {
+        return "view";
+    }
+
+    // JavaScript matching.
+    @Request(path = "view", params = "js: page >= 2")
+    public String view() {
+        return "view";
+    }
+
+    // Groovy matching.
+    @Request(path = "view", headers = "groovy: (page as int) >= 2")
+    public String view() {
+        return "view";
+    }
+
+    // MVEL matching.
+    @Request(path = "view", headers = {"mvel: page >= 2"})
+    public String view() {
+        return "view";
+    }
+}
+```
+
 **Specifying a Request Header**
 
-geeMVC also lets you specify a header value in your request mapping. You may want a specific handler method to be called only when a certain header is set. Here is how:
+geeMVC also lets you specify one or more header values in your request mapping. You may want a specific handler method to be called only when a certain header is set. Just like with the parameter evaluation, you can also use regular expressions, JavaScript, Groovy and MVEL when defining your headers. Here is how:
 
 ```java
 @Controller
