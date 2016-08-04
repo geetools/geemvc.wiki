@@ -20,7 +20,7 @@ onError | String | N | Tells geeMVC to which view to forward to in case of a val
 
 ### Examples
 
-**Mapping the Request on the Controller**
+#####Mapping the Request on the Controller
 
 In this example we create a very simple handler that simply processes "/home". For that we only need to specify a path on the class-level and then tell geeMVC which method is able to handle the request.
 
@@ -68,7 +68,7 @@ public class ProductController {
 }
 ```
 
-**Using Wildcards in your Request Mapping**
+#####Using Wildcards in your Request Mapping
 
 geeMVC allows you to use ant-like wildcard mapping for your paths. This enables you to create a single controller that matches various URIs where only a small portion is different. For example:
 
@@ -103,7 +103,7 @@ public class ProductController {
 }
 ```
 
-**Using Regular Expressions in your Request Mapping**
+#####Using Regular Expressions in your Request Mapping
 
 If the wildcard path mapping does not solve your problem you can also use regular expressions. Paths containing a regular expression must begin with the caret character so that geeMVC knows that it is a pattern. For example:
 
@@ -132,7 +132,7 @@ public class ProductController {
 }
 ```
 
-**Specifying the HTTP Method**
+#####Specifying the HTTP Method
 
 Sometimes you may want to allow only specific HTTP methods or you are building a RESTful application where the paths can be the same and only the HTTP methods are different. This can be done by simply indicating the supported HTTP methods in the @Request annotation.
 
@@ -161,7 +161,7 @@ public class ProductController {
 }
 ```
 
-**Specifying a Request Query Parameter**
+#####Specifying a Request Query Parameter
 
 Sometimes you may want to target a specific request handler by one or more query parameters. geeMVC offers a very easy way to do this and you can even use regular expressions, JavaScript, Groovy or MVEL for parameter evaluation. Check the following examples:
 
@@ -196,7 +196,7 @@ public class ProductController {
 }
 ```
 
-**Specifying a Request Header**
+#####Specifying a Request Header
 
 geeMVC also lets you specify one or more header values in your request mapping. You may want a specific handler method to be called only when a certain header is set. Just like with the parameter evaluation, you can also use regular expressions, JavaScript, Groovy and MVEL when defining your headers. Here is how:
 
@@ -231,7 +231,7 @@ public class ProductController {
 }
 ```
 
-**Specifying a Cookie Value**
+#####Specifying a Cookie Value
 
 Cookie evaluation works very much the same way as parameter and header evaluation, as you can see in the following example:
 
