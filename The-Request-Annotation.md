@@ -328,3 +328,33 @@ public class TestController12 {
 }
 ```
 **&#x2912;** [Back to the top](#the-request-annotation)
+
+#####Specifying Consumes and Produces
+
+On some occasions you may need to specify what content-type the request handler can process and which content-type is being sent back to the client. You can do this with the "consumes" (the handler accepts and can process) and "produces" (the handler sends to the client) elements. For example:
+
+```java
+@Controller
+@Request("/api/v1/products")
+public class ProductController {
+
+    // Maps to GET /api/v1/products/view
+    @Request(path = "/view", method = HttpMethod.GET, consumes = {MediaType.APPLICATION_JSON, MediaType.APPLICATION_XML}, produces = {MediaType.APPLICATION_JSON, MediaType.APPLICATION_XML})
+    public String view() {
+        return "view";
+    }
+
+    // Maps to GET /api/v1/products/list
+    @Request(path = "/list", method = HttpMethod.GET, consumes = {MediaType.APPLICATION_JSON, MediaType.APPLICATION_XML}, produces = {MediaType.APPLICATION_JSON, MediaType.APPLICATION_XML})
+    public String list() {
+        return "list";
+    }
+
+    // Maps to /api/v1/products/delete
+    @Request("delete")
+    public void delete() {
+
+    }
+}
+```
+**&#x2912;** [Back to the top](#the-request-annotation)
