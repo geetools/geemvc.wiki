@@ -9,8 +9,6 @@
   * [Mapping Requests to your Controller](https://github.com/commerceboard/geemvc/wiki/Mapping-Requests-to-your-Controller)
     * [@Controller Annotation](https://github.com/commerceboard/geemvc/wiki/The-Controller-Annotation)
     * [@Request Annotation](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation)
-    * Advanced Mapping with Scripting Languages
-    * Using JSR-311 javax.ws Annotations
   * Binding Parameters to your Handler Method
     * @PathParam Annotation
     * @Param Annotation
