@@ -435,4 +435,4 @@ public class ContactController {
 
 ***
 
-Now that you have learnt how to map a request to your handler, lets move on to the next section [Binding Parameters to your Handler Method]().
+Now that you have learnt how to map a request to your handler, lets move on to the next section [Binding Parameters to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method).
