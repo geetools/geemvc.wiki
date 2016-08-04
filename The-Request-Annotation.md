@@ -4,7 +4,7 @@ With the [@Controller annotation](https://github.com/commerceboard/geemvc/wiki/T
 
 Element | Type | Required | Description
 --- | --- | --- | ---
-value | String[] | N | Tells geeMVC for which URI/path this request handler is responsible. Must contain one or more mapped paths when no other element, specifically the path, has been set. Paths can be specified as [Plain Text Path Mapping](#mapping-the-request-on-the-controller), with wildcards or using regular expresisons.
+value | String[] | N | Tells geeMVC for which URI/path this request handler is responsible. Must contain one or more mapped paths when no other element, specifically the path, has been set. Paths can be specified as [plain text](#mapping-the-request-on-the-controller), with [wildcards](#using-wildcards-in-your-request-mapping) or using regular expresisons.
 path | String[] | N | Tells geeMVC for which URI/path this request handler is responsible. Must contain one or more mapped paths when other elements have also been set.
 name | String | N | Specifies a unique name that identifies the request handler. The name may then be used in the form tag instead of an action-path.
 ignore | String[] | N | Indicates one or more paths where this handler should be ignored.
