@@ -10,7 +10,7 @@ name | String | N | Specifies a unique name that identifies the request handler.
 ignore | String[] | N | Indicates one or more paths where this handler should be ignored.
 [method](#specifying-the-http-method) | String[] | N | Defines one or more HTTP methods that the request handler supports.
 [params](#specifying-a-request-query-parameter) | String[] | N | Specifies one or more parameters that must be in the current request in order to activate this handler method.
-headers | String[] | N | Specifies one or more headers that must be in the current request in order to activate this handler method.
+[headers](#specifying-a-request-header) | String[] | N | Specifies one or more headers that must be in the current request in order to activate this handler method.
 cookies | String[] | N | Specifies one or more cookies that must be in the current request in order to activate this handler method.
 handles | String | N | Enables a mapping to be freely defined using Javascript, Groovy or MVEL.
 consumes | String[] | N | Determines which incoming content-type this handler can process.
