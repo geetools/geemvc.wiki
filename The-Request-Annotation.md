@@ -15,7 +15,7 @@ ignore | String[] | N | Indicates one or more paths where this handler should be
 [handles](#using-the-handles-element) | String | N | Enables a mapping to be freely defined using Javascript, Groovy or MVEL.
 [consumes](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation#specifying-consumes-and-produces) | String[] | N | Determines which incoming content-type this handler can process.
 [produces](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation#specifying-consumes-and-produces) | String[] | N | Indicates which content-type is sent to the client.
-priority | int | N | If two mappings are so similar that geeMVC cannot decide which one to use, you can specify a priority. geeMVC will use the one with the highest priority.
+[priority](#setting-a-priority) | int | N | If two mappings are so similar that geeMVC cannot decide which one to use, you can specify a priority. geeMVC will use the one with the highest priority.
 onError | String | N | Tells geeMVC to which view to forward to in case of a validation error. If not specified, geeMVC will call the handler method, whether there is an error or not.
 
 ### Examples
@@ -378,6 +378,57 @@ public class ProductController {
     @Request(path = "^/view/.+", priority = 2)
     public String catchAllView() {
         return "catch-all-view";
+    }
+}
+```
+**&#x2912;** [Back to the top](#the-request-annotation)
+
+#####Setting an Error Path
+
+geeMVC offers two ways for you to deal with validation errors:
+
+1. Tell geeMVC where to go when a validation error occurs using the onError element. When this value is set geeMVC will not invoke the request handler, but instead forwards directly to the specified view.
+2. By not specifying an error-view, geeMVC will invoke the request handler and you can inform geeMVC what to do in your code. Then you can use the _Bindings_ or the _Errors_ object to check for errors.
+
+If you specify the _Bindings_ or the _Errors_ object in your method signature geeMVC will automatically bind these for you to use.
+
+```java
+@Controller
+@Request("/contact")
+public class ContactController {
+
+    // Maps to /contact/view-form
+    @Request(path = "view-form")
+    public String viewForm() {
+        return "/forms/form-page";
+    }
+
+    // Maps to /contact/process-form
+    @Request(path = "process-form", onError = "/forms/form-page")
+    public String processForm() {
+        return "/forms/success-page";
+    }
+
+    // Maps to /contact/process-form-with-bindings
+    @Request(path = "process-form-with-bindings")
+    public String processFormWithBindings(Bindings bindings) {
+        if (bindings.hasErrors()) {
+            return Views.forward("/forms/form-page")
+                    .bind(bindings.typedValues());
+        } else {
+            return "/forms/success-page";
+        }
+    }
+
+    // Maps to /contact/process-form-with-errors
+    @Request(path = "process-form-with-errors")
+    public String processFormWithErrors(Errors errors) {
+        if (!errors.isEmpty()) {
+            return Views.forward("/forms/form-page")
+                    .bind(bindings.typedValues());
+        } else {
+            return "/forms/success-page";
+        }
     }
 }
 ```
