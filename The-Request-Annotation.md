@@ -170,7 +170,7 @@ Sometimes you may want to target a specific request handler by one or more query
 @Request("/products")
 public class ProductController {
 
-    // Plain text match and regex matching.
+    // Plain text evaluation and regex matching.
     @Request(path = "view", params = {"myParam=myValue", "page=^\\d+"})
     public String view() {
         return "view";
@@ -205,7 +205,7 @@ geeMVC also lets you specify one or more header values in your request mapping. 
 @Request("/products")
 public class ProductController {
 
-    // Plain text match and regex matching.
+    // Plain text evaluation and regex matching.
     @Request(path = "view", headers = {"Accept=application/json", "version=^\\d+"})
     public String view() {
         return "view";
