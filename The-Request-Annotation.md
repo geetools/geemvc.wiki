@@ -272,3 +272,59 @@ public class ProductController {
 }
 ```
 **&#x2912;** [Back to the top](#the-request-annotation)
+
+#####Using the Handles Element
+
+The "handles" element lets you completely freely define whether the handler method is responsible for a particular request or not. Again, for this you can use JavaScript, Groovy or MVEL. Check out the following example, which has been taken from one of the unit test-cases:
+
+```java
+@Controller
+@Request("/controller12")
+public class TestController12 {
+    @Request(handles = "js: 1 == 0 || ( /handler[a]+/igm.test( Java.from( req.cookies ).filter( function(c) c.name == 'cookieOne' )[0].value ) )")
+    public void handler12a() {
+
+    }
+
+    @Request(handles = "groovy: 1 == 0 || ( req.cookies.findAll({ c -> c.name == 'cookieOne' })[0].value ==~ /(?im)handler[b]+/ )")
+    public void handler12b() {
+
+    }
+
+    @Request(handles = "mvel: 1 == 0 || (($ in Arrays.asList(req.cookies) if $.name == 'cookieOne')[0].value ~= '(?im)handler[c]+')")
+    public void handler12c() {
+
+    }
+
+    @Request(handles = "js: 1 == 0 || (/handler[d]+/igm.test(req.parameterMap['paramOne'][0]))")
+    public void handler12d() {
+
+    }
+
+    @Request(handles = "groovy: 1 == 0 || (req.parameterMap['paramOne'][0] ==~ /(?im)handler[e]+/)")
+    public void handler12e() {
+
+    }
+
+    @Request(handles = "mvel: 1 == 0 || (req.parameterMap['paramOne'][0] ~= '(?im)handler[f]+')")
+    public void handler12f() {
+
+    }
+
+    @Request(handles = "js: 1 == 0 || (/handler[g]+/igm.test(req.getHeader('headerOne')))")
+    public void handler12g() {
+
+    }
+
+    @Request(handles = "groovy: 1 == 0 || (req.getHeader('headerOne') ==~ /(?im)handler[h]+/)")
+    public void handler12h() {
+
+    }
+
+    @Request(handles = "mvel: 1 == 0 || (req.getHeader('headerOne') ~= '(?im)handler[i]+')")
+    public void handler12i() {
+
+    }
+}
+```
+**&#x2912;** [Back to the top](#the-request-annotation)
