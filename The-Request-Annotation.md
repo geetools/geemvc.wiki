@@ -67,7 +67,7 @@ public class ProductController {
     }
 }
 ```
-&#x2912; [Back to the top](#the-request-annotation)
+**&#x2912;** [Back to the top](#the-request-annotation)
 
 #####Using Wildcards in your Request Mapping
 
