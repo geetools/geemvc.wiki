@@ -16,7 +16,7 @@ ignore | String[] | N | Indicates one or more paths where this handler should be
 [consumes](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation#specifying-consumes-and-produces) | String[] | N | Determines which incoming content-type this handler can process.
 [produces](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation#specifying-consumes-and-produces) | String[] | N | Indicates which content-type is sent to the client.
 [priority](#setting-a-priority) | int | N | If two mappings are so similar that geeMVC cannot decide which one to use, you can specify a priority. geeMVC will use the one with the highest priority.
-onError | String | N | Tells geeMVC to which view to forward to in case of a validation error. If not specified, geeMVC will call the handler method, whether there is an error or not.
+[onError](#setting-an-error-path) | String | N | Tells geeMVC to which view to forward to in case of a validation error. If not specified, geeMVC will call the handler method, whether there is an error or not.
 
 ### Examples
 
@@ -424,8 +424,7 @@ public class ContactController {
     @Request(path = "process-form-with-errors")
     public String processFormWithErrors(Errors errors) {
         if (!errors.isEmpty()) {
-            return Views.forward("/forms/form-page")
-                    .bind(bindings.typedValues());
+            return Views.forward("/forms/form-page");
         } else {
             return "/forms/success-page";
         }
