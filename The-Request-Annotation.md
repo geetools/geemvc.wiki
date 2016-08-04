@@ -358,3 +358,27 @@ public class ProductController {
 }
 ```
 **&#x2912;** [Back to the top](#the-request-annotation)
+
+#####Setting a Priority
+
+On rare occasions you may have specified two very similar paths where geeMVC, in certain situations, will not know which one to use. By default geeMVC will refuse to use either as it cannot simply select one at random. Therefore geeMVC gives you the possibility of specifying a priority where you feel it makes sense.
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Maps to /products/view/higher-priority
+    @Request(path = "view/higher-priority", priority = 1)
+    public String specificView() {
+        return "specific-view";
+    }
+
+    // Maps to /products/view/some-other
+    @Request(path = "^/view/.+", priority = 2)
+    public String catchAllView() {
+        return "catch-all-view";
+    }
+}
+```
+**&#x2912;** [Back to the top](#the-request-annotation)
