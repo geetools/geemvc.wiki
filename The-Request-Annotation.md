@@ -230,3 +230,38 @@ public class ProductController {
     }
 }
 ```
+
+**Specifying a Cookie Value**
+
+Cookie evaluation works very much the same way as parameter and header evaluation, as you can see in the following example:
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Plain text evaluation and regex matching.
+    @Request(path = "view", cookies = {"loggedIn=true", "version=^\\d+"})
+    public String view() {
+        return "view";
+    }
+
+    // JavaScript matching.
+    @Request(path = "view", cookies = "js: version >= 2")
+    public String view() {
+        return "view";
+    }
+
+    // Groovy matching.
+    @Request(path = "view", cookies = "groovy: (version as int) >= 2")
+    public String view() {
+        return "view";
+    }
+
+    // MVEL matching.
+    @Request(path = "view", cookies = {"mvel: version >= 2"})
+    public String view() {
+        return "view";
+    }
+}
+```
