@@ -8,7 +8,7 @@ value | String[] | N | Tells geeMVC for which URI/path this request handler is r
 path | String[] | N | Tells geeMVC for which URI/path this request handler is responsible. Must contain one or more mapped paths when other elements have also been set. Paths can be specified as [plain text](#mapping-the-request-on-the-controller), with [wildcards](#using-wildcards-in-your-request-mapping) or using [regular expresisons](#using-regular-expressions-in-your-request-mapping).
 name | String | N | Specifies a unique name that identifies the request handler. The name may then be used in the form tag instead of an action-path.
 ignore | String[] | N | Indicates one or more paths where this handler should be ignored.
-method | String[] | N | Defines one or more HTTP methods that the request handler supports.
+[method](#specifying-the-http-method) | String[] | N | Defines one or more HTTP methods that the request handler supports.
 params | String[] | N | Specifies one or more parameters that must be in the current request in order to activate this handler method.
 headers | String[] | N | Specifies one or more headers that must be in the current request in order to activate this handler method.
 cookies | String[] | N | Specifies one or more cookies that must be in the current request in order to activate this handler method.
