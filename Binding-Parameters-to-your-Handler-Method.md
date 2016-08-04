@@ -1,1 +1,1 @@
-Binding Parameters to your Handler Method
+In the [previous section] we have had a look at how we can map our handler to a request.
