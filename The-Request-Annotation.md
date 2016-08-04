@@ -12,7 +12,7 @@ ignore | String[] | N | Indicates one or more paths where this handler should be
 [params](#specifying-a-request-query-parameter) | String[] | N | Specifies one or more parameters that must be in the current request in order to activate this handler method.
 [headers](#specifying-a-request-header) | String[] | N | Specifies one or more headers that must be in the current request in order to activate this handler method.
 [cookies](#specifying-a-cookie-value) | String[] | N | Specifies one or more cookies that must be in the current request in order to activate this handler method.
-handles | String | N | Enables a mapping to be freely defined using Javascript, Groovy or MVEL.
+[handles](#using-the-handles-element) | String | N | Enables a mapping to be freely defined using Javascript, Groovy or MVEL.
 consumes | String[] | N | Determines which incoming content-type this handler can process.
 produces | String[] | N | Indicates which content-type is sent to the client.
 priority | int | N | If two mappings are so similar that geeMVC cannot decide which one to use, you can specify a priority. geeMVC will use the one with the highest priority.
