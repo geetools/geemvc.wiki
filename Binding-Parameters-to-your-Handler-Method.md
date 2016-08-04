@@ -1,1 +1,1 @@
-In the [previous section] we have had a look at how we can map our handler to a request.
+In the [previous section](https://github.com/commerceboard/geemvc/wiki/Mapping-Requests-to-your-Controller) we have had a look at how we can map our handler to a request.
