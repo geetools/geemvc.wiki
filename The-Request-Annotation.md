@@ -103,7 +103,7 @@ public class ProductController {
     }
 }
 ```
-[Back to the top](#the-request-annotation)
+**&#x2912;** [Back to the top](#the-request-annotation)
 
 #####Using Regular Expressions in your Request Mapping
 
@@ -133,7 +133,7 @@ public class ProductController {
     }
 }
 ```
-[Back to the top](#the-request-annotation)
+**&#x2912;** [Back to the top](#the-request-annotation)
 
 #####Specifying the HTTP Method
 
@@ -163,7 +163,7 @@ public class ProductController {
     }
 }
 ```
-[Back to the top](#the-request-annotation)
+**&#x2912;** [Back to the top](#the-request-annotation)
 
 #####Specifying a Request Query Parameter
 
@@ -199,7 +199,7 @@ public class ProductController {
     }
 }
 ```
-[Back to the top](#the-request-annotation)
+**&#x2912;** [Back to the top](#the-request-annotation)
 
 #####Specifying a Request Header
 
@@ -235,7 +235,7 @@ public class ProductController {
     }
 }
 ```
-[Back to the top](#the-request-annotation)
+**&#x2912;** [Back to the top](#the-request-annotation)
 
 #####Specifying a Cookie Value
 
@@ -271,4 +271,4 @@ public class ProductController {
     }
 }
 ```
-[Back to the top](#the-request-annotation)
+**&#x2912;** [Back to the top](#the-request-annotation)
