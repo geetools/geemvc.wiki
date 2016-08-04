@@ -9,7 +9,7 @@
   * [Mapping Requests to your Controller](https://github.com/commerceboard/geemvc/wiki/Mapping-Requests-to-your-Controller)
     * [@Controller Annotation](https://github.com/commerceboard/geemvc/wiki/The-Controller-Annotation)
     * [@Request Annotation](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation)
-  * Binding Parameters to your Handler Method
+  * [Binding Parameters to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method)
     * @PathParam Annotation
     * @Param Annotation
     * @Cookie Annotation
