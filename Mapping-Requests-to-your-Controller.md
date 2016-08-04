@@ -32,3 +32,7 @@ POST /api/v1/products/12345
 PUT /api/v1/products/12345
 DELETE /api/v1/products/12345
 ```
+
+***
+
+Find out in the next section how you can register your controller with the [@Controller](https://github.com/commerceboard/geemvc/wiki/The-Controller-Annotation) annotation and then how to map your requests with the [@Request](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation) annotation.
