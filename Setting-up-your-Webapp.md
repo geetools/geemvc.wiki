@@ -28,7 +28,7 @@ _**pom.xml**_:
 		<dependency>
 			<groupId>com.geetools.geemvc</groupId>
 			<artifactId>geemvc</artifactId>
-			<version>0.9.1-beta4</version>
+			<version>0.9.1-rc1</version>
 		</dependency>
 		<dependency>
 			<groupId>javax.servlet</groupId>
