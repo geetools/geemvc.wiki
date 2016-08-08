@@ -10,7 +10,7 @@
     * [@Controller Annotation](https://github.com/commerceboard/geemvc/wiki/The-Controller-Annotation)
     * [@Request Annotation](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation)
   * [Binding Parameters to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method)
-    * @PathParam Annotation
+    * [@PathParam Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#pathparam)
     * @Param Annotation
     * @Cookie Annotation
     * @Session Annotation
