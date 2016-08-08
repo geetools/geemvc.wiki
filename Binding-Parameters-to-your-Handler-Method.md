@@ -27,7 +27,7 @@ public class ProductController {
         // Fetch the product from some service or repository.
         Product product = products.havingId(id)
 
-        // Forward to the product view page and make the product 
+        // Forward to the view page and make the product 
         // object available to the JSP or template.
         return Views.forward("product/view")
             .bind("product", product);
