@@ -9,3 +9,29 @@ Parameter Annotation | Description
 @Cookie | Cookie Param ...
 @Session | Session Param ...
 @Header | Header Param ...
+
+#####@PathParam
+
+In this example we create a very simple handler that simply processes "/home". For that we only need to specify a path on the class-level and then tell geeMVC which method is able to handle the request.
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Maps to /products/view/12345
+    // If the parameter name _Long id_ is the same as _{id}_ there is no need to specify a name.
+    @Request("/view/{id}")
+    public void view(@PathParam Long id) {
+
+    }
+
+    // Maps to /products/another-view/12345
+    // If the parameter name _Long anotherId_ does not match {id} you need to
+    // specify the name in your @PathParm annotation
+    @Request("/another-view/{id}")
+    public void anotherView(@PathParam("id") Long anotherId) {
+
+    }
+}
+```
