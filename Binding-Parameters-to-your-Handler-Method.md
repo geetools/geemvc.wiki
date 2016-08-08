@@ -57,9 +57,8 @@ When a static parameter mapping is not sufficient you can add more flexibility w
 public class ProductController {
 
     // Maps to /products/view/some-sef-url-12345.
-    // The following regular expression extracts the id from the 
-    // end of the URI, which then gets passed to the method with 
-    // the @PathParam annotation.
+    // The following regular expression extracts the id from the end of the URI,
+    // which then gets passed to the method with the @PathParam annotation.
     @Request("/view/{id:\\-[\\d]+$}")
     public View view(@PathParam Long id) {
         // Fetch the product from some service or repository.
