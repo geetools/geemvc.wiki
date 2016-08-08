@@ -46,3 +46,29 @@ public class ProductController {
     }
 }
 ```
+
+#####@PathParam with Regular Expressions
+
+When a static parameter mapping is not sufficient you can add more flexibility with regular expressions.
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Maps to /products/view/some-sef-url-12345.
+    // The following regular expression extracts the id from the 
+    // end of the URI, which then gets passed to the method with 
+    // the @PathParam annotation.
+    @Request("/view/{id:\\-[\\d]+$}")
+    public View view(@PathParam Long id) {
+        // Fetch the product from some service or repository.
+        Product product = products.havingId(id)
+
+        // Forward to the view page and make the product 
+        // object available to the JSP or template.
+        return Views.forward("product/view")
+            .bind("product", product);
+    }
+}
+```
