@@ -74,7 +74,7 @@ public class ProductController {
 
 #####@Param Query String Parameter
 
-Quite often you will be dealing with query string parameters, e.g. /my-uri/**?my-query-string=someValue&another-param=anotherValue**. geeMVC also makes it very easy to retrieve these. Simply use @Param instead of @PathParam and specify the name of the parameter that you want.
+Quite often you will be dealing with query string parameters, e.g. /my-uri/**?my-param=someValue&another-param=anotherValue**. geeMVC also makes it very easy to retrieve these. Simply use @Param instead of @PathParam and specify the name of the parameter that you want.
 
 ```java
 @Controller
