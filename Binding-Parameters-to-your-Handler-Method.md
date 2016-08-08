@@ -25,7 +25,7 @@ public class ProductController {
     @Request("/view/{id}")
     public View view(@PathParam Long id) {
         // Fetch the product from some service or repository.
-        Product product = products.havingId(id)
+        Product product = products.havingId(id);
 
         // Forward to the view page and make the product 
         // object available to the JSP or template.
@@ -39,7 +39,7 @@ public class ProductController {
     @Request("/another-view/{id}")
     public View anotherView(@PathParam("id") Long anotherId) {
         // Fetch the product from some service or repository.
-        Product product = products.havingId(anotherId)
+        Product product = products.havingId(anotherId);
 
         return Views.forward("product/view")
             .bind("product", product);
@@ -62,12 +62,36 @@ public class ProductController {
     @Request("/view/{id:^.+\\-[\\d]+$}")
     public View view(@PathParam Long id) {
         // Fetch the product from some service or repository.
-        Product product = products.havingId(id)
+        Product product = products.havingId(id);
 
         // Forward to the view page and make the product 
         // object available to the JSP or template.
         return Views.forward("product/view")
             .bind("product", product);
+    }
+}
+```
+
+#####@Param Query String Parameter
+
+Quite often you will be dealing with query string parameters, e.g. /my-uri/**?my-query-string=someValue&another-param=anotherValue**. geeMVC also makes it very easy to retrieve these. Simply use @Param instead of @PathParam and specify the name of the parameter that you want.
+
+```java
+@Controller
+@Request("/products")
+public class ProductController {
+
+    // Maps to /products/list?page=3&limit=25.
+    // Retrieve both query string parameters by using the @Param annotation. 
+    @Request("/list")
+    public View view(@Param Integer page, @Param Integer limit) {
+        // Fetch the list of products from some service or repository.
+        List<Product> products = products.all(page, limit);
+
+        // Forward to the list page and make the product 
+        // objects available to the JSP or template.
+        return Views.forward("product/list")
+            .bind("products", products);
     }
 }
 ```
