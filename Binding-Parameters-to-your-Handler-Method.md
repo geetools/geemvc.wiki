@@ -12,7 +12,7 @@ Parameter Annotation | Description
 
 #####@PathParam
 
-In this example we create a very simple handler that simply processes "/home". For that we only need to specify a path on the class-level and then tell geeMVC which method is able to handle the request.
+Sometimes paths themselves can contain useful information, like the id of an object that we want to retrieve. In the following example we have included the id _12345_ in our path, which could be our productId. With the @PathParam we can now retrieve this id and make our service call to the backend to fetch the requested object.
 
 ```java
 @Controller
@@ -24,7 +24,10 @@ public class ProductController {
     // there is no need to specify a name in @PathParam.
     @Request("/view/{id}")
     public void view(@PathParam Long id) {
+        Product product = products.havingId(id)
 
+        return Views.forward("product/view")
+            .bind("product", product);
     }
 
     // Maps to /products/another-view/12345.
@@ -32,7 +35,10 @@ public class ProductController {
     // you must specify the name in your @PathParm annotation.
     @Request("/another-view/{id}")
     public void anotherView(@PathParam("id") Long anotherId) {
+        Product product = products.havingId(anotherId)
 
+        return Views.forward("product/view")
+            .bind("product", product);
     }
 }
 ```
