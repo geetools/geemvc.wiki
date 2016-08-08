@@ -5,7 +5,7 @@ The following parameters come out of the box, although it is easily possible to 
 Parameter Annotation | Description
 --- | ---
 [@PathParam](#pathparam) | Makes a path parameter available to the handler method.
-@Param | Makes a query string parameter available to the handler method.
+[@Param](#param-query-string-parameter) | Makes a query string parameter available to the handler method.
 @Cookie | Makes a cookie value available to the handler method.
 @Session | Makes a session attribute available to the handler method.
 @Header | Makes a header value available to the handler method.
