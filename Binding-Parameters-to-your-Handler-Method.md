@@ -23,7 +23,7 @@ public class ProductController {
     // If the parameter name "Long id" is the same as "{id}" 
     // there is no need to specify a name in @PathParam.
     @Request("/view/{id}")
-    public void view(@PathParam Long id) {
+    public View view(@PathParam Long id) {
         // Fetch the product from some service or repository.
         Product product = products.havingId(id)
 
@@ -37,7 +37,7 @@ public class ProductController {
     // If the parameter name "Long anotherId" does not match "{id}"
     // you must specify the name in your @PathParm annotation.
     @Request("/another-view/{id}")
-    public void anotherView(@PathParam("id") Long anotherId) {
+    public View anotherView(@PathParam("id") Long anotherId) {
         // Fetch the product from some service or repository.
         Product product = products.havingId(anotherId)
 
