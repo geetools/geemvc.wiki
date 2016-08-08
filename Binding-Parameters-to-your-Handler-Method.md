@@ -20,15 +20,15 @@ In this example we create a very simple handler that simply processes "/home". F
 public class ProductController {
 
     // Maps to /products/view/12345.
-    // If the parameter name _Long id_ is the same as _{id}_ 
-    // there is no need to specify a name.
+    // If the parameter name "Long id" is the same as "{id}" 
+    // there is no need to specify a name in @PathParam.
     @Request("/view/{id}")
     public void view(@PathParam Long id) {
 
     }
 
     // Maps to /products/another-view/12345.
-    // If the parameter name _Long anotherId_ does not match _{id}_
+    // If the parameter name "Long anotherId" does not match "{id}"
     // you must specify the name in your @PathParm annotation.
     @Request("/another-view/{id}")
     public void anotherView(@PathParam("id") Long anotherId) {
