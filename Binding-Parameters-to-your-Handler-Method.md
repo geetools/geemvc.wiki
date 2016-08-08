@@ -24,6 +24,7 @@ public class ProductController {
     // there is no need to specify a name in @PathParam.
     @Request("/view/{id}")
     public void view(@PathParam Long id) {
+        // Fetch the product from some service or repository.
         Product product = products.havingId(id)
 
         return Views.forward("product/view")
@@ -35,6 +36,7 @@ public class ProductController {
     // you must specify the name in your @PathParm annotation.
     @Request("/another-view/{id}")
     public void anotherView(@PathParam("id") Long anotherId) {
+        // Fetch the product from some service or repository.
         Product product = products.havingId(anotherId)
 
         return Views.forward("product/view")
