@@ -49,7 +49,7 @@ public class ProductController {
 
 #####@PathParam with Regular Expressions
 
-When a static parameter mapping is not sufficient you can add more flexibility with regular expressions. Check the following example to see how:
+When a static parameter mapping is not sufficient you can add more flexibility with regular expressions. Check the following example to see how. The parameter here is made up of two parts. The left part is the name of the parameter and on the right we have the actual regular expression.
 
 ```java
 @Controller
