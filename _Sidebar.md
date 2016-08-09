@@ -11,7 +11,7 @@
     * [@Request Annotation](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation)
   * [Binding Parameters to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method)
     * [@PathParam Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#pathparam)
-    * [@Param Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#param-query-string-parameter)
+    * [@Param Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#param-annotation-for-retrieving-query-string-parameters)
     * @Cookie Annotation
     * @Session Annotation
     * @Header Annotation
