@@ -98,15 +98,33 @@ public class ProductController {
 
 #####@Cookie
 
+Retrieving cookies
 
-
-```java
 @Controller
 @Request("/products")
 public class ProductController {
-
     protected static final int DEFAULT_LIMIT = 25;
     protected static final String DEFAULT_SORT_BY = "price asc";
+
+    // Maps to /products/update-limit-and-sort.
+    // Updates the cookie values when the user changes either limit or sort value.
+    @Request("update-limit-and-sort")
+    public String updateLimitAndSortBy(@Param Integer limit, @Param String sort, HttpServletResponse response) {
+        // Update the "limit" cookie value.
+        if (limit != null)
+            response.addCookie(new javax.servlet.http.Cookie("limit", String.valueOf(limit)));
+
+        // Update the "sort" cookie value.
+        if (sort != null)
+            response.addCookie(new javax.servlet.http.Cookie("sort", sort));
+
+        // Fetch the list of products from some service or repository.
+        List<Product> products = products.all(limit, sort);
+
+        // Forward to the list page and make the product
+        // objects available to the JSP or template.
+        return Views.forward("product/list").bind("products", products);
+    }
 
     // Maps to /products/list.
     // Uses the cookie limit and sort values if they exist,
@@ -119,7 +137,6 @@ public class ProductController {
         // Forward to the list page and make the product
         // objects available to the JSP or template.
         return Views.forward("product/list").bind("products", products);
-
     }
 }
 ```
