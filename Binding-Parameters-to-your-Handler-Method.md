@@ -100,6 +100,7 @@ public class ProductController {
 
 Retrieving cookies
 
+```java
 @Controller
 @Request("/products")
 public class ProductController {
