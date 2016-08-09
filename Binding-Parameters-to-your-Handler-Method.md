@@ -104,21 +104,22 @@ public class ProductController {
 @Controller
 @Request("/products")
 public class ProductController {
-	protected static final int DEFAULT_LIMIT = 25;
-	protected static final String DEFAULT_SORT_BY = "price asc";
-	
-        // Maps to /products/list.
-        // Uses the cookie limit and sort values if they exist,
-        // otherwise falls back to default values. 
-	@Request("list")
-	public String list(@Cookie("limit") Integer limit, @Cookie("sort") String sortBy) {
+
+    protected static final int DEFAULT_LIMIT = 25;
+    protected static final String DEFAULT_SORT_BY = "price asc";
+
+    // Maps to /products/list.
+    // Uses the cookie limit and sort values if they exist,
+    // otherwise falls back to default values.
+    @Request("list")
+    public String list(@Cookie("limit") Integer limit, @Cookie("sort") String sortBy) {
         // Fetch the list of products from some service or repository.
         List<Product> products = products.all(limit == null ? DEFAULT_LIMIT : limit, sortBy == null ? DEFAULT_SORT_BY : sortBy);
 
-        // Forward to the list page and make the product 
+        // Forward to the list page and make the product
         // objects available to the JSP or template.
-        return Views.forward("product/list")
-            .bind("products", products);
-	}
+        return Views.forward("product/list").bind("products", products);
+
+    }
 }
 ```
