@@ -144,7 +144,7 @@ public class ProductController {
 
 #####@Session Annotation
 
-If you need to retrieve objects out of the current HTTP session, just do the same as above, but this time use the @Session annotation. In order to add objects to the session you need to add the _HttpSession_ object to your method signature and geeMVC will automatically inject it for you. Then set your values as shown in the example below:
+If you need to retrieve objects out of the current HTTP session, just do the same as above, but this time use the @Session annotation. In order to add objects to the session, you need to add the _HttpSession_ object to your method signature and geeMVC will automatically inject it for you. Then set your values as shown in the example below:
 
 ```java
 @Controller
