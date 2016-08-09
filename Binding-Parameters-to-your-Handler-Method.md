@@ -7,7 +7,7 @@ Parameter Annotation | Description
 [@PathParam](#pathparam-annotation) | Makes a path parameter available to the handler method.
 [@Param](#param-annotation-for-retrieving-query-string-parameters) | Makes a query string parameter available to the handler method.
 [@Cookie](#cookie-annotation) | Makes a cookie value available to the handler method.
-@Session | Makes a session attribute available to the handler method.
+[@Session](#session-annotation) | Makes a session attribute available to the handler method.
 @Header | Makes a header value available to the handler method.
 
 #####@PathParam Annotation
