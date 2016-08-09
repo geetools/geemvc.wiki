@@ -110,7 +110,7 @@ public class ProductController {
     // Maps to /products/update-limit-and-sort.
     // Updates the cookie values when the user changes either limit or sort value.
     @Request("update-limit-and-sort")
-    public String updateLimitAndSortBy(@Param Integer limit, @Param String sort, HttpServletResponse response) {
+    public View updateLimitAndSortBy(@Param Integer limit, @Param String sort, HttpServletResponse response) {
         // Update the "limit" cookie value.
         if (limit != null)
             response.addCookie(new javax.servlet.http.Cookie("limit", String.valueOf(limit)));
@@ -131,7 +131,7 @@ public class ProductController {
     // Uses the cookie limit and sort values if they exist,
     // otherwise falls back to default values.
     @Request("list")
-    public String list(@Cookie("limit") Integer limit, @Cookie("sort") String sortBy) {
+    public View list(@Cookie("limit") Integer limit, @Cookie("sort") String sortBy) {
         // Fetch the list of products from some service or repository.
         List<Product> products = products.all(limit == null ? DEFAULT_LIMIT : limit, sortBy == null ? DEFAULT_SORT_BY : sortBy);
 
@@ -140,4 +140,48 @@ public class ProductController {
         return Views.forward("product/list").bind("products", products);
     }
 }
+```
+
+#####@Session Annotation
+
+If you need to retrieve objects out of the current HTTP session, just do the same as above, but this time use the @Session annotation. In order to add objects to the session you need to add the _HttpSession_ object to your method signature and geeMVC will automatically inject it for you. Then set your values as shown in the example below:
+
+```java
+@Controller
+@Request("/customers")
+public class CustomerController {
+    // Maps to /customers/view-account.
+    // Checks if the customer object exists in session.
+    @Request("view-account")
+    public Object viewAccount(@Session("logged-in-customer") Customer customer) {
+        // If customer is not logged in, redirect him to login-screen.
+        if (customer == null) {
+            return "redirect: /customers/login-form";
+        } else {
+            // Forward to the account page and make the customer
+            // objects available to the JSP or template.
+            return Views.forward("customer/account") // /WEB-INF/jsp/pages/customer/account.jsp
+                    .bind("customer", customer);
+        }
+    }
+
+    // Maps to /customers/process-login.
+    // Errors and HttpSession objects are automatically injected by geeMVC.
+    @Request("process-login")
+    public Object processLogin(@Param("username") String username, @Param("password") String password, Errors errors, HttpSession session) {
+        Customer customer = someCustomerService.login(username, password);
+
+        if (customer != null) {
+            session.setAttribute("customer", customer);
+
+            // Redirect to the account page if login was successful.
+            return Views.redirect("/customers/view-account");
+        } else {
+            // Add message to errors object.
+            errors.add("Login incorrect! Please try again.");
+
+            // Forward back to the login-form.
+            return "forward: /customers/login-form";
+        }
+    }
 ```
