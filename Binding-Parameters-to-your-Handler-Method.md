@@ -10,7 +10,7 @@ Parameter Annotation | Description
 @Session | Makes a session attribute available to the handler method.
 @Header | Makes a header value available to the handler method.
 
-#####@PathParam
+#####@PathParam Annotation
 
 Sometimes paths themselves can contain useful information, like the id of an object that we want to retrieve. In the following example we have included the id _12345_ in our path, which could be our productId. With the @PathParam we can now retrieve this id and make our service call to the backend to fetch the requested object.
 
@@ -72,7 +72,7 @@ public class ProductController {
 }
 ```
 
-#####@Param Query String Parameter
+#####@Param Annotation for Retrieving Query String Parameters
 
 Quite often you will be dealing with query string parameters, e.g. /my-uri/**?my-param=someValue&another-param=anotherValue**. geeMVC also makes it very easy to retrieve these. Simply use @Param instead of @PathParam and specify the name of the parameter that you want.
 
@@ -96,9 +96,9 @@ public class ProductController {
 }
 ```
 
-#####@Cookie
+#####@Cookie Annotation
 
-Retrieving cookies
+Retrieving cookie values is just as trivial. All you need is the @Cookie annotation. Setting cookies is also very straightforward, but requires some extra code. First you will need to add the _HttpServletResponse_ object to your method-signature, which geeMVC will then automatically inject for you. You can then use the _HttpServletResponse_ object for setting your cookie.
 
 ```java
 @Controller
