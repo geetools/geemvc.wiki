@@ -252,3 +252,7 @@ public class HelloWorld {
 }
 ```
 **&#x2912;** [Back to the top](#parameter-annotations)
+
+***
+
+Learn how to [bind bean objects](https://github.com/commerceboard/geemvc/wiki/Binding-a-Bean-to-your-Handler-Method) in the next section.
