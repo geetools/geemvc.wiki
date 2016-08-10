@@ -16,7 +16,7 @@
     * [@Session Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#session-annotation)
     * [@Header Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#header-annotation)
     * [Binding Geemvc Context Objects (Request, Response, ...)](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#context-annotation)
-  * Binding a Bean to your Handler Method
+  * [Binding a Bean to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-a-Bean-to-your-Handler-Method)
     * Automatically populating a JPA Bean
   * Validating Incoming Parameters
     * @Check Annotation
