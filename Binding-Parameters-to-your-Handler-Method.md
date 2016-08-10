@@ -224,7 +224,7 @@ public class HelloWorld {
 
     // The following parameters would also be injected without @Context.
     @Request("/hello/world")
-    public String sayHello(int temperature, @Context Bindings bindings, @Context Errors errors,
+    public String sayHello(@Param int temperature, @Context Bindings bindings, @Context Errors errors,
             @Context Notices notices, @Context HttpServletResponse response) {
 
         if (bindings.hasErrors()) {
