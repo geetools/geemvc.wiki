@@ -44,7 +44,7 @@ public class AccountController {
 
 ### The JPA Entity Bean
 
-The following code shows an example of a JPA entity bean. Note 2 important things so that geeMVC can automatically find the correct bean:
+The following code shows an example of a JPA entity bean. Note two important things so that geeMVC can automatically find the correct bean:
 
 1. The bean must be annotated with _@javax.persistence.Entity_.
 2. The bean must have a field marked with the _@javax.persistence.Id_ annotation.
