@@ -18,3 +18,77 @@ public class AccountController {
     }
 }
 ```
+
+To keep this example simple, we will not add any validation yet, but this is what the _accountForm_ could look like:
+
+```java
+public class AccountForm {
+    protected String username = null;
+    protected String password = null;
+    protected String forename = null;
+    protected String surname = null;
+    protected String email = null;
+    protected int age;
+
+    public String getUsername() {
+        return username;
+    }
+
+    public void setUsername(String username) {
+        this.username = username;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
+
+    public String getForename() {
+        return forename;
+    }
+
+    public void setForename(String forename) {
+        this.forename = forename;
+    }
+
+    public String getSurname() {
+        return surname;
+    }
+
+    public void setSurname(String surname) {
+        this.surname = surname;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+}
+```
+
+Your JSP or template would look like this if you wanted to directly populate your bean with geeMVC:
+
+```html
+<h3>Please enter your name:</h3>
+
+<!-- Simple form with 2 fields. -->
+<form action="/accounts/add">
+	<!-- geeMVC will automatically populate these for you in the form bean. -->
+	Forename: <input type="text" name="accountForm.forename" /><br/>
+	Surname:  <input type="text" name="accountForm.surname" />
+</form>
+```
