@@ -102,4 +102,4 @@ Note that we are not using the geeMVC taglibs yet. We will come to this later in
 
 ***
 
-Find out how to bind and automatically populate JPA beans in the next section.
+Find out how to [bind and automatically populate JPA beans](https://github.com/commerceboard/geemvc/wiki/Automatically-Populating-a-JPA-Bean) in the next section.
