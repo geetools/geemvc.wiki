@@ -82,7 +82,7 @@ public class AccountForm {
 }
 ```
 
-Your JSP or template would look like this if you wanted to directly populate your bean with geeMVC:
+Your JSP or template would look like the following if you wanted to directly populate your bean with geeMVC:
 
 ```html
 <h3>Please enter your name:</h3>
