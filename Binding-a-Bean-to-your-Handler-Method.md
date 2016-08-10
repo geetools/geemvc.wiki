@@ -92,3 +92,5 @@ Your JSP or template would look like this if you wanted to directly populate you
 	Surname:  <input type="text" name="accountForm.surname" />
 </form>
 ```
+
+Note that we are not using the geeMVC taglibs yet. We will come to this later in the taglibs section and in "Working with Forms".
