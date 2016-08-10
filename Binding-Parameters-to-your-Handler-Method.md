@@ -217,3 +217,29 @@ java.util.Map<String, String[]> | The raw parameter map from the current request
 com.geemvc.Bindings | Object which contains typed parameter values converted by geeMVC.
 com.geemvc.validation.Errors | Object containing validation errors.
 com.geemvc.i18n.notice.Notices | Object containing notices for display in the view.
+
+```java
+@Controller
+public class HelloWorld {
+
+    // The following parameters would also be injected without @Context.
+    @Request("/hello/world")
+    public String sayHello(int temperature, @Context Bindings bindings, @Context Errors errors,
+            @Context Notices notices, @Context HttpServletResponse response) {
+
+        if (bindings.hasErrors()) {
+            // Add another error if there is one.
+            if (temperature > 39)
+                errors.add("form.temperature", "Sorry, too hot!");
+
+            // Forward back to JSP or template.
+            return "forward: /some/form/page";
+        } else {
+            // Add notice and redirect to success page.
+            notices.add("Well done, there are no errors!");
+
+            return "forward: /some/success/page";
+        }
+    }
+}
+```
