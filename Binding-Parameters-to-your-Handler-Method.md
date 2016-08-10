@@ -9,6 +9,7 @@ Parameter Annotation | Description
 [@Cookie](#cookie-annotation) | Makes a cookie value available to the handler method.
 [@Session](#session-annotation) | Makes a session attribute available to the handler method.
 [@Header](#header-annotation) | Makes a header value available to the handler method.
+[@Context](#context-annotation) | Makes a context object available to the handler method.
 
 #####@PathParam Annotation
 
@@ -199,3 +200,20 @@ public class HelloWorld {
                 + "content type " + accept + ". You have come from " + referer + "!");
     }
 ```
+
+#####@Context Annotation
+
+The _@Context_ annotation allows you to pass context values, such as _HttpServletRequest_, _HttpServletResponse_etc., to your handler method. The following objects will be injected automatically when you use _@Context_, although geeMVC will also inject them without the annotation.
+
+Context Object | Description
+--- | ---
+javax.servlet.ServletRequest | The current servlet request object.
+javax.servlet.ServletResponse | The current servlet response object.
+javax.servlet.ServletContext | The servlet context object.
+javax.servlet.http.HttpSession | The current HTTP session object.
+javax.servlet.http.Cookie[] | The cookie array of the current request.
+java.util.Locale | The locale of the current request.
+java.util.Map<String, String[]> | The raw parameter map from the current request.
+com.geemvc.Bindings | Object which contains typed parameter values converted by geeMVC.
+com.geemvc.validation.Errors | Object containing validation errors.
+com.geemvc.i18n.notice.Notices | Object containing notices for display in the view.
