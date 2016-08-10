@@ -22,8 +22,8 @@ public class AccountController {
 To keep this example simple, we will not add any validation yet, but this is what the _accountForm_ could look like:
 
 ```java
-// Java bean for holding our account data. Check http://www.javatpoint.com/java-bean for more information
-// on Java beans.
+// Java bean for holding our account data. Check http://www.javatpoint.com/java-bean
+// for more information on Java beans.
 public class AccountForm {
     protected String username = null;
     protected String password = null;
