@@ -96,3 +96,7 @@ Your JSP or template would look like the following if you wanted to directly pop
 ```
 
 Note that we are not using the geeMVC taglibs yet. We will come to this later in the taglibs section and in "Working with Forms".
+
+***
+
+Find out how to bind and automatically populate JPA beans in the next section.
