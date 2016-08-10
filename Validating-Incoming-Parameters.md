@@ -2,11 +2,9 @@ We have seen how easy it is to bind parameters to our handler method. On numerou
 
 #####Validation Methods
 
-|Validation Method|
-|---|
-|Using the @Check annotation in the request handler.|
-|Using validation annotations directly on request handler parameters.|
-|Using validation annotations directly on bean properties.|
-|Using a custom validator to check bean.|
+1. Using the @Check annotation in the request handler.
+2. Using validation annotations directly on request handler parameters.
+3. Using validation annotations directly on bean properties.
+4. Using a custom validator to check bean.
 
 
