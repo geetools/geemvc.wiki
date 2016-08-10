@@ -1,0 +1,1 @@
+Automatically populating a JPA Bean
