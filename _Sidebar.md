@@ -17,7 +17,7 @@
     * [@Header Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#header-annotation)
     * [Binding Geemvc Context Objects (Request, Response, ...)](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#context-annotation)
   * [Binding a Bean to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-a-Bean-to-your-Handler-Method)
-    * Automatically populating a JPA Bean
+    * [Automatically Populating a JPA Bean](https://github.com/commerceboard/geemvc/wiki/Automatically-Populating-a-JPA-Bean)
   * Validating Incoming Parameters
     * @Check Annotation
     * javax.validation Annotations (@Size, @NotNull, ...)
