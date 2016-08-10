@@ -14,6 +14,9 @@ public class AccountController {
 
     @Request("add")
     public String processForm(AccountForm accountForm) {
+
+        // Form bean is processed and saved to database ...
+
         return "forward: success.jsp";
     }
 }
