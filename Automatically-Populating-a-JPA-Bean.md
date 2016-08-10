@@ -34,9 +34,91 @@ public class AccountController {
     @Request("update/{id}")
     public String updateAccount(@Data AccountBean accountBean) {
         
-        // Account bean is processed and saved to database ...
+        // Update the account bean with an injected entity manager ...
+        entityManager.merge(ticket);
         
         return "forward: success.jsp";
+    }
+}
+```
+
+### The JPA Entity Bean
+
+The following code shows an example of a JPA entity bean. Note 2 important things so that geeMVC can automatically find the correct bean:
+
+1. The bean must be annotated with _@javax.persistence.Entity_.
+2. The bean must have a field marked with the _@javax.persistence.Id_ annotation.
+
+```java
+@Entity
+@Table(name = "account")
+public class AccountBean implements Serializable {
+    private static final long serialVersionUID = 2624141428167987843L;
+
+    @Id
+    @GeneratedValue
+    protected Long id = null;
+    protected String username = null;
+    protected String password = null;
+    protected String forename = null;
+    protected String surname = null;
+    protected String email = null;
+    protected int age;
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getUsername() {
+        return username;
+    }
+
+    public void setUsername(String username) {
+        this.username = username;
+    }
+
+    public String getPassword() {
+        return password;
+    }
+
+    public void setPassword(String password) {
+        this.password = password;
+    }
+
+    public String getForename() {
+        return forename;
+    }
+
+    public void setForename(String forename) {
+        this.forename = forename;
+    }
+
+    public String getSurname() {
+        return surname;
+    }
+
+    public void setSurname(String surname) {
+        this.surname = surname;
+    }
+
+    public String getEmail() {
+        return email;
+    }
+
+    public void setEmail(String email) {
+        this.email = email;
+    }
+
+    public int getAge() {
+        return age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
     }
 }
 ```
