@@ -2,6 +2,7 @@ In the [previous section](https://github.com/commerceboard/geemvc/wiki/Mapping-R
 
 The following parameters come out of the box, although it is easily possible to define your own parameter annotations:
 
+#####Parameter Annotations
 Parameter Annotation | Description
 --- | ---
 [@PathParam](#pathparam-annotation) | Makes a path parameter available to the handler method.
@@ -47,6 +48,7 @@ public class ProductController {
     }
 }
 ```
+**&#x2912;** [Back to the top](#parameter-annotations)
 
 #####@PathParam with Regular Expressions
 
@@ -72,6 +74,7 @@ public class ProductController {
     }
 }
 ```
+**&#x2912;** [Back to the top](#parameter-annotations)
 
 #####@Param Annotation for Retrieving Query String Parameters
 
@@ -96,6 +99,7 @@ public class ProductController {
     }
 }
 ```
+**&#x2912;** [Back to the top](#parameter-annotations)
 
 #####@Cookie Annotation
 
@@ -142,6 +146,7 @@ public class ProductController {
     }
 }
 ```
+**&#x2912;** [Back to the top](#parameter-annotations)
 
 #####@Session Annotation
 
@@ -186,6 +191,8 @@ public class CustomerController {
         }
     }
 ```
+**&#x2912;** [Back to the top](#parameter-annotations)
+
 #####@Header Annotation
 
 The _@Header_ annotation allows you to pass header values to your handler method. See below for a simple example:
@@ -200,6 +207,7 @@ public class HelloWorld {
                 + "content type " + accept + ". You have come from " + referer + "!");
     }
 ```
+**&#x2912;** [Back to the top](#parameter-annotations)
 
 #####@Context Annotation
 
@@ -243,3 +251,4 @@ public class HelloWorld {
     }
 }
 ```
+**&#x2912;** [Back to the top](#parameter-annotations)
