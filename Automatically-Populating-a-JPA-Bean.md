@@ -125,4 +125,4 @@ public class AccountBean implements Serializable {
 
 ***
 
-Now that we have learnt how to bind parameters to your handler method, lets find out [how we can validate them](https://github.com/commerceboard/geemvc/wiki/Validating-Incoming-Parameters).
+Now that we have learnt how to bind parameters to our handler method, lets find out [how we can validate them](https://github.com/commerceboard/geemvc/wiki/Validating-Incoming-Parameters).
