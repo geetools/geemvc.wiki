@@ -185,3 +185,16 @@ public class CustomerController {
         }
     }
 ```
+#####@Header Annotation
+
+The _@Header_ annotation allows you to pass header values to your handler method. See below for a simple example:
+
+```java
+@Controller
+public class HelloWorld {
+
+    @Request("/hello/world")
+    public void sayHello(@Header("Accept") String accept, @Header("Host") String host, @Header("Referer") String referer) {
+        System.out.println("Hello world! You are visiting " + host + " and accepting the content type " + accept + ". You have come from " + referer + "!");
+    }
+```
