@@ -1,0 +1,1 @@
+The **Java 8 MVC Framework** geeMVC also lets you bind beans to your handler method, which is particularly useful when working with forms. geeMVC will also populate and validate the beans for you if the appropriate request parameters and validation annotations exist.
