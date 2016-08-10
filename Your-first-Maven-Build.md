@@ -1,4 +1,4 @@
-We have finally reached the stage where we can build our web-application and start the servlet-container. If you have correctly followed all the previous steps, we will be able to open up the wesbite in the browser of your choice.
+We have finally reached the stage where we can build our web-application and start the servlet-container. If you have correctly followed all the previous steps, you will be able to open up the wesbite in the browser of your choice.
 
 Lets start by opening up a command-prompt and then entering the following commands:
 
