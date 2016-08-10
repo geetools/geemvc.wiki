@@ -8,3 +8,19 @@ We have seen how easy it is to bind parameters to our handler method. On numerou
 4. Using a custom validator to check bean.
 
 ####Using the @Check annotation in your request handler.
+
+Incoming request data can be validated by annotating the request handler method using the _@Check_ annotation. _@Check_ provides the following elements:
+
+#####@Check
+|Element|Type|Default|Description|
+|---|---|---|---|
+|param|java.lang.String[]|Empty array|List of parameter names to be validated.|
+|required|boolean|false|Determines if the parameter is required.|
+|on|java.lang.String[]|Empty array|List of paths that this check is valid for.|
+|min|double|-1|Checks that a number is greater or equal to the specified minimum value.|
+|max|double|-1|Checks that a number is smaller or equal to the specified maximum value.|
+|minLength|int|-1|Checks that a string, collection or map has a minimum length of the specified value.|
+|maxLength|int|-1|Checks that a string, collection or map has a maximum length of the specified value.|
+|is|java.lang.String|Empty string|Allows script based evaluation with either simple comparison, regular expression, JavaScript, Groovy or MVEL.|
+|message|java.lang.String|empty string|Specifies a custom error message for this validation rule.|
+
