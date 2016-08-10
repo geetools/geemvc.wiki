@@ -203,7 +203,7 @@ public class HelloWorld {
 
 #####@Context Annotation
 
-The _@Context_ annotation allows you to pass context values, such as _HttpServletRequest_, _HttpServletResponse_etc., to your handler method. The following objects will be injected automatically when you use _@Context_, although geeMVC will also inject them without the annotation.
+The _@Context_ annotation allows you to pass context values, such as _HttpServletRequest_, _HttpServletResponse_ etc., to your handler method. The following objects will be injected automatically when you use _@Context_, although geeMVC will also inject them without the annotation.
 
 Context Object | Description
 --- | ---
