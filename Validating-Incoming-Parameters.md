@@ -98,7 +98,7 @@ If we had entered incorrect values instead of leaving the fields blank, geeMVC w
 
 ![Re-populated form fields after validation error](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-with-taglibs-and-data.png)
 
-The form is still not very pretty but this is easy to change with CSS as the generated HTML markup makes this very straightforward - we'll come to this later however in the section "Creating a Standard Reusable Layout for your Website". Notice how geeMVC generates CSS classes and element-ids for you to simplify working with CSS and JavasScript. Of course all classes and ids can be overriden by specifying them in the taglibs.
+The form is still not very pretty but this is easy to change with CSS as the generated HTML markup makes this very straightforward - we'll come to this later however in the section "[Creating a Standard Reusable Layout for your Website](https://github.com/commerceboard/geemvc/wiki/Creating-a-Standard-Reusable-Layout-for-your-Website)". Notice how geeMVC generates CSS classes and element-ids for you to simplify working with CSS and JavasScript. Of course all classes and ids can be overriden by specifying them in the taglibs.
 
 ```html
 <h3>Please enter your username and password:</h3>
