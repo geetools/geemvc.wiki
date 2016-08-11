@@ -98,7 +98,7 @@ If we had entered incorrect values instead of leaving the fields blank, geeMVC w
 
 ![Re-populated form fields after validation error](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-with-taglibs-and-data.png)
 
-The form is still not very pretty but this is easy to change with CSS as the generated HTML markup makes this very straightforward - we'll come to this layer however in the section "Creating a Standard Reusable Layout for your Website":
+The form is still not very pretty but this is easy to change with CSS as the generated HTML markup makes this very straightforward - we'll come to this later however in the section "Creating a Standard Reusable Layout for your Website":
 
 ```html
 <h3>Please enter your username and password:</h3>
