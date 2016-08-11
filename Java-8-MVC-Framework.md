@@ -18,6 +18,6 @@ Basically geeMVC aims to:
 
 * provide developers with a framework that supports them in keeping a clean, maintainable structure, without it becoming a painful, complex rule-book,
 * let developers get their work done fast and puts the application at the center,
-* let developers customize every aspect to meet their needs, rather than being didactic
+* let developers customize every aspect to meet their needs, rather than being didactic,
 * make it fun to build web applications with a framework architecture that is known to most developers.
 
