@@ -99,7 +99,7 @@ Your JSP or template would look like the following if you wanted to directly pop
 </form>
 ```
 
-Note that we are not using the geeMVC taglibs yet. We will come to this later in the taglibs section and in "Working with Forms".
+Note that we are not using the geeMVC taglibs yet. We will come to that later in the taglibs section and in "Working with Forms".
 
 ***
 
