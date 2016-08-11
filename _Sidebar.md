@@ -29,7 +29,7 @@
     * Redirecting to another URI
       * Flash Variables
     * Streaming Data to the Client (Images, Files etc.)
-  * i18n
+  * [i18n](https://github.com/commerceboard/geemvc/wiki/i18n)
   * Working with Forms
     * Mapping a Form to a Request Handler
     * Using Geemvc Taglibs
