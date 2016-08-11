@@ -25,3 +25,40 @@ Incoming request data can be validated by annotating the request handler method 
 |message|java.lang.String|empty string|Specifies a custom error message for this validation rule.|
 
 In the previous section [Binding a Bean to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-a-Bean-to-your-Handler-Method) we created a controller and form bean for holding our form values. Subsequently we extended our controller with a new [update handler method and a JPA bean](https://github.com/commerceboard/geemvc/wiki/Automatically-Populating-a-JPA-Bean). Now lets extend the controller class again and add the _@Check_ validation rules.
+
+The controller now looks like this:
+
+```java
+// @Check validation rules can be set on the class level or on the method handler level.
+@Check(param = "accountForm.username", required = true, minLength = 8, maxLength = 30, on = "/add")
+@Check(param = "accountForm.password", required = true, minLength = 8, maxLength = 30, on = "/add")
+
+@Controller
+@Request("/accounts")
+public class AccountController {
+
+    @Request("form")
+    public String showForm() {
+        return "forward: account/form";
+    }
+
+    @Request(path = "add", onError = "account/form")
+    public String createAccount(AccountForm accountForm) {
+
+        // Form bean is processed and saved to database ...
+
+        return "forward: account/success";
+    }
+
+    // Here we set the @Check validation rule on the method handler level.
+    @Check(param = "accountForm.forename", minLength = 3, maxLength = 30)
+    @Check(param = "accountForm.surname", minLength = 3, maxLength = 30)
+    @Request(path = "update/{id}", onError = "account/form")
+    public String updateAccount(@Data AccountBean accountBean) {
+
+        // Account bean is processed and saved to database ...
+
+        return "forward: account/success";
+    }
+}
+```
