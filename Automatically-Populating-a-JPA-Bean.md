@@ -14,6 +14,8 @@ geeMVC recognizes a JPA bean by looking for its _@javax.persistence.Entity_ anno
 If request parameters exist for that bean, i.e. _beanName.propertyName_, these will automatically override the existing bean values. In your controller you will now have the updated bean object and you simply need to tell the _javax.persistence.EntityManager_ to update the database.
 
 ```java
+package com.example;
+
 @Controller
 @Request("/accounts")
 public class AccountController {
@@ -50,6 +52,8 @@ The following code shows an example of a JPA entity bean. Note two important thi
 2. The bean must have a field marked with the _@javax.persistence.Id_ annotation.
 
 ```java
+package com.example;
+
 @Entity
 @Table(name = "account")
 public class AccountBean implements Serializable {
