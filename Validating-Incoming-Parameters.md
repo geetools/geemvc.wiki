@@ -81,10 +81,15 @@ This is how our JSP form page would look like with taglibs:
 
 <!-- Simple form with 2 fields. -->
 <f:form action="/accounts/add">
-
 	<!-- geeMVC will automatically populate these for you in the form bean. -->
 	<f:text name="accountForm.username" label="Username" />
 	<f:password name="accountForm.password" label="Password" />
 	<input type="submit" value="Send form!" />
 </f:form>
 ```
+
+This will not only show our error messages, but also create the general HTML markup, including labels. If we had not passed our labels manually here, geeMVC would look for them in the corresponding _message.properties_ - but more on that later in the i18n section.
+
+The result should look something like this now after leaving t he fields blank again:
+
+![JSP with taglibs](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-with-taglibs.png)
