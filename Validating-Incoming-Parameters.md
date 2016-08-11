@@ -24,3 +24,4 @@ Incoming request data can be validated by annotating the request handler method 
 |is|java.lang.String|Empty string|Allows script based evaluation with either simple comparison, regular expression, JavaScript, Groovy or MVEL.|
 |message|java.lang.String|empty string|Specifies a custom error message for this validation rule.|
 
+In the previous section [Binding a Bean to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-a-Bean-to-your-Handler-Method) we created a controller and form bean for holding our form values. Subsequently we extended our controller with a new [update handler method and a JPA bean](https://github.com/commerceboard/geemvc/wiki/Automatically-Populating-a-JPA-Bean). Now lets extend the controller class again and add the _@Check_ validation rules.
