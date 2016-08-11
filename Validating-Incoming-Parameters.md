@@ -94,6 +94,6 @@ The result should look something like this now after leaving the fields blank ag
 
 ![JSP with taglibs](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-with-taglibs.png)
 
-If we had entered incorrect values instead of leaving the fields blank, geeMVC would automatically re-populate them:
+If we had entered incorrect values instead of leaving the fields blank, geeMVC would automatically re-populate them. The password field of course is exempt from this for security reasons. See below:
 
 ![Re-populated form fields after validation error](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-with-taglibs-and-data.png)
