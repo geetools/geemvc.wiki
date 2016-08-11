@@ -62,3 +62,7 @@ public class AccountController {
     }
 }
 ```
+
+If you have followed the previous steps and made the validation changes accordingly, try starting the servlet-container again with ```mvn jetty:run``` and then opening up ```http://localhost:8080/accounts/form``` in your browser. You should see the following form:
+
+![Account Form](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-webpage.png)
