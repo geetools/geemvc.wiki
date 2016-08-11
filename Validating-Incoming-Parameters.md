@@ -73,7 +73,7 @@ If you have followed the previous steps and made the validation changes accordin
 
 Notice how when we leave the fields blank and send off the form, you simply get sent back to the form page with no errors being shown? The reason you are being sent back to the form is because geeMVC has validated your data and knows that both fields are required. And because you specified ```onError="account/form"``` in your _@Request_ annotation, geeMVC knows where to go when a validation error occurs. OK, but why are we not seeing validation errors? This is simply because we are not using geeMVC taglibs for creating our form yet. If we were, geeMVC would automatically display the errors for you. We'll improve on this next.
 
-This is how our JSP form page would look like with taglibs:
+This is how our JSP form page looks like with taglibs:
 ```jsp
 <%@ taglib uri="http://geetools.com/jsp/geemvc/form" prefix="f" %>
 
@@ -93,3 +93,7 @@ This will not only show our error messages, but also create the general HTML mar
 The result should look something like this now after leaving the fields blank again:
 
 ![JSP with taglibs](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-with-taglibs.png)
+
+If we had entered incorrect values instead of leaving the fields blank, geeMVC automatically re-populates them:
+
+![Re-populated form fields after validation error](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-with-taglibs-and-data.png)
