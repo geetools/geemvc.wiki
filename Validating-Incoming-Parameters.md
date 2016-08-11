@@ -29,6 +29,8 @@ In the previous section [Binding a Bean to your Handler Method](https://github.c
 The controller now looks like this:
 
 ```java
+package com.example;
+
 // @Check validation rules can be set on the class level or on the method handler level.
 @Check(param = "accountForm.username", required = true, minLength = 8, maxLength = 30, on = "/add")
 @Check(param = "accountForm.password", required = true, minLength = 8, maxLength = 30, on = "/add")
