@@ -129,4 +129,4 @@ The form is still not very pretty but this is easy to change with CSS as the gen
 	<input type="submit" value="Send form!" />
 </form>
 ```
-**&#x2912;** [Back to the top](#Validation-Methods)
+**&#x2912;** [Back to the top](#validation-methods)
