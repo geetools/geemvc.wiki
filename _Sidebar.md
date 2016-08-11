@@ -34,7 +34,7 @@
     * Mapping a Form to a Request Handler
     * Using Geemvc Taglibs
     * Displaying Form Errors and Notices.
-  * Creating a Standard Reusable Layout for your Website  
+  * [Creating a Standard Reusable Layout for your Website](https://github.com/commerceboard/geemvc/wiki/Creating-a-Standard-Reusable-Layout-for-your-Website)
   * Working with Interceptors
     * The Around Interceptor
     * The Lifecycle Interceptor
