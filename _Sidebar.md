@@ -38,8 +38,8 @@
   * Working with Interceptors
     * The Around Interceptor
     * The Lifecycle Interceptor
-  * Customizing Geemvc
-    * Overriding Geemvc Classes
+  * Customizing geeMVC
+    * Overriding geeMVC Classes
     * Implementing your own Reflections Object
     * Providing a Custom Injector
     * Providing your own Caching Implementation
@@ -53,3 +53,5 @@
   * Working with Eclipse
     * [Converting your Project into a Maven Project](https://github.com/commerceboard/geemvc/wiki/Converting-your-Project-into-a-Maven-Project)
     * [Creating a Class](https://github.com/commerceboard/geemvc/wiki/Creating-a-new-Class-in-Eclipse)
+  * General
+    * [Java 8+ MVC Framework](https://github.com/commerceboard/geemvc/wiki/Creating-a-new-Class-in-Eclipse)
