@@ -23,6 +23,12 @@ _**pom.xml**_:
 	<version>1.0-SNAPSHOT</version>
 	<packaging>war</packaging>
 
+	<properties>
+		<maven.compiler.source>1.8</maven.compiler.source>
+		<maven.compiler.target>1.8</maven.compiler.target>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+	</properties>
+
 	<dependencies>
 		<!-- geeMVC Framework -->
 		<dependency>
@@ -37,19 +43,22 @@ _**pom.xml**_:
 			<scope>provided</scope>
 		</dependency>
 		<dependency>
+			<groupId>javax.servlet.jsp</groupId>
+			<artifactId>jsp-api</artifactId>
+			<version>2.1</version>
+			<scope>provided</scope>
+		</dependency>
+		<dependency>
 			<groupId>javax.servlet</groupId>
 			<artifactId>jstl</artifactId>
 			<version>1.2</version>
 		</dependency>
 	</dependencies>
 
-	<!-- 
-		Embedded Jetty Webserver. This will allow us to test our 
-		hello-world application without having to install a webserver first.
-		
-		In order to start Jetty, simply execute "mvn jetty:run" on the command-line.
-		Then open up http://localhost:8080/hello/world in your browser.
-	-->
+	<!-- Embedded Jetty Webserver. This will allow us to test our hello-world 
+		application without having to install a webserver first. In order to start 
+		Jetty, simply execute "mvn jetty:run" on the command-line. Then open up http://localhost:8080/hello/world 
+		in your browser. -->
 	<build>
 		<plugins>
 			<plugin>
