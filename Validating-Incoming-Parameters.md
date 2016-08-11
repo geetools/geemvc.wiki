@@ -66,3 +66,5 @@ public class AccountController {
 If you have followed the previous steps and made the validation changes accordingly, try starting the servlet-container again with ```mvn jetty:run``` and then opening up ```http://localhost:8080/accounts/form``` in your browser. You should see the following form:
 
 ![Account Form](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-webpage.png)
+
+Notice how when we leave the fields blank and send off the form, you simply get sent back to the form page with no errors being shown? The reason you are being sent back to the form is because geeMVC has validated your data and knows that both fields are required. And because you specified ```onError="account/form"``` in your _@Request_ annotation, geeMVC knows where to go when a validation error occurs. OK, but why are we not seeing validation errors? This is simply because we are not using geeMVC taglibs for creating our form yet. If we were, geeMVC would automatically display the errors for you. We'll improve on this next.
