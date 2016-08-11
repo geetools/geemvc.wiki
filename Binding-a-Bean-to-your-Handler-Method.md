@@ -94,7 +94,7 @@ Your JSP or template would look like the following if you wanted to directly pop
 <form action="/accounts/add">
 	<!-- geeMVC will automatically populate these for you in the form bean. -->
 	Username: <input type="text" name="accountForm.username" /><br/>
-	Password:  <input type="password" name="accountForm.password" /><br/>
+	Password: <input type="password" name="accountForm.password" /><br/>
 	<input type="submit" value="Send form!" />
 </form>
 ```
