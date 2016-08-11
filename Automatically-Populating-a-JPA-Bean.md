@@ -20,24 +20,24 @@ public class AccountController {
 
     @Request("form")
     public String showForm() {
-        return "forward: account/form.jsp";
+        return "forward: account/form";
     }
 
-    @Request("add")
-    public String processForm(AccountForm accountForm) {
-        
+    @Request(path = "add")
+    public String createAccount(AccountForm accountForm) {
+
         // Form bean is processed and saved to database ...
-        
-        return "forward: success.jsp";
+
+        return "forward: account/success";
     }
 
-    @Request("update/{id}")
+    @Request(path = "update/{id}")
     public String updateAccount(@Data AccountBean accountBean) {
-        
+
         // Update the account bean with an injected entity manager ...
-        entityManager.merge(ticket);
-        
-        return "forward: success.jsp";
+        entityManager.merge(accountBean);
+
+        return "forward: account/success";
     }
 }
 ```
