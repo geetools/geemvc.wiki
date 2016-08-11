@@ -87,7 +87,7 @@ public class AccountForm {
 
 Your JSP or template would look like the following if you wanted to directly populate your bean with geeMVC:
 
-__/WEB-INF/jsp/pages/account/form.jsp__
+_/WEB-INF/jsp/pages/account/form.jsp_
 ```html
 <h3>Please enter your username and password:</h3>
 
