@@ -97,3 +97,35 @@ The result should look something like this now after leaving the fields blank ag
 If we had entered incorrect values instead of leaving the fields blank, geeMVC would automatically re-populate them. The password field of course is exempt from this for security reasons. See below:
 
 ![Re-populated form fields after validation error](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/account-form-with-taglibs-and-data.png)
+
+The form is still not very pretty but this is easy to change with CSS as the generated HTML markup makes this very straightforward - we'll come to this layer however in the section "Creating a Standard Reusable Layout for your Website":
+
+```html
+<h3>Please enter your username and password:</h3>
+
+<!-- Simple form with 2 fields. -->
+<form id="el-create-account" name="create_account"
+	action="/accounts/add">
+
+	<!-- geeMVC will automatically populate these for you in the form bean. -->
+	<fieldset id="fs-el-account-form-username" class="form-field has-error">
+		<label for="el-account-form-username">Username</label>
+		<div>
+			<input id="el-account-form-username" name="accountForm.username"
+				value="abc" class="form-el" type="text" /><small class="error">
+				Please ensure that Username has a minimum length of 8.</small>
+		</div>
+	</fieldset>
+
+	<fieldset id="fs-el-account-form-password" class="form-field has-error">
+		<label for="el-account-form-password">Password</label>
+		<div>
+			<input id="el-account-form-password" name="accountForm.password"
+				class="form-el" type="password" value="" /><small class="error">
+				Please ensure that Password has a minimum length of 8.</small>
+		</div>
+	</fieldset>
+
+	<input type="submit" value="Send form!" />
+</form>
+```
