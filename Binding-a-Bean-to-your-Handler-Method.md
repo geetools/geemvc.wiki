@@ -9,15 +9,15 @@ public class AccountController {
 
     @Request("form")
     public String showForm() {
-        return "forward: account/form.jsp";
+        return "forward: account/form";
     }
 
-    @Request("add")
-    public String processForm(AccountForm accountForm) {
+    @Request(path = "add", onError = "account/form")
+    public String createAccount(AccountForm accountForm) {
 
         // Form bean is processed and saved to database ...
 
-        return "forward: success.jsp";
+        return "forward: account/success";
     }
 }
 ```
