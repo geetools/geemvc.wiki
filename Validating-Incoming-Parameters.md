@@ -155,8 +155,8 @@ Annotation|Description|Example
 Let's start again by creating a concrete example. First we will add a new handler method to our AccountController:
 
 ```java
-    @Request("view/{id}")
-    public View viewAccount(@Required @PathParam Long id, Errors errors, Notices notices) {
+    @Request("view")
+    public View viewAccount(@Required @Param Long id, Errors errors, Notices notices) {
         // Add global error.
         if (!errors.isEmpty()) {
             errors.add("Unable to find account for the provided data.");
