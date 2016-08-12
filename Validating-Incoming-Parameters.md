@@ -151,5 +151,38 @@ Annotation|Description|Example
 @Size|Checks that a String, Collection or Map has a minimum and/or maximum length of the specified value.|@Size(min=2, max=30) String forename;
 @Required|Additional annotation that checks for a none-empty value.|@Required String username;
 
+**Example***
+Let's start again by creating a concrete example. First we will add a new handler method to our AccountController:
+
+```java
+    @Request("view/{id}")
+    public View viewAccount(@Required @PathParam Long id, Errors errors, Notices notices) {
+        // Add global error.
+        if (!errors.isEmpty()) {
+            errors.add("Unable to find account for the provided data.");
+        } else {
+            notices.add("Perfect, your account id is {0}!", id);
+        }
+
+        AccountBean account = null;
+
+        // If an id exists we'll pretend to get an account object from the database.
+        if (id != null) {
+            account = new AccountBean();
+            account.setId(id);
+            account.setForename("Tom");
+            account.setSurname("Smith");
+            account.setUsername("tom.smith");
+        }
+
+        // Finally we'll bind the account object to the view.
+        return Views.forward("account/view")
+                .bind("account", account);
+    }
+```
+
+In this case we are not forwarding to an error page or back to a form, but instead add a message to the Errors object. If no validation errors exist, we simply add a success message to our Notices object and create an Account object that we bind to the view.
+
+
 
 **&#x2912;** [Back to the top](#validation-methods)
