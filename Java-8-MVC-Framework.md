@@ -4,7 +4,7 @@ Let's start with the term _framework_ in the software sense. A framework can be 
 
 A framework _implementation_ like geeMVC provides the tools or building blocks necessary to comfortably build an application with a clear structure that can be followed by the whole development team.
 
-Now lets cover the *MVC* part. First of all MVC stands for:
+Now let's cover the *MVC* part. First of all MVC stands for:
 
 Abbr.|Name|Description
 ---|---|---
