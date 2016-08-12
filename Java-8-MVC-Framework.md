@@ -12,6 +12,8 @@ M|Model|This is usually the domain or service layer and contains the complex bus
 V|View|This is the frontend part. In a Java web application this would usually consist of a JSP or a template and contain HTML, JavaScript and CSS. 
 C|Controller|The controller basically controls the flow of the application and takes over the communication between the view and model layers. The controller should not contain any complex business logic or database accesses.
 
+As you can see, the **MVC pattern** is made up of 3 layers, and as such, gives the developer a guideline of where to place his or her objects. The MVC pattern is simple and easy to understand and supports a clean separation of code, thereby enhancing maintainability considerably.
+
 The **Java 8+ MVC framework** geeMVC mainly plays the part of the _controller_. In a sense it helps you control the flow of your application with very little boiler-plate code. There are excellent model and view technologies out there so we did not feel the need to reinvent those. geeMVC does however offer excellent taglibs for creating form functionality with minimal fuss - in fact, it almost creates all the HTML for you! In order to better support the model layer, geeMVC also comes with some very good JPA functionality that automatically fetches your entity beans and updates them with the incoming form-data accordingly.
 
 Basically geeMVC aims to:
