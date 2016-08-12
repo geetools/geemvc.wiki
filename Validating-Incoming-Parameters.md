@@ -133,7 +133,7 @@ The form is still not very pretty but this is easy to change with CSS as the gen
 
 ####Using validation annotations directly on request handler parameters.
 
-In this section you will learn how to validate handler method parameters. Although you can use the _@Check_ annotation here too, a recommended practice is to use the javax.validation.constraints annotations. To make life easier we have also added _@Required_ as javax.validation.constraints.NotNull is not very useful when parameters are mostly not null anyway. _@Required_ will check for emptiness, rather than not-null. The following javax.validation annotations are currently supported by geeMVC:
+In this section you will learn how to validate handler method parameters. Although you can use the _@Check_ annotation here too, a recommended practice is to use the javax.validation.constraints annotations. geeMVC comes with an additional annotation with the name _@Required_ as javax.validation.constraints.NotNull is not very useful when parameters are mostly not null anyway. _@Required_ will check for emptiness, rather than not-null. The following javax.validation.constraints annotations are currently supported by geeMVC:
 
 Annotation|Description|Example
 ---|---|---
@@ -149,4 +149,4 @@ Annotation|Description|Example
 @Past|The value of the parameter must be a date in the past.|@Past Date birthday;
 @Pattern|The value of the parameter must match the provided regular expression.|@Pattern(regexp="[\\d]{5}") String zipCode;
 @Size|Checks that a String, Collection or Map has a minimum and/or maximum length of the specified value.|@Size(min=2, max=30) String forename;
-@Required|Checks for a none-empty value.|@Required String username;
+@Required|Additional annotation that checks for a none-empty value.|@Required String username;
