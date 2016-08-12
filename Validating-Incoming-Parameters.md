@@ -130,3 +130,23 @@ The form is still not very pretty but this is easy to change with CSS as the gen
 </form>
 ```
 **&#x2912;** [Back to the top](#validation-methods)
+
+####Using validation annotations directly on request handler parameters.
+
+In this section you will learn how to validate handler method parameters. Although you can use the _@Check_ annotation here too, a recommended practice is to use the javax.validation annotations. To make life easier we have also added _@Required_ as javax.validation.constraints.NotNull is not very useful when parameters are mostly not null anyway. _@Required_ will check for emptiness, rather than not-null. The following javax.validation annotations are currently supported by geeMVC:
+
+Annotation|Description|Example
+---|---|---
+@AssertFalse|The value of the parameter must be false.|@AssertFalse boolean isInactive;
+@AssertTrue|The value of the parameter must be true.|@AssertTrue boolean isActive;
+@DecimalMax|The value of the parameter must be a decimal and lower or equal to the specified element value.|@DecimalMax("1000.00") BigDecimal price;
+@DecimalMin|The value of the parameter must be a decimal and greater or equal to the specified element value.|@DecimalMin("10.00") BigDecimal price;
+@Future|The value of the parameter must be a date in the future.|@Future Date deliveryDate;
+@Max|The value of the parameter must be an integer and lower or equal to the specified element value.|@Max(30) int qty;
+@Min|The value of the parameter must be an integer and greater or equal to the specified element value.|@Min(10) int qty;
+@NotNull|The value of the parameter must not be null.|@NotNull Long id;
+@Null|The value of the parameter must be null.|@NotNull String mustBeNull;
+@Past|The value of the parameter must be a date in the past.|@Past Date birthday;
+@Pattern|The value of the parameter must match the provided regular expression.|@Pattern(regexp="[\\d]{5}") String zipCode;
+@Size|Checks that a String, Collection or Map has a minimum and/or maximum length of the specified value.|@Size(min=2, max=30) String forename;
+@Required|Checks for a none-empty value.|@Required String username;
