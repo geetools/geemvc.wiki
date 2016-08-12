@@ -145,9 +145,9 @@ Annotation|Description|Example
 @Max|The value of the parameter must be an integer and lower or equal to the specified element value.|@Max(30) int qty;
 @Min|The value of the parameter must be an integer and greater or equal to the specified element value.|@Min(10) int qty;
 @NotNull|The value of the parameter must not be null.|@NotNull Long id;
-@Null|The value of the parameter must be null.|@NotNull String mustBeNull;
+@Null|The value of the parameter must be null.|@Null String mustBeNull;
 @Past|The value of the parameter must be a date in the past.|@Past Date birthday;
-@Pattern|The value of the parameter must match the provided regular expression.|@Pattern(regexp="[\\d]{5}") String zipCode;
+@Pattern|The value of the parameter must match the provided regular expression.|@Pattern(regexp="[\\\\d]{5}") String zipCode;
 @Size|Checks that a String, Collection or Map has a minimum and/or maximum length of the specified value.|@Size(min=2, max=30) String forename;
 @Required|Additional annotation that checks for a none-empty value.|@Required String username;
 
