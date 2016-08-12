@@ -133,7 +133,7 @@ The form is still not very pretty but this is easy to change with CSS as the gen
 
 ####Using validation annotations directly on request handler parameters.
 
-In this section you will learn how to validate handler method parameters. Although you can use the _@Check_ annotation here too, a recommended practice is to use the javax.validation annotations. To make life easier we have also added _@Required_ as javax.validation.constraints.NotNull is not very useful when parameters are mostly not null anyway. _@Required_ will check for emptiness, rather than not-null. The following javax.validation annotations are currently supported by geeMVC:
+In this section you will learn how to validate handler method parameters. Although you can use the _@Check_ annotation here too, a recommended practice is to use the javax.validation.constraints annotations. To make life easier we have also added _@Required_ as javax.validation.constraints.NotNull is not very useful when parameters are mostly not null anyway. _@Required_ will check for emptiness, rather than not-null. The following javax.validation annotations are currently supported by geeMVC:
 
 Annotation|Description|Example
 ---|---|---
