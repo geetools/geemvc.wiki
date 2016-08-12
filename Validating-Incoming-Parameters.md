@@ -219,3 +219,7 @@ If you add the missing id parameter to the URI (```http://localhost:8080/account
 ![Account view page without validation error](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/view-account-without-error.png)
 
 **&#x2912;** [Back to the top](#validation-methods)
+
+####Using validation annotations directly on bean properties.
+When you are using form beans it makes sense to add your validation rules directly on the fields or properties. In this section we will improve our form bean by adding some validation rules.
+
