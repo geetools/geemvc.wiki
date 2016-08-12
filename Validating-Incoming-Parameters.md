@@ -210,7 +210,7 @@ _/WEB-INF/jsp/pages/account/view.jsp_
 </c:if>
 ```
 
-We have included two JSTL taglibs, which come in very handy for formatting and interacting with our objects. Once done, restart the servlet container and enter ```http://localhost:8080/accounts/view/``` into you browser. As expected, you should now see an error message:
+We have included two JSTL taglibs, which come in very handy for formatting and interacting with our objects. Once done, restart the servlet container and enter ```http://localhost:8080/accounts/view/``` into your browser. As expected, you should now see an error message:
 
 ![Account view page with validation error](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/view-account-with-error.png)
 
