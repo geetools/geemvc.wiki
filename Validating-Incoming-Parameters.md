@@ -181,7 +181,7 @@ Let's start again by creating a concrete example. First we will add a new handle
     }
 ```
 
-In this case we are not forwarding to an error page or back to a form, but instead add a message to the Errors object. If no validation errors exist, we simply add a success message to our Notices object and create an Account object that we bind to the view.
+In this case we are not forwarding to an error page or back to a form, but instead add a message to the Errors object. If no validation errors exist, we simply add a success message to our Notices object and create an Account bean that we bind to the view.
 
 
 
