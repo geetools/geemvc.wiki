@@ -150,3 +150,6 @@ Annotation|Description|Example
 @Pattern|The value of the parameter must match the provided regular expression.|@Pattern(regexp="[\\d]{5}") String zipCode;
 @Size|Checks that a String, Collection or Map has a minimum and/or maximum length of the specified value.|@Size(min=2, max=30) String forename;
 @Required|Additional annotation that checks for a none-empty value.|@Required String username;
+
+
+**&#x2912;** [Back to the top](#validation-methods)
