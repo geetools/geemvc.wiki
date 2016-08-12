@@ -181,8 +181,9 @@ Let's start again by creating a concrete example. First we will add a new handle
     }
 ```
 
-In this case we are not forwarding to an error page or back to a form, but instead add a message to the Errors object. If no validation errors exist, we simply add a success message to our Notices object and create an Account bean that we bind to the view. Here is our view:
+In this case we are not forwarding to an error page or back to a form, but instead add a message to the Errors object. If no validation errors exist, we simply add a success message to our Notices object and create an Account bean that we bind to our view.:
 
+_/WEB-INF/jsp/pages/account/view.jsp_
 ```java
 <!-- Useful JSTL taglibs. -->
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c"%>
@@ -209,7 +210,7 @@ In this case we are not forwarding to an error page or back to a form, but inste
 </c:if>
 ```
 
-We have included two JSTL taglibs which come in very handy for formatting and interacting with your objects. Once done restart the servlet container and enter ```http://localhost:8080/accounts/view/``` into you browser. As expected, you should now see an error message:
+We have included two JSTL taglibs, which come in very handy for formatting and interacting with our objects. Once done, restart the servlet container and enter ```http://localhost:8080/accounts/view/``` into you browser. As expected, you should now see an error message:
 
 ![Account view page with validation error](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/view-account-with-error.png)
 
