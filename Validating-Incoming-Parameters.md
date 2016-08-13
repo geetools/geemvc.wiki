@@ -233,3 +233,28 @@ When you are using form beans it makes sense to add your validation rules direct
         return "forward: account/success";
     }
 ```
+
+Now we'll add some validation rules to our bean.
+
+```java
+public class AccountForm implements Serializable {
+    private static final long serialVersionUID = 1883126717314828072L;
+
+    protected String username = null;
+    protected String password = null;
+    protected String forename = null;
+    protected String surname = null;
+    
+    @Required
+    @Pattern(regexp = "^\\S+@\\S+$")
+    @On("/add")
+    protected String email = null;
+    @Min(18)
+    @On("/add")
+    protected int age;
+
+    // ...
+```
+
+Notice that we are also telling geeMVC _when_ to validate using the _@On_ annotation. Alternatively, you could replace the 3 annotations above the email field with just 1 _@Check_ annotation.
+
