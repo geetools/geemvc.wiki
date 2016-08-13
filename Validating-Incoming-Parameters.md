@@ -184,7 +184,7 @@ Let's start again by creating a concrete example. First we will add a new handle
 In this case we are not forwarding to an error page or back to a form, but instead add a message to the Errors object. If no validation errors exist, we simply add a success message to our Notices object and create an Account bean that we bind to our view.
 
 _/WEB-INF/jsp/pages/account/view.jsp_
-```java
+```jsp
 <!-- Useful JSTL taglibs. -->
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c"%>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt"%>
@@ -221,5 +221,15 @@ If you add the missing id parameter to the URI (```http://localhost:8080/account
 **&#x2912;** [Back to the top](#validation-methods)
 
 ####Using validation annotations directly on bean properties.
-When you are using form beans it makes sense to add your validation rules directly on the fields or properties. In this section we will improve our form bean by adding some validation rules.
+When you are using form beans it makes sense to add your validation rules directly on the fields or properties. In this section we will improve our form bean by adding some validation rules. In the following example we will begin by extending our _createAccount()_ handler method. If we want geeMVC to ensure the validity of our bean, we must tell it to do so with the @Valid annotation. 
 
+```java
+    // We have added the @Valid annotation to the form bean.
+    @Request(path = "add", onError = "account/form")
+    public String createAccount(@Valid AccountForm accountForm) {
+
+        // Form bean is processed and saved to database ...
+
+        return "forward: account/success";
+    }
+```
