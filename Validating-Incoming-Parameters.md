@@ -259,3 +259,21 @@ public class AccountForm implements Serializable {
 
 Notice that we are also telling geeMVC _when_ to validate using the _@On_ annotation. Alternatively, you could replace the 3 annotations above the email field with just 1 _@Check_ annotation.
 
+Our HTML form does not have the new fields yet, so let's add them now:
+
+```jsp
+<%@ taglib uri="http://geetools.com/jsp/geemvc/form" prefix="f" %>
+
+<h3>Please enter your username and password:</h3>
+
+<!-- Simple form with 2 fields. -->
+<f:form action="/accounts/add">
+
+	<!-- geeMVC will automatically populate these for you in the form bean. -->
+	<f:text name="accountForm.username" label="Username" />
+	<f:password name="accountForm.password" label="Password" />
+	<f:text name="accountForm.age" label="Age" />
+	<f:text name="accountForm.email" label="Email" />
+	<input type="submit" value="Send form!" />
+</f:form>
+```
