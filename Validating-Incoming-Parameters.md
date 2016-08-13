@@ -277,3 +277,5 @@ Our HTML form does not have the new fields yet, so let's add them now:
 	<input type="submit" value="Send form!" />
 </f:form>
 ```
+Again, you can check the result by running ```mvn jetty:run``` and then opening up ```http://localhost:8080/accounts/form``` in your browser.
+
