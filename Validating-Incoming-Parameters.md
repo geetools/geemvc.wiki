@@ -249,6 +249,7 @@ public class AccountForm implements Serializable {
     @Pattern(regexp = "^\\S+@\\S+$")
     @On("/add")
     protected String email = null;
+
     @Min(18)
     @On("/add")
     protected int age;
