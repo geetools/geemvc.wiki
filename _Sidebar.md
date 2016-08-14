@@ -1,24 +1,24 @@
 * User's Guide
-  * [Motivation](https://github.com/commerceboard/geemvc/wiki/Motivation-Behind-geeMVC)
-  * [Prerequisites](https://github.com/commerceboard/geemvc/wiki/Prerequisites)
-  * [Getting Started](https://github.com/commerceboard/geemvc/wiki/Getting-Started)
-    * [Setting up your Webapp](https://github.com/commerceboard/geemvc/wiki/Setting-up-your-Webapp)
-    * [Your first Controller](https://github.com/commerceboard/geemvc/wiki/Your-first-Controller)
-    * [Your first JSP Page](https://github.com/commerceboard/geemvc/wiki/Your-first-JSP-Page)
-    * [Your first Maven Build](https://github.com/commerceboard/geemvc/wiki/Your-first-Maven-Build)
-  * [Mapping Requests to your Controller](https://github.com/commerceboard/geemvc/wiki/Mapping-Requests-to-your-Controller)
-    * [@Controller Annotation](https://github.com/commerceboard/geemvc/wiki/The-Controller-Annotation)
-    * [@Request Annotation](https://github.com/commerceboard/geemvc/wiki/The-Request-Annotation)
-  * [Binding Parameters to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method)
-    * [@PathParam Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#pathparam-annotation)
-    * [@Param Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#param-annotation-for-retrieving-query-string-parameters)
-    * [@Cookie Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#cookie-annotation)
-    * [@Session Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#session-annotation)
-    * [@Header Annotation](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#header-annotation)
-    * [Binding Geemvc Context Objects (Request, Response, ...)](https://github.com/commerceboard/geemvc/wiki/Binding-Parameters-to-your-Handler-Method#context-annotation)
-  * [Binding a Bean to your Handler Method](https://github.com/commerceboard/geemvc/wiki/Binding-a-Bean-to-your-Handler-Method)
-    * [Automatically Populating a JPA Bean](https://github.com/commerceboard/geemvc/wiki/Automatically-Populating-a-JPA-Bean)
-  * [Validating Incoming Parameters](https://github.com/commerceboard/geemvc/wiki/Validating-Incoming-Parameters)
+  * [Motivation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Motivation-Behind-geeMVC)
+  * [Prerequisites](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Prerequisites)
+  * [Getting Started](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Getting-Started)
+    * [Setting up your Webapp](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Setting-up-your-Webapp)
+    * [Your first Controller](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Your-first-Controller)
+    * [Your first JSP Page](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Your-first-JSP-Page)
+    * [Your first Maven Build](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Your-first-Maven-Build)
+  * [Mapping Requests to your Controller](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Mapping-Requests-to-your-Controller)
+    * [@Controller Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/The-Controller-Annotation)
+    * [@Request Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/The-Request-Annotation)
+  * [Binding Parameters to your Handler Method](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Binding-Parameters-to-your-Handler-Method)
+    * [@PathParam Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Binding-Parameters-to-your-Handler-Method#pathparam-annotation)
+    * [@Param Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Binding-Parameters-to-your-Handler-Method#param-annotation-for-retrieving-query-string-parameters)
+    * [@Cookie Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Binding-Parameters-to-your-Handler-Method#cookie-annotation)
+    * [@Session Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Binding-Parameters-to-your-Handler-Method#session-annotation)
+    * [@Header Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Binding-Parameters-to-your-Handler-Method#header-annotation)
+    * [Binding Geemvc Context Objects (Request, Response, ...)](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Binding-Parameters-to-your-Handler-Method#context-annotation)
+  * [Binding a Bean to your Handler Method](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Binding-a-Bean-to-your-Handler-Method)
+    * [Automatically Populating a JPA Bean](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Automatically-Populating-a-JPA-Bean)
+  * [Validating Incoming Parameters](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters)
     * @Check Annotation
     * javax.validation Annotations (@Size, @NotNull, ...)
     * Creating a Custom Validator
@@ -29,12 +29,12 @@
     * Redirecting to another URI
       * Flash Variables
     * Streaming Data to the Client (Images, Files etc.)
-  * [i18n](https://github.com/commerceboard/geemvc/wiki/i18n)
+  * [i18n](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/i18n)
   * Working with Forms
     * Mapping a Form to a Request Handler
     * Using Geemvc Taglibs
     * Displaying Form Errors and Notices.
-  * [Creating a Standard Reusable Layout for your Website](https://github.com/commerceboard/geemvc/wiki/Creating-a-Standard-Reusable-Layout-for-your-Website)
+  * [Creating a Standard Reusable Layout for your Website](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Creating-a-Standard-Reusable-Layout-for-your-Website)
   * Working with Interceptors
     * The Around Interceptor
     * The Lifecycle Interceptor
@@ -51,7 +51,7 @@
     * Providing a custom View Adapter
     * Implementing your own Script Evaluator
   * Working with Eclipse
-    * [Converting your Project into a Maven Project](https://github.com/commerceboard/geemvc/wiki/Converting-your-Project-into-a-Maven-Project)
-    * [Creating a Class](https://github.com/commerceboard/geemvc/wiki/Creating-a-new-Class-in-Eclipse)
+    * [Converting your Project into a Maven Project](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Converting-your-Project-into-a-Maven-Project)
+    * [Creating a Class](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Creating-a-new-Class-in-Eclipse)
   * General
-    * [Java 8+ MVC Framework](https://github.com/commerceboard/geemvc/wiki/Java-8-MVC-Framework)
+    * [Java 8+ MVC Framework](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Java-8-MVC-Framework)
