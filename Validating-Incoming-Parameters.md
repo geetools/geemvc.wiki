@@ -3,9 +3,9 @@ We have seen how easy it is to bind parameters to our handler method. On numerou
 ###Validation Methods
 
 1. [Using the @Check annotation in your request handler.](#using-the-check-annotation-in-your-request-handler)
-2. [Using validation annotations directly on request handler parameters.](https://github.com/commerceboard/geemvc/wiki/Validating-Incoming-Parameters#using-validation-annotations-directly-on-request-handler-parameters)
-3. [Using validation annotations directly on bean properties.](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters#using-validation-annotations-directly-on-bean-properties)
-4. Using a custom validator to check bean.
+2. [Using validation annotations directly on request handler parameters.](#using-validation-annotations-directly-on-request-handler-parameters)
+3. [Using validation annotations directly on bean properties.](#using-validation-annotations-directly-on-bean-properties)
+4. [Using a custom validator to check bean.](#using-a-custom-validator-to-check-bean)
 
 ####Using the @Check annotation in your request handler.
 
