@@ -282,3 +282,7 @@ Again, you can check the result by running ```mvn jetty:run``` and then opening 
 ![Form bean validation](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/account-form-bean-validation.png)
 
 **&#x2912;** [Back to the top](#validation-methods)
+
+####Using a custom validator to check bean
+
+Sometimes you need more flexibility to cover complex validation rules. geeMVC gives you complete freedom by letting you create custom validators. Let's dive straight into an example.
