@@ -286,3 +286,16 @@ Again, you can check the result by running ```mvn jetty:run``` and then opening 
 ####Using a custom validator to check bean
 
 Sometimes you need more flexibility to cover complex validation rules. geeMVC gives you complete freedom by letting you create custom validators. Let's dive straight into an example.
+
+We will be making a couple of changes to our existing update handler to turn it into a working i18n example. Then we'll create the actual custom validator for our bean. First let's get acquainted with the _@CheckBean_ annotation that we will need.
+
+#####@CheckBean
+|Element|Type|Default|Description|Example|
+|---|---|---|---|---|
+|value|java.lang.Class|Object.class|The bean type to be validated. Must be set when the type element is empty.|AccountBean.class|
+|type|java.lang.Class|Object.class|The bean type to be validated. Must be set when the value element is empty.|AccountForm.class|
+|on|java.lang.String[]|Empty array|Array of paths to validate|"POST /update/{id}, /accounts/update/{id}, /accounts/add|
+|weight|int|0|Defines the importance of the validator. The validator with the highest weight is used.|10|
+
+
+
