@@ -294,8 +294,8 @@ We will be making a couple of changes to our existing update handler to turn it 
 |---|---|---|---|---|
 |value|java.lang.Class|Object.class|The bean type to be validated. Must be set when the type element is empty.|AccountBean.class|
 |type|java.lang.Class|Object.class|The bean type to be validated. Must be set when the value element is empty.|AccountForm.class|
-|on|java.lang.String[]|Empty array|Array of paths to validate|"POST /update/{id}, /accounts/update/{id}, /accounts/add|
-|weight|int|0|Defines the importance of the validator. The validator with the highest weight is used.|10|
+|on|java.lang.String[]|Empty array|Array of paths to validate|POST /update/{id}, /accounts/update/{id}, /accounts/add|
+|weight|int|0|Defines the importance of the validator. The validator with the highest weight is used if more than one validator is found for the specified type and path.|10|
 
 
 
