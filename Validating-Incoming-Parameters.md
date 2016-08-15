@@ -297,5 +297,40 @@ We will be making a couple of changes to our existing update handler to turn it 
 |on|java.lang.String[]|Empty array|Array of paths to validate|POST /update/{id}, /accounts/update/{id}, /accounts/add|
 |weight|int|0|Defines the importance of the validator. The validator with the highest weight is used if more than one validator is found for the specified type and path.|10|
 
+#####The Validator
+Your custom validator must comply with two things:
+
+1. Your custom validator must be annotaged with _@CheckBean_.
+2. You must implement the _Validator_ interface.
+
+The rest is fairly simple. If you want geeMVC to forward to an error page or back to the form in case of validation errors, you must either return a _View_ here, add the onError element to your _@Request_ annotation or handle the error in your request handler itself. 
+
+```java
+package com.example;
+
+@CheckBean(type = AccountBean.class, on = "POST /update/{id}")
+public class AccountValidator implements Validator {
+
+    @Override
+    public Object validate(RequestHandler requestHandler, ValidationContext validationCtx, Errors e) {
+        // Here we are retrieving the bean that geeMVC has already populated.
+        AccountBean account = (AccountBean) validationCtx.typedValues().get("account");
+
+        // Now we check the values of our bean and add our own custom error message.
+        // Error messages are located in src/main/resources/locale/messages.properties.
+        if (account.getForename() == null || account.getForename().length() < 3) {
+            e.add("account.forename", "account.error.forename.empty", account.getForename());
+        }
+
+        if (account.getSurname() == null || account.getSurname().length() < 3) {
+            // It is important that we add the field name if we want the error to appear directly by the form-field.
+            e.add("account.surname", "account.error.surname.empty", account.getSurname());
+        }
+
+        // If errors were found we return the user back to the form page.
+        return e.isEmpty() ? null : "forward: account/update-form";
+    }
+}
+```
 
 
