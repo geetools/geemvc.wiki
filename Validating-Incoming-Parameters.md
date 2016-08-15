@@ -303,7 +303,9 @@ Your custom validator must comply with two things:
 1. Your custom validator must be annotaged with _@CheckBean_.
 2. You must implement the _Validator_ interface.
 
-The rest is fairly simple. If you want geeMVC to forward to an error page or back to the form in case of validation errors, you must either return a _View_ here, add the onError element to your _@Request_ annotation or handle the error in your request handler itself. 
+The rest is fairly simple. If you want geeMVC to forward to an error page or back to the form in case of validation errors, you must either return a _View_ here, add the onError element to your _@Request_ annotation or handle the error in your request handler itself.
+
+Notice how we are adding i18n message keys here (e.g. "account.error.forename.empty") instead of plain text. We'll come to  that once we have covered the validation part.
 
 ```java
 package com.example;
@@ -334,3 +336,4 @@ public class AccountValidator implements Validator {
 ```
 
 
+**&#x2912;** [Back to the top](#validation-methods)
