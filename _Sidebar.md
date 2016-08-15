@@ -19,7 +19,7 @@
   * [Binding a Bean to your Handler Method](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Binding-a-Bean-to-your-Handler-Method)
     * [Automatically Populating a JPA Bean](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Automatically-Populating-a-JPA-Bean)
   * [Validating Incoming Parameters](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters)
-    * @Check Annotation
+    * [@Check Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters#check)
     * javax.validation Annotations (@Size, @NotNull, ...)
     * Creating a Custom Validator
     * Handling Validation Errors
