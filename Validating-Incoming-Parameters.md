@@ -135,6 +135,8 @@ The form is still not very pretty but this is easy to change with CSS as the gen
 
 In this section you will learn how to validate handler method parameters. Although you can use the _@Check_ annotation here too, a recommended practice is to use the javax.validation.constraints annotations. geeMVC comes with an additional annotation with the name _@Required_ as javax.validation.constraints.NotNull is not very useful when parameters are mostly not null anyway. _@Required_ will check for emptiness, rather than not-null. The following javax.validation.constraints annotations are currently supported by geeMVC:
 
+#####javax.validation.contraints annotations
+
 Annotation|Description|Example
 ---|---|---
 @AssertFalse|The value of the parameter must be false.|@AssertFalse boolean isInactive;
