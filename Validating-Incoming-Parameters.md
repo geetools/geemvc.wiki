@@ -363,5 +363,34 @@ As in the previous example, we need to tell geeMVC to validate our bean using th
     }
 ```
 
+Next we will need to create our JSP pages so that we have a working example:
+
+#####/WEB-INF/jsp/pages/account/update-form.jsp
+```jsp
+<%@ taglib uri="http://geetools.com/jsp/geemvc/form" prefix="f" %>
+<%@ taglib uri="http://geetools.com/jsp/geemvc/html" prefix="h" %>
+
+<!-- Title will be retrieved from locale/messages.properties. -->
+<h3><h:message key="accountform.update.title" /></h3>
+
+<f:form action="/accounts/update/${account.id}" method="post">
+
+	<!-- Labels and error messages will be retrieved from locale/messages.properties. -->
+	<f:hidden name="account.id" />
+	<f:text name="account.forename" />
+	<f:text name="account.surname" />
+	<f:button name="accountform-button"><h:message key="accountform.button" /></f:button>
+</f:form>
+```
+
+#####/WEB-INF/jsp/pages/account/update-success.jsp
+```jsp
+<!-- geeMVC taglibs. -->
+<%@ taglib uri="http://geetools.com/jsp/geemvc/html" prefix="h"%>
+
+<h1><h:message key="account.success.title" /></h1>
+
+<p><h:message key="account.success.message" p1="${account.forename}" p2="${account.surname}" /></p>
+```
 
 **&#x2912;** [Back to the top](#validation-methods)
