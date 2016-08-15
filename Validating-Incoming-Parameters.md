@@ -337,6 +337,31 @@ public class AccountValidator implements Validator {
 
 As in the previous example, we need to tell geeMVC to validate our bean using the _@Valid_ annotation in the handler method signature. Note that we also need to remove the _@Data_ attribute for now as we have not set up JPA yet, which would lead to geeMVC not being able to find the JPA EntityManager. Below is our new _showUpdateForm()_ request handler and the altered version of our _updateAccount()_.
 
+#####AccountController
+
+```java
+    @Request("update-form/{id}")
+    public View showUpdateForm(@PathParam Long id, AccountBean accountBean) {
+        // We'll pretend that the data has come from the database.
+        accountBean.setId(id);
+        accountBean.setForename("Marc");
+        accountBean.setSurname("Check");
+
+        // Forward to the view and bind the account-bean to it.
+        return Views.forward("account/update-form")
+                .bind("account", accountBean);
+    }
+
+    @Request(path = "update/{id}", method = HttpMethod.POST)
+    public View updateAccount(@PathParam Long id, @Valid AccountBean account) {
+
+        // Account bean is processed and saved to database ...
+
+        // Forward to the view and bind the updated account-bean to it.
+        return Views.forward("account/update-success")
+                .bind("account", account);
+    }
+```
 
 
 **&#x2912;** [Back to the top](#validation-methods)
