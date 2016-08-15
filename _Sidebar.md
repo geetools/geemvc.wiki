@@ -20,7 +20,7 @@
     * [Automatically Populating a JPA Bean](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Automatically-Populating-a-JPA-Bean)
   * [Validating Incoming Parameters](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters)
     * [@Check Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters#check)
-    * javax.validation Annotations (@Size, @NotNull, ...)
+    * [javax.validation Annotations (@Size, @NotNull, ...)](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters#javaxvalidationcontraints-annotations)
     * Creating a Custom Validator
     * Handling Validation Errors
   * Sending a Response to the Client
