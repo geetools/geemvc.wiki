@@ -388,8 +388,10 @@ Next we will need to create our JSP pages so that we have a working example:
 <!-- geeMVC taglibs. -->
 <%@ taglib uri="http://geetools.com/jsp/geemvc/html" prefix="h"%>
 
+<!-- Title will be retrieved from locale/messages.properties. -->
 <h1><h:message key="account.success.title" /></h1>
 
+<!-- Text will be retrieved from locale/messages.properties. -->
 <p><h:message key="account.success.message" p1="${account.forename}" p2="${account.surname}" /></p>
 ```
 
