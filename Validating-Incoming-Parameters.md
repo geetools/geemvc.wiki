@@ -435,4 +435,12 @@ account.error.forename.empty=Bitte geben Sie Ihren Vornamen ein. Er muss mindest
 account.error.surname.empty=Bitte geben Sie Ihren Nachnamen ein. Er muss mindestens 3 Zeichen lang sein.
 ```
 
+As you can see we have created an English and a German version of our properties file. When you switch the "Accept-Language" header in your browser you should see different text being displayed. See below:
+
+#####Accept-Language: en
+![Page with i18n messages in English](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/account-update-form-en.png)
+
+#####Accept-Language: de
+![Page with i18n messages in German](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/account-update-form-de.png)
+
 **&#x2912;** [Back to the top](#validation-methods)
