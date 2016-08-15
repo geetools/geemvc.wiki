@@ -21,8 +21,7 @@
   * [Validating Incoming Parameters](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters)
     * [@Check Annotation](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters#check)
     * [javax.validation Annotations (@Size, @NotNull, ...)](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters#javaxvalidationcontraints-annotations)
-    * Creating a Custom Validator
-    * Handling Validation Errors
+    * [Creating a Custom Validator](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters#using-a-custom-validator-to-check-bean)
   * Sending a Response to the Client
     * Forwarding to a View
     * Binding Parameters to a View Object
