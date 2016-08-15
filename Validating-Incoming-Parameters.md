@@ -395,4 +395,44 @@ Next we will need to create our JSP pages so that we have a working example:
 <p><h:message key="account.success.message" p1="${account.forename}" p2="${account.surname}" /></p>
 ```
 
+In our previous examples we would now have a working example, but in this case we added i18n messages. Let's quickly create these so that we can start viewing our work in the browser.
+
+##### src/main/resources/locale/messages.properties
+```properties
+# Update form header.
+accountform.update.title=Please provide your full name:
+
+# Field labels.
+accountform.button=Send form!
+account.forename=Forename
+account.surname=Surname
+
+# Success messages.
+account.success.title=Success!
+account.success.message=You successfully updated the name to {0} {1}!
+
+# Error messages.
+account.error.forename.empty=Please provide your forename. It must be at least 3 characters long.
+account.error.surname.empty=Please provide your surname. It must be at least 3 characters long.
+```
+
+##### src/main/resources/locale/messages_de.properties
+```properties
+# Update form header.
+accountform.update.title=Bitte geben Sie Ihren vollen Namen ein:
+
+# Field labels.
+accountform.button=Formular abschicken!
+account.forename=Vorname
+account.surname=Nachname
+
+# Success messages.
+account.success.title=Erfolg!
+account.success.message=Sie haben erfolgreich den Namen zu {0} {1} verändert!
+
+# Error messages.
+account.error.forename.empty=Bitte geben Sie Ihren Vornamen ein. Er muss mindestens 3 Zeichen lang sein.
+account.error.surname.empty=Bitte geben Sie Ihren Nachnamen ein. Er muss mindestens 3 Zeichen lang sein.
+```
+
 **&#x2912;** [Back to the top](#validation-methods)
