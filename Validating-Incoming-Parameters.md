@@ -435,7 +435,7 @@ account.error.forename.empty=Bitte geben Sie Ihren Vornamen ein. Er muss mindest
 account.error.surname.empty=Bitte geben Sie Ihren Nachnamen ein. Er muss mindestens 3 Zeichen lang sein.
 ```
 
-As you can see we have created an English and a German version of our properties file. When you switch the "Accept-Language" header in your browser you should see different text being displayed. See below:
+As you can see we have created an English and a German version of our properties file. When you switch the "Accept-Language" header in your browser you should see different text being displayed. We used the Chrome extension [quick language switcher](https://chrome.google.com/webstore/detail/quick-language-switcher/pmjbhfmaphnpbehdanbjphdcniaelfie) here to keep it nice and simple. If you want to try it for yourself, just execute ```mvn clean jetty:run``` and open up ```http://localhost:8080/accounts/update-form/123``` in your browser. You will hopefully see something like this:
 
 #####Accept-Language: en
 ![Page with i18n messages in English](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/account-update-form-en.png)
