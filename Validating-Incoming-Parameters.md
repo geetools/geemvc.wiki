@@ -300,7 +300,7 @@ We will be making a couple of changes to our existing update handler to turn it 
 #####The Validator
 Your custom validator must comply with two things:
 
-1. Your custom validator must be annotaged with _@CheckBean_.
+1. Your custom validator must be annotated with _@CheckBean_.
 2. You must implement the _Validator_ interface.
 
 The rest is fairly simple. If you want geeMVC to forward to an error page or back to the form in case of validation errors, you must either return a _View_ here, add the onError element to your _@Request_ annotation or handle the error in your request handler itself.
@@ -334,6 +334,9 @@ public class AccountValidator implements Validator {
     }
 }
 ```
+
+As in the previous example, we have told geeMVC to validate our bean using the _@Valid_ annotation in the handler method signature. Note that we have also removed the _@Data_ attribute for now as we have not set up JPA up, which would lead to geeMVC not being able to find the JPA EntityManager. Below is our new _showUpdateForm()_ request handler and the altered version of our _updateAccount()_.
+
 
 
 **&#x2912;** [Back to the top](#validation-methods)
