@@ -97,3 +97,11 @@ We have already created the view in a previous section, but we'll make a note of
 	Welcome ${account.forename} ${account.surname}, your username is ${account.username}.
 </c:if>
 ```
+
+#####Redirecting to Another Request Handler
+```java
+    @Request("/redirect/{id}")
+    public String redirectToAccount(@PathParam Long id) {
+        return "redirect: /accounts/view/" + id;
+    }
+```
