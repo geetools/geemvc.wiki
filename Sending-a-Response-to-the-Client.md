@@ -17,7 +17,7 @@ com.geemvc.view.bean.View | The View bean is used when you need to bind objects 
 
 We'll continue with the account example and add another 2 methods to demonstrate forwarding to a view.
 
-***Bind Objects to your View***
+#####Bind Objects to your View
 ```java
     @Request("/view/{id}")
     public View viewAccount(@PathParam Long id) {
