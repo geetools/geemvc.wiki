@@ -15,7 +15,7 @@ Forward Type | Description | Example
 java.lang.String | Simple forward String when there is no need to bind a parameter. | return "forward: account/view";
 com.geemvc.view.bean.View | The View bean is used when you need to bind objects to the view. | return Views.forward("account/view")     .bind("account", account);
 
-We'll continue with the account example and add another 2 methods to demonstrate forwarding to a view.
+We'll continue with the account example and add another two methods to demonstrate forwarding to a view.
 
 #####Using a Forward String
 ```java
@@ -109,7 +109,7 @@ In the following example we will simply redirect to another request handler. As 
 ```
 
 #####Flashing Variables Before Redirecting to Another Request Handler
-Sometimes you need to redirect to another page without losing the view data along the way. To achieve this we will use flash-variables. In contrast to the previous example we will now swap the processing order, i.e. we will first get the account bean and then redirect to a view only request handler, not forgetting to flash the bean beforehand. Try the following example by adding the two new methods to your _AccountController_.
+Sometimes you need to redirect to another page without losing the view data along the way. To achieve this we will use flash-variables. In contrast to the previous example we will now swap the processing order, i.e. we will _first_ get the account bean and then redirect to a view only request handler, not forgetting to flash the bean beforehand. Try the following example by adding the two new methods to your _AccountController_.
 
 ```java
     @Request("/redirect-and-flash-account/{id}")
@@ -133,7 +133,7 @@ Sometimes you need to redirect to another page without losing the view data alon
     @Request("/view-flashed-account")
     public String viewFlashedAccount() {
         // The flash-variables have already been recovered automatically
-        // by geeMVC so we'll just forward to the view here.
+        // by geeMVC, so we'll just forward to the view here.
         return "forward: account/view";
     }
 ```
