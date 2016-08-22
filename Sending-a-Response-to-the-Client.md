@@ -14,3 +14,26 @@ Forward Type | Description | Example
 --- | --- | ---
 java.lang.String | Simple forward String when there is no need to bind a parameter. | return "forward: account/view";
 com.geemvc.view.bean.View | The View bean is used when you need to bind objects to the view. | return Views.forward("account/view")     .bind("account", account);
+
+We'll continue with the account example and add another 2 methods to demonstrate forwarding to a view.
+
+***Bind Objects to your View***
+```java
+    @Request("/view/{id}")
+    public View viewAccount(@PathParam Long id) {
+        AccountBean account = null;
+
+        // If an id exists we'll pretend to get an account object from the database.
+        if (id != null) {
+            account = new AccountBean();
+            account.setId(id);
+            account.setForename("Tom");
+            account.setSurname("Smith");
+            account.setUsername("tom.smith");
+        }
+
+        // Finally we'll bind the account object to the view.
+        return Views.forward("account/view")
+                .bind("account", account);
+    }
+```
