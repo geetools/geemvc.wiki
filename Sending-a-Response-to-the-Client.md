@@ -1,1 +1,8 @@
-Sending a Response to the Client
+Once your request handler has done all the work, you will want to send a response to the client, e.g. the browser. In most cases you will want to respond in one of the following ways.
+
+1. Forward to a JSP page or template.
+2. Redirect to another request handler.
+3. Convert objects to a particular media type, such as JSON, and return to some JavaScript API.
+4. Stream images or files to the client.
+
+geeMVC can deal with all these scenarios for you.
