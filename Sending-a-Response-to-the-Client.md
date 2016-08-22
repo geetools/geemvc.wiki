@@ -25,7 +25,7 @@ We'll continue with the account example and add another 2 methods to demonstrate
     }
 ```
 
-#####Bind Objects to your View
+#####Binding Objects to your View
 ```java
     @Request("/view/{id}")
     public View viewAccount(@PathParam Long id) {
