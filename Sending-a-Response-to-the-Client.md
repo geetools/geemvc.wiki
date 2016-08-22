@@ -162,7 +162,8 @@ Whether you are working with extensive JavaScript frameworks or making simple AJ
             account.setUsername("tom.smith");
         }
 
-        // Finally we'll return the account object, which should automatically get converted to JSON.
+        // Finally we'll return the account object, which will 
+        // automatically get converted to JSON.
         return account;
     }
 ```
