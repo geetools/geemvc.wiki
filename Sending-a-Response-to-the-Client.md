@@ -7,7 +7,7 @@ Once your request handler has done all the work, you will want to send a respons
 
 geeMVC can deal with all these scenarios for you. When forwarding to a JSP page or template you will often want to bind parameters beforehand to use therein. Alternatively, when redirecting to another page, you may want to pass parameters to it. Ensuring that objects survive a redirect can be tedious or even a challenge in some cases. geeMVC relieves you from the burden of creating unnecessary boiler-plate code to handle this by making use of flash-variables. Flash variables are added to the HTTP session shortly before the redirection takes place and then recovered prior to calling the next request handler. The _flashed_ variables are now ready for use in the current view.
 
-####Forward to a JSP page or template
+####Forwarding to a JSP page or template
 geeMVC provides two ways for forwarding to a view.
 
 Forward Type | Description | Example
