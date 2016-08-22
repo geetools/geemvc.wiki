@@ -99,6 +99,13 @@ We have already created the view in a previous section, but we'll make a note of
 ```
 
 #####Redirecting to Another Request Handler
+Redirecting to another URI or request handler works in a similar fashion to _forwarding_ as we saw above. Depending on whether you just want to go a simple redirect or pass parameters to the next page, we have the following possibilities:
+
+Redirect Type | Description | Example
+--- | --- | ---
+java.lang.String | Simple redirect String when there is no need to bind a parameter. | return "redirect: /accounts/view";
+com.geemvc.view.bean.View | The View bean is used when you need to flash-bind objects to the (redirect) view, thereby ensuring their existence on the redirected page. | return Views.redirect("/accounts/view")     .flash("account", account);
+
 In the following example we will simply redirect to another request handler. As we are not doing anything special here a redirect _String_ is sufficient at this point. Add the following handler method to your _AccountController_ to see it in action.
 
 ```java
