@@ -167,8 +167,12 @@ Whether you are working with extensive JavaScript frameworks or making simple AJ
     }
 ```
 
-Notice how we are simply returning an object and letting geeMVC know which media type is supported by utilizing the _produces_ element. That is very simple. In order to test however you will need to send the "Accept" header along with your request. This can either be in your AJAX call or if you are simply testing with your browser, you will need a plugin that lets you add your own headers. Make sure you set ```Accept: application/json``` for this particulr test. The response will then look like this:
+Notice how we are simply returning an object and letting geeMVC know which media type is supported by utilizing the _produces_ element. That is lean and simple. In order to test however you will need to send the "Accept" header along with your request. This can either be in your AJAX call or, if you are simply testing with your browser, you will need a plugin that lets you add your own headers. Make sure you set ```Accept: application/json``` for this particulr test. The response will then look like this:
 
 ```json
 {"age":0,"email":null,"forename":"Tom","id":123,"password":null,"surname":"Smith","username":"tom.smith"}
 ```
+
+In this particular example we used a Chrome plugin, which looks like this after the header has been set:
+
+![Modify Headers - Accept: application/javascript](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/modify-headers.png)
