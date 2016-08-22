@@ -144,3 +144,31 @@ Sometimes you need to redirect to another page without losing the view data alon
         return "forward: account/view";
     }
 ```
+
+####Automatically Converting Objects to a Particular Media Type, such as JSON
+Whether you are working with extensive JavaScript frameworks or making simple AJAX calls, sometimes you need to get your data in a specific format - in this case most likely in JSON. Thanks to the JAX-RS functionality, streaming your data directly in a specific format to the client is very easy. Simply return the object in your request handler and let geeMVC know which format or media type it supports. Again we'll use the AccountController to demonstrate a simple example.
+
+```java
+    @Request(path = "/api/{id}", produces = "application/json")
+    public AccountBean accounrAsJson(@PathParam Long id) {
+        AccountBean account = null;
+
+        // If an id exists we'll pretend to get an account object from the database.
+        if (id != null) {
+            account = new AccountBean();
+            account.setId(id);
+            account.setForename("Tom");
+            account.setSurname("Smith");
+            account.setUsername("tom.smith");
+        }
+
+        // Finally we'll return the account object, which should automatically get converted to JSON.
+        return account;
+    }
+```
+
+Notice how we are simply returning an object and letting geeMVC know which media type is supported by utilizing the _produces_ element. That is very simple. In order to test however you will need to send the "Accept" header along with your request. This can either be in your AJAX call or if you are simply testing with your browser, you will need a plugin that lets you add your own headers. Make sure you set ```Accept: application/json``` for this particulr test. The response will then look like this:
+
+```json
+{"age":0,"email":null,"forename":"Tom","id":123,"password":null,"surname":"Smith","username":"tom.smith"}
+```
