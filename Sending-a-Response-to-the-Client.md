@@ -98,7 +98,7 @@ We have already created the view in a previous section, but we'll make a note of
 	Welcome ${account.forename} ${account.surname}, your username is ${account.username}.
 </c:if>
 ```
-**&#x2912;** [Back to the top](#parameter-annotations)
+**&#x2912;** [Back to the top](#view-options)
 
 #####Redirecting to Another Request Handler
 Redirecting to another URI or request handler works in a similar fashion to _forwarding_ as we saw above. Depending on whether you just want to do a simple redirect or pass parameters to the next page, geeMVC offers the following possibilities:
@@ -146,7 +146,7 @@ Sometimes you need to redirect to another page without losing the view data alon
         return "forward: account/view";
     }
 ```
-**&#x2912;** [Back to the top](#parameter-annotations)
+**&#x2912;** [Back to the top](#view-options)
 
 ####Automatically Converting Objects to a Particular Media Type, such as JSON
 Whether you are working with extensive JavaScript frameworks or making simple AJAX calls, sometimes you need to get your data in a specific format - in this case most likely in JSON. Thanks to the JAX-RS functionality, streaming your data directly in a specific format to the client is very easy. Simply return the object in your request handler and let geeMVC know which format or media type it supports. Again we'll use the AccountController to demonstrate a simple example.
@@ -181,4 +181,4 @@ In this example we used a Chrome plugin, which looks like the following after th
 
 ![Modify Headers - Accept: application/javascript](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/modify-headers.png)
 
-**&#x2912;** [Back to the top](#parameter-annotations)
+**&#x2912;** [Back to the top](#view-options)
