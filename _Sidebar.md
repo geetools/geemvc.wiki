@@ -23,10 +23,11 @@
     * [javax.validation Annotations (@Size, @NotNull, ...)](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters#javaxvalidationcontraints-annotations)
     * [Creating a Custom Validator](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Validating-Incoming-Parameters#using-a-custom-validator-to-check-bean)
   * [Sending a Response to the Client](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Sending-a-Response-to-the-Client)
-    * Forwarding to a View
-    * Binding Parameters to a View Object
-    * Redirecting to another URI
-      * Flash Variables
+    * [Forwarding to a View](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Sending-a-Response-to-the-Client#forwarding-to-a-jsp-page-or-template)
+    * [Binding Parameters to a View Object](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Sending-a-Response-to-the-Client#binding-objects-to-your-view)
+    * [Redirecting to another URI](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Sending-a-Response-to-the-Client#redirecting-to-another-request-handler)
+      * [Flash Variables](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Sending-a-Response-to-the-Client#flashing-variables-before-redirecting-to-another-request-handler)
+    * [Sending Data in Various Formats, e.g. JSON](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Sending-a-Response-to-the-Client#automatically-converting-objects-to-a-particular-media-type-such-as-json)
     * Streaming Data to the Client (Images, Files etc.)
   * [i18n](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/i18n)
   * Working with Forms
