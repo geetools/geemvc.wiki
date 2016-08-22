@@ -99,6 +99,8 @@ We have already created the view in a previous section, but we'll make a note of
 ```
 
 #####Redirecting to Another Request Handler
+In the following example we will simply redirect to another request handler. As we are not doing anything special here a redirect _String_ is sufficient at this point. Add the following handler method to your _AccountController_ to see it in action.
+
 ```java
     @Request("/redirect/{id}")
     public String redirectToAccount(@PathParam Long id) {
