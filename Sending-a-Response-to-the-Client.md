@@ -107,3 +107,33 @@ In the following example we will simply redirect to another request handler. As 
         return "redirect: /accounts/view/" + id;
     }
 ```
+
+#####Flashing Variables Before Redirecting to Another Request Handler
+Sometimes you need to redirect to another page without losing the view data along the way. To achieve this we will use flash-variables. In contrast to the previous example we will now swap the processing order, i.e. we will first get the account bean and then redirect to a view only request handler, not forgetting to flash the bean beforehand. Try the following example by adding the two new methods to your _AccountController_.
+
+```java
+    @Request("/redirect-and-flash-account/{id}")
+    public View redirectAndFlashAccount(@PathParam Long id) {
+        AccountBean account = null;
+
+        // If an id exists we'll pretend to get an account object from the database.
+        if (id != null) {
+            account = new AccountBean();
+            account.setId(id);
+            account.setForename("Tom");
+            account.setSurname("Smith");
+            account.setUsername("tom.smith");
+        }
+
+        // Finally we'll flash-bind the account object to the redirect view.
+        return Views.redirect("/accounts/view-flashed-account")
+                .flash("account", account);
+    }
+
+    @Request("/view-flashed-account")
+    public String viewFlashedAccount() {
+        // The flash-variables have already been recovered automatically
+        // by geeMVC so we'll just forward to the view here.
+        return "forward: account/view";
+    }
+```
