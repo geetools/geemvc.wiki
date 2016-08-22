@@ -99,7 +99,7 @@ We have already created the view in a previous section, but we'll make a note of
 ```
 
 #####Redirecting to Another Request Handler
-Redirecting to another URI or request handler works in a similar fashion to _forwarding_ as we saw above. Depending on whether you just want to go a simple redirect or pass parameters to the next page, geeMVC offers the following possibilities:
+Redirecting to another URI or request handler works in a similar fashion to _forwarding_ as we saw above. Depending on whether you just want to do a simple redirect or pass parameters to the next page, geeMVC offers the following possibilities:
 
 Redirect Type | Description | Example
 --- | --- | ---
