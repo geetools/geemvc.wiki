@@ -174,6 +174,6 @@ Notice how we are simply returning an object and letting geeMVC know which media
 {"age":0,"email":null,"forename":"Tom","id":123,"password":null,"surname":"Smith","username":"tom.smith"}
 ```
 
-In this particular example we used a Chrome plugin, which looks like this after the header has been set:
+In this example we used a Chrome plugin, which looks like the following after the header has been set:
 
 ![Modify Headers - Accept: application/javascript](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/modify-headers.png)
