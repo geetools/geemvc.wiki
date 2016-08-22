@@ -13,5 +13,4 @@ geeMVC provides two ways for forwarding to a view.
 Forward Type | Description | Example
 --- | --- | ---
 java.lang.String | Simple forward String when there is no need to bind a parameter. | return "forward: account/view";
-com.geemvc.view.bean.View | The View bean is used when you need to bind objects to the view. | return Views.forward("account/view")
-    .bind("account", account);
+com.geemvc.view.bean.View | The View bean is used when you need to bind objects to the view. | return Views.forward("account/view") .bind("account", account);
