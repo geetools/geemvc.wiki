@@ -45,3 +45,53 @@ We'll continue with the account example and add another 2 methods to demonstrate
                 .bind("account", account);
     }
 ```
+
+Although we previously mentioned that the _View_ Object lets you bind parameters and the String does not, there is also a way of binding parameters when returning a String, as you can see in the following example:
+
+#####Using a Forward String and Binding Parameters
+```java
+    @Request("/view/with-request-binding")
+    public String viewAccountUsingRequestBinding(ServletRequest request) {
+        
+        AccountBean account = new AccountBean();
+        account.setId(123L);
+        account.setForename("Tom");
+        account.setSurname("Smith");
+        account.setUsername("tom.smith");
+        
+        // Manually add account bean to ServletRequest object.
+        request.setAttribute("account", account);
+        
+        return "forward: account/view";
+    }
+```
+
+We highly recommend the first two options, but this would work just the same. 
+
+We have already created the view in a previous section, but we'll make a note of it here too nonetheless for the sake of completeness.
+
+```jsp
+<!-- Useful JSTL taglibs. -->
+<%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c"%>
+<%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt"%>
+<!-- geeMVC taglibs. -->
+<%@ taglib uri="http://geetools.com/jsp/geemvc/form" prefix="f"%>
+<%@ taglib uri="http://geetools.com/jsp/geemvc/html" prefix="h"%>
+
+<h1>Your Account Details</h1>
+
+<f:haserrors>
+	<f:errors />
+</f:haserrors>
+
+<f:hasnotices>
+	<f:notices />
+</f:hasnotices>
+
+<br />
+<br />
+
+<c:if test="${not empty account}">
+	Welcome ${account.forename} ${account.surname}, your username is ${account.username}.
+</c:if>
+```
