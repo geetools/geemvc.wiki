@@ -71,6 +71,8 @@ We highly recommend the first two options, but this would work just the same.
 We have already created the view in a previous section, but we'll make a note of it here too nonetheless for the sake of completeness.
 
 ```jsp
+<!-- /WEB-INF/jsp/pages/account/view.jsp -->
+
 <!-- Useful JSTL taglibs. -->
 <%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c"%>
 <%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt"%>
