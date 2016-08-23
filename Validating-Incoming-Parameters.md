@@ -88,7 +88,7 @@ This is how our JSP form page looks like with taglibs:
 </f:form>
 ```
 
-This will not only show our error messages, but also create the general HTML markup, including labels. If we had not passed our labels manually here, geeMVC would look for them in the corresponding _message.properties_ - but more on that later in the [i18n section](https://github.com/commerceboard/geemvc/wiki/i18n).
+This will not only show our error messages, but also create the general HTML markup, including labels. If we had not passed our labels manually here, geeMVC would look for them in the corresponding _message.properties_ - but more on that later in the [i18n section](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Internationalization-(i18n)).
 
 The result should now look something like this after leaving the fields blank again:
 
