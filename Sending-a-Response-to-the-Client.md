@@ -214,4 +214,21 @@ On occasions you will need to dynamically load files and stream them to the clie
     }
 ```
 
+Notice how we are:
+
+1. Informing geeMVC that this handler method will _produce_ any content type.
+2. Injecting the ServletContext to help us load the files.
+3. Simply sending a 404 status message when the file could not be found.
+
 In order to test this we have copied two files to a new media folder. If you are unsure where to put your test files, check [this screenshot](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/java-mvc-frmework-files.png).
+
+Here is what the result should look like when restarting jetty with ```mvn clean jetty:run``` and then opening up the following URLs in your browser:
+
+_http://localhost:8080/accounts/view-file/?name=img/geeMVC-java-mvc-framework-rocks.gif_
+![geeMVC Java MVC Framework rocks!](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/geeMVC-java-mvc-framework-rocks-gif.png)
+
+_http://localhost:8080/accounts/view-file/?name=doc/geeMVC-java-mvc-framework-rocks.txt_
+![geeMVC Java MVC Framework rocks!](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/geeMVC-java-mvc-framework-rocks-txt.png)
+
+_http://localhost:8080/accounts/view-file/?name=doc/file-does-not-exist.txt_
+![geeMVC Java MVC Framework rocks!](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/404-file-not-found.png)
