@@ -183,7 +183,7 @@ In this example we used a Chrome plugin, which looks like the following after th
 
 **&#x2912;** [Back to the top](#view-options)
 
-####Streaming Images or Files to the Client.
+####Streaming Images and Files to the Client.
 On occasions you will need to dynamically load files and stream them to the client. Again geeMVC makes this very easy to do. In the following example we will be streaming a text file and an image to the browser. Although this has little to do with the _AccountController_, we have added the handler methods here anyway to keep things simple. Take a look at the following code:
 
 ```java
