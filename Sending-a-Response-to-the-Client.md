@@ -182,3 +182,36 @@ In this example we used a Chrome plugin, which looks like the following after th
 ![Modify Headers - Accept: application/javascript](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/modify-headers.png)
 
 **&#x2912;** [Back to the top](#view-options)
+
+####Streaming Images or Files to the Client.
+On occasions you will need to dynamically load files and stream them to the client. Again geeMVC makes this very easy to do. In the following example we will be streaming a text file and an image to the browser. Although this has little to do with the _AccountController_, we have added the handler methods here anyway to keep things simple. Take a look at the following code:
+
+```java
+    @Request(path = "/view-file", produces = MediaType.WILDCARD)
+    public View viewFile(@Param("name") String relativeFilePath, ServletContext servletContext) {
+        // Load the file from the system in the form of an InputStream.
+        InputStream is = servletContext.getResourceAsStream("/media/" + relativeFilePath);
+
+        if (is != null)
+            return Views.stream(mimeType(relativeFilePath), is);
+
+        // If the file cannot be found we simply return a 404 status code.
+        else
+            return Views.status(HttpServletResponse.SC_NOT_FOUND, relativeFilePath);
+    }
+
+    /**
+     * Simple method for getting the mime-type of the file
+     * by evaluating the file extension.
+     */
+    protected String mimeType(String filename) {
+        if (filename.endsWith(".gif"))
+            return "image/gif";
+        else if (filename.endsWith(".txt"))
+            return "text/plain";
+        else
+            return "application/octet-stream";
+    }
+```
+
+In order to test this we have copied two files to a new media folder. If you are unsure where to put your test files, check [this screenshot](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/java-mvc-frmework-files.png).
