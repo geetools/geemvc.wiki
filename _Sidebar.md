@@ -29,7 +29,7 @@
       * [Flash Variables](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Sending-a-Response-to-the-Client#flashing-variables-before-redirecting-to-another-request-handler)
     * [Sending Data in Various Formats, e.g. JSON](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Sending-a-Response-to-the-Client#automatically-converting-objects-to-a-particular-media-type-such-as-json)
     * [Streaming Data to the Client (Images, Files etc.)](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/Sending-a-Response-to-the-Client#streaming-images-and-files-to-the-client)
-  * [i18n](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/i18n)
+  * [Internationalization (i18n)](https://github.com/commerceboard/geeMVC-Java-MVC-Framework/wiki/i18n)
   * Working with Forms
     * Mapping a Form to a Request Handler
     * Using Geemvc Taglibs
