@@ -29,6 +29,6 @@ There are two recommended ways of getting messages from resource-bundles, depend
 
 Context | Method | Example
 --- | --- | ---
-JSP or template | Taglib | <h:message key="welcome.message" p1="Tom" />
+JSP or template | Taglib | &lt;h:message key="welcome.message" p1="Tom" /&gt;
 Controller | Messages object | messages.getString("welcome.message", "Tom");
 
