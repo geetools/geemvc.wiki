@@ -35,10 +35,10 @@ Controller | Messages object | messages.getString("welcome.message", "Tom");
 #####Taglib
 The taglib is fairly straightforward if you have worked with the technology before. The possible parameters are:
 
-Parmameter Name | Type | Mand. | Description | Example
+Attribute Name | Type | Mand. | Description | Example
 --- | --- | --- | --- | ---
 key | String | Y | The message key to retrieve from the resource bundle. | key="welcome.message"
 locale | java.util.Locale | N | The locale in which the message should be displayed in. | locale="${locale}"
-lang | String | N | Can be used instead of 'locale' in  combination with the country parameter. | lang="en"
-country | String | N | Can be used instead of 'locale' in  combination with the language parameter. | country="US"
+lang | String | N | The language in which the message should be displayed in. Can be combined with the country attribute and should be used as an alternative to "locale". | lang="en"
+country | String | N | See "lang". | country="US"
 p[NUMBER] | Object | N | Enables you to pass any number of parameters. Just add the index number to the p (parameter) keyword. The index started at 1. | p1="Tom" p2="Smith"
