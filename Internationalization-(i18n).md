@@ -47,7 +47,6 @@ p[NUMBER] | Object | N | Enables you to pass any number of parameters. Just add 
 ```JSP
 <!-- /WEB-INF/jsp/pages/account/update-success.jsp -->
 
-<!-- geeMVC taglibs. -->
 <%@ taglib uri="http://geetools.com/jsp/geemvc/html" prefix="h"%>
 
 <h1><h:message key="account.success.title" /></h1>
