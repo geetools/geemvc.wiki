@@ -1,4 +1,4 @@
-geeMVC supports the use of standard Java ResourceBundles for Internationalization (i18n). To make it easier for web developers to extend the Java MVC framework with their own custom resource bundles, geeMVC will look in various locations. See below for examples:
+geeMVC supports the use of standard Java ResourceBundles for Internationalization (i18n). To make it easier for web developers to extend the Java MVC framework with their own custom resource bundles, geeMVC will search for the following files:
 
 Location | Example
 --- | ---
