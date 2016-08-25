@@ -14,7 +14,7 @@ Location | Example
 --- | ---
 Messages in English  | locale/messages_en.properties
 Messages in English for the US  | locale/messages_en_US.properties
-Messages in English for the UK | locale/messages_en_GB.properties
+Messages in English for Great Britain | locale/messages_en_GB.properties
 Messages in German | locale/messages_de.properties
 Messages in German for Switzerland | locale/messages_de_CH.properties
 Account messages in German for Switzerland | locale/account-messages_de_CH.properties
