@@ -35,7 +35,7 @@ Controller | Messages object | messages.getString("welcome.message", "Tom");
 #####Taglib
 The taglib is fairly straightforward if you have worked with the technology before. The possible parameters are:
 
-Parmameter Name | Type | Mandatory | Description | Example
+Parmameter Name | Type | Mand. | Description | Example
 --- | --- | --- | --- | ---
 key | String | Y | The message key to retrieve from the resource bundle. | key="welcome.message"
 locale | java.util.Locale | N | The locale in which the message should be displayed in. | locale="${locale}"
