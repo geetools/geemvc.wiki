@@ -53,3 +53,17 @@ p[NUMBER] | Object | N | Enables you to pass any number of parameters. Just add 
 
 <p><h:message key="account.success.message" p1="${account.forename}" p2="${account.surname}" /></p>
 ```
+
+#####Messages Object
+Sometimes you need to access the resource bundles from within your controller. You can do this by injecting the _Messages_ object as follows:
+
+```Java
+    @Request(path = "/welcome-message")
+    public String showWelcomeMessage(@Param("id") String id, Messages messages) {
+        if (id != null) {
+            return messages.getString("welcome.message", "Tom");
+        } else {
+            return messages.getString("account.not.found");
+        }
+    }
+```
