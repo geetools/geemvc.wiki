@@ -25,10 +25,20 @@ geeMVC will attempt to find the translated text in a specific order, starting wi
 
 ####Retrieving and Displaying i18n Messages
 
-There are two recommended ways of getting messages from resource-bundles, depending on where you need them. 
+There are two recommended ways of getting messages from resource bundles, depending on where you need them. 
 
 Context | Method | Example
 --- | --- | ---
 JSP or template | Taglib | &lt;h:message key="welcome.message" p1="Tom" /&gt;
 Controller | Messages object | messages.getString("welcome.message", "Tom");
 
+#####Taglib
+The taglib is fairly straightforward if you have worked with the technology before. The possible parameters are:
+
+Parmameter Name | Type | Mandatory | Description | Example
+--- | --- | --- | --- | ---
+key | String | Y | The message key to retrieve from the resource bundle. | key="welcome.message"
+locale | java.util.Locale | N | The locale in which the message should be displayed in. | locale="${locale}"
+lang | String | N | Can be used instead of 'locale' in  combination with the country parameter. | lang="en"
+country | String | N | Can be used instead of 'locale' in  combination with the language parameter. | country="US"
+p[NUMBER] | Object | N | Enables you to pass any number of parameters. Just add the index number to the p (parameter) keyword. The index started at 1. | p1="Tom" p2="Smith"
