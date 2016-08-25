@@ -67,3 +67,5 @@ Sometimes you need to access the resource bundles from within your controller. Y
         }
     }
 ```
+
+In the above example geeMVC will automatically locate the correct locale and for you, although you could decide to provide your own. By default geeMVC will throw an error when a message cannot be found in any of the available bundles. You can turn this off however with the parameter _failQuietly="true"_.
