@@ -23,3 +23,12 @@ geeMVC will attempt to find the translated text in a specific order, starting wi
 
 > To ensure that there is always a text message available, it is advisable to have a default resource bundle to fallback to. So if the default language is English, then the filename would be &raquo;messages.properties&laquo; and not &raquo;messages_en.properties&laquo;. Any additional language files would of course contain the locale information.
 
+####Retrieving and Displaying i18n Messages
+
+There are two recommended ways of getting messages from resource-bundles, depending on where you need them. 
+
+Context | Method | Example
+--- | --- | ---
+JSP or template | Taglib | <h:message key="welcome.message" p1="Tom" />
+Controller | Messages object | messages.getString("welcome.message", "Tom");
+
