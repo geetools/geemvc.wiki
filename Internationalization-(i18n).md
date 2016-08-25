@@ -42,3 +42,15 @@ locale | java.util.Locale | N | The locale in which the message should be displa
 lang | String | N | The language in which the message should be displayed in. Can be combined with the country attribute and should be used as an alternative to "locale". | lang="en"
 country | String | N | See "lang". | country="US"
 p[NUMBER] | Object | N | Enables you to pass any number of parameters. Just add the index number to the p (parameter) keyword. The index starts at 1. | p1="Tom" p2="Smith"
+
+#####Example JSP Page
+```JSP
+<!-- /WEB-INF/jsp/pages/account/update-success.jsp -->
+
+<!-- geeMVC taglibs. -->
+<%@ taglib uri="http://geetools.com/jsp/geemvc/html" prefix="h"%>
+
+<h1><h:message key="account.success.title" /></h1>
+
+<p><h:message key="account.success.message" p1="${account.forename}" p2="${account.surname}" /></p>
+```
