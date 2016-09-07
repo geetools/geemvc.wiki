@@ -22,7 +22,7 @@ public class AccountController {
 
     @Request("form")
     public String showForm() {
-        return "forward: account/form";
+        return "view: account/form";
     }
 
     @Request(path = "add")
@@ -30,7 +30,7 @@ public class AccountController {
 
         // Form bean is processed and saved to database ...
 
-        return "forward: account/success";
+        return "view: account/success";
     }
 
     @Request(path = "update/{id}")
@@ -39,7 +39,7 @@ public class AccountController {
         // Update the account bean with an injected entity manager ...
         entityManager.merge(accountBean);
 
-        return "forward: account/success";
+        return "view: account/success";
     }
 }
 ```
