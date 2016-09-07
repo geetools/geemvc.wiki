@@ -159,7 +159,7 @@ Let's start again by creating a concrete example. First we will add a new handle
 
 ```java
     @Request("view")
-    public View viewAccount(@Required @Param Long id, Errors errors, Notices notices) {
+    public Result viewAccount(@Required @Param Long id, Errors errors, Notices notices) {
         // Add global error.
         if (!errors.isEmpty()) {
             errors.add("Unable to find account for the provided data.");
@@ -179,8 +179,7 @@ Let's start again by creating a concrete example. First we will add a new handle
         }
 
         // Finally we'll bind the account object to the view.
-        return Views.forward("account/view")
-                .bind("account", account);
+        return view("account/view").bind("account", account);
     }
 ```
 
@@ -344,25 +343,23 @@ As in the previous example, we need to tell geeMVC to validate our bean using th
 
 ```java
     @Request("update-form/{id}")
-    public View showUpdateForm(@PathParam Long id, AccountBean accountBean) {
+    public Result showUpdateForm(@PathParam Long id, AccountBean accountBean) {
         // We'll pretend that the data has come from the database.
         accountBean.setId(id);
         accountBean.setForename("Marc");
         accountBean.setSurname("Check");
 
         // Forward to the view and bind the account-bean to it.
-        return Views.forward("account/update-form")
-                .bind("account", accountBean);
+        return view("account/update-form").bind("account", accountBean);
     }
 
     @Request(path = "update/{id}", method = HttpMethod.POST)
-    public View updateAccount(@PathParam Long id, @Valid AccountBean account) {
+    public Result updateAccount(@PathParam Long id, @Valid AccountBean account) {
 
         // Account bean is processed and saved to database ...
 
         // Forward to the view and bind the updated account-bean to it.
-        return Views.forward("account/update-success")
-                .bind("account", account);
+        return view("account/update-success").bind("account", account);
     }
 ```
 
