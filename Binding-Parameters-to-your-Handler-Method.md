@@ -17,6 +17,8 @@ Parameter Annotation | Description
 Sometimes paths themselves can contain useful information, like the id of an object that we want to retrieve. In the following example we have included the id _12345_ in our path, which could be our productId. With the @PathParam we can now retrieve this id and make our service call to the backend to fetch the requested object.
 
 ```java
+import static com.geemvc.Results.*;
+
 @Controller
 @Request("/products")
 public class ProductController {
@@ -25,13 +27,13 @@ public class ProductController {
     // If the parameter name "Long id" is the same as "{id}" 
     // there is no need to specify a name in @PathParam.
     @Request("/view/{id}")
-    public View view(@PathParam Long id) {
+    public Result view(@PathParam Long id) {
         // Fetch the product from some service or repository.
         Product product = products.havingId(id);
 
         // Forward to the view page and make the product 
         // object available to the JSP or template.
-        return Views.forward("product/view")
+        return view("product/view")
             .bind("product", product);
     }
 
@@ -39,11 +41,11 @@ public class ProductController {
     // If the parameter name "Long anotherId" does not match "{id}"
     // you must specify the name in your @PathParm annotation.
     @Request("/another-view/{id}")
-    public View anotherView(@PathParam("id") Long anotherId) {
+    public Result anotherView(@PathParam("id") Long anotherId) {
         // Fetch the product from some service or repository.
         Product product = products.havingId(anotherId);
 
-        return Views.forward("product/view")
+        return view("product/view")
             .bind("product", product);
     }
 }
@@ -55,6 +57,8 @@ public class ProductController {
 When a static parameter mapping is not sufficient you can add more flexibility with regular expressions. Check the following example to see how. The parameter here is made up of two parts. The left part is the name of the parameter and on the right we have the actual regular expression.
 
 ```java
+import static com.geemvc.Results.*;
+
 @Controller
 @Request("/products")
 public class ProductController {
@@ -63,13 +67,13 @@ public class ProductController {
     // The following regular expression extracts the id from the end of the URI,
     // which then gets passed to the method with the @PathParam annotation.
     @Request("/view/{id:^.+\\-[\\d]+$}")
-    public View view(@PathParam Long id) {
+    public Result view(@PathParam Long id) {
         // Fetch the product from some service or repository.
         Product product = products.havingId(id);
 
         // Forward to the view page and make the product 
         // object available to the JSP or template.
-        return Views.forward("product/view")
+        return view("product/view")
             .bind("product", product);
     }
 }
@@ -81,6 +85,8 @@ public class ProductController {
 Quite often you will be dealing with query string parameters, e.g. /my-uri/**?my-param=someValue&another-param=anotherValue**. geeMVC also makes it very easy to retrieve these. Simply use @Param instead of @PathParam and specify the name of the parameter that you want.
 
 ```java
+import static com.geemvc.Results.*;
+
 @Controller
 @Request("/products")
 public class ProductController {
@@ -88,13 +94,13 @@ public class ProductController {
     // Maps to /products/list?page=3&limit=25.
     // Retrieve both query string parameters by using the @Param annotation. 
     @Request("/list")
-    public View view(@Param Integer page, @Param Integer limit) {
+    public Result view(@Param Integer page, @Param Integer limit) {
         // Fetch the list of products from some service or repository.
         List<Product> products = products.all(page, limit);
 
         // Forward to the list page and make the product 
         // objects available to the JSP or template.
-        return Views.forward("product/list")
+        return view("product/list")
             .bind("products", products);
     }
 }
@@ -106,6 +112,8 @@ public class ProductController {
 Retrieving cookie values is just as trivial. All you need is the @Cookie annotation. Setting cookies is also very straightforward, but requires some extra code. First you will need to add the _HttpServletResponse_ object to your method-signature, which geeMVC will then automatically inject for you. You can then use the _HttpServletResponse_ object for setting your cookie.
 
 ```java
+import static com.geemvc.Results.*;
+
 @Controller
 @Request("/products")
 public class ProductController {
@@ -115,7 +123,7 @@ public class ProductController {
     // Maps to /products/update-limit-and-sort.
     // Updates the cookie values when the user changes either limit or sort value.
     @Request("update-limit-and-sort")
-    public View updateLimitAndSortBy(@Param Integer limit, @Param String sort, HttpServletResponse response) {
+    public Result updateLimitAndSortBy(@Param Integer limit, @Param String sort, HttpServletResponse response) {
         // Update the "limit" cookie value.
         if (limit != null)
             response.addCookie(new javax.servlet.http.Cookie("limit", String.valueOf(limit)));
@@ -129,20 +137,20 @@ public class ProductController {
 
         // Forward to the list page and make the product
         // objects available to the JSP or template.
-        return Views.forward("product/list").bind("products", products);
+        return view("product/list").bind("products", products);
     }
 
     // Maps to /products/list.
     // Uses the cookie limit and sort values if they exist,
     // otherwise falls back to default values.
     @Request("list")
-    public View list(@Cookie("limit") Integer limit, @Cookie("sort") String sortBy) {
+    public Result list(@Cookie("limit") Integer limit, @Cookie("sort") String sortBy) {
         // Fetch the list of products from some service or repository.
         List<Product> products = products.all(limit == null ? DEFAULT_LIMIT : limit, sortBy == null ? DEFAULT_SORT_BY : sortBy);
 
         // Forward to the list page and make the product
         // objects available to the JSP or template.
-        return Views.forward("product/list").bind("products", products);
+        return view("product/list").bind("products", products);
     }
 }
 ```
@@ -153,6 +161,8 @@ public class ProductController {
 If you need to retrieve objects out of the current HTTP session, just do the same as above, but this time use the @Session annotation. In order to add objects to the session, you need to add the _HttpSession_ object to your method signature and geeMVC will automatically inject it for you. Then set your values as shown in the example below:
 
 ```java
+import static com.geemvc.Results.*;
+
 @Controller
 @Request("/customers")
 public class CustomerController {
@@ -166,7 +176,7 @@ public class CustomerController {
         } else {
             // Forward to the account page and make the customer
             // objects available to the JSP or template.
-            return Views.forward("customer/account") // /WEB-INF/jsp/pages/customer/account.jsp
+            return view("customer/account") // /WEB-INF/jsp/pages/customer/account.jsp
                     .bind("customer", customer);
         }
     }
@@ -181,7 +191,7 @@ public class CustomerController {
             session.setAttribute("customer", customer);
 
             // Redirect to the account page if login was successful.
-            return Views.redirect("/customers/view-account");
+            return redirect("/customers/view-account");
         } else {
             // Add message to errors object.
             errors.add("Login incorrect! Please try again.");
