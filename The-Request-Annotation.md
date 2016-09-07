@@ -4,8 +4,8 @@ With the [@Controller annotation](https://github.com/commerceboard/geemvc/wiki/T
 
 Element | Type | Required | Description
 --- | --- | --- | ---
-[value](#mapping-the-request-on-the-controller) | String[] | N | Tells geeMVC for which URI/path this request handler is responsible. Must contain one or more mapped paths when no other element, specifically the path, has been set. Paths can be specified as [plain text](#mapping-the-request-on-the-controller), with [wildcards](#using-wildcards-in-your-request-mapping) or using [regular expresisons](#using-regular-expressions-in-your-request-mapping).
-[path](#mapping-the-request-on-the-controller) | String[] | N | Tells geeMVC for which URI/path this request handler is responsible. Must contain one or more mapped paths when other elements have also been set. Paths can be specified as [plain text](#mapping-the-request-on-the-controller), with [wildcards](#using-wildcards-in-your-request-mapping) or using [regular expresisons](#using-regular-expressions-in-your-request-mapping).
+[value](#mapping-the-request-on-the-controller) | String | N | Tells geeMVC for which URI/path this request handler is responsible. Must not be empty when no other element, specifically the path, has been set. Paths can be specified as [plain text](#mapping-the-request-on-the-controller), with [wildcards](#using-wildcards-in-your-request-mapping) or using [regular expresisons](#using-regular-expressions-in-your-request-mapping).
+[path](#mapping-the-request-on-the-controller) | String | N | Tells geeMVC for which URI/path this request handler is responsible. Must not be empty when other elements have also been set. Paths can be specified as [plain text](#mapping-the-request-on-the-controller), with [wildcards](#using-wildcards-in-your-request-mapping) or using [regular expresisons](#using-regular-expressions-in-your-request-mapping).
 name | String | N | Specifies a unique name that identifies the request handler. The name may then be used in the form tag instead of an action-path.
 ignore | String[] | N | Indicates one or more paths where this handler should be ignored.
 [method](#specifying-the-http-method) | String[] | N | Defines one or more HTTP methods that the request handler supports.
@@ -393,6 +393,8 @@ geeMVC offers two ways for you to deal with validation errors:
 If you specify the _Bindings_ or the _Errors_ object in your method signature geeMVC will automatically bind these for you to use.
 
 ```java
+import static com.geemvc.Results.*;
+
 @Controller
 @Request("/contact")
 public class ContactController {
@@ -413,7 +415,7 @@ public class ContactController {
     @Request(path = "process-form-with-bindings")
     public String processFormWithBindings(Bindings bindings) {
         if (bindings.hasErrors()) {
-            return Views.forward("/forms/form-page")
+            return view("/forms/form-page")
                     .bind(bindings.typedValues());
         } else {
             return "/forms/success-page";
@@ -424,7 +426,7 @@ public class ContactController {
     @Request(path = "process-form-with-errors")
     public String processFormWithErrors(Errors errors) {
         if (!errors.isEmpty()) {
-            return Views.forward("/forms/form-page");
+            return view("/forms/form-page");
         } else {
             return "/forms/success-page";
         }
