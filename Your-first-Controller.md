@@ -19,7 +19,7 @@ public class HelloWorld {
 	
 	@Request("/hello/world")
 	public String sayHello() {
-		return "forward: hello-world";
+		return "view: hello-world";
 	}
 }
 ```
@@ -32,7 +32,7 @@ We have simply created a new java class, annotated it with _@Controller_ and imp
 
 In this example our method-handler is returning a string, which tells geeMVC two things:
 
-1. Please "forward" the request to my view.
+1. Please forward the request to my view.
 2. Please take the user to my JSP page "hello-world.jsp" (more on that in the next section).
 
 ***
