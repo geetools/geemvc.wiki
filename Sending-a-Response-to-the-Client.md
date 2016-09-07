@@ -14,7 +14,7 @@ geeMVC provides two ways for forwarding to a view.
 Forward Type | Description | Example
 --- | --- | ---
 java.lang.String | Simple forward String when there is no need to bind a parameter. | return "forward: account/view";
-com.geemvc.view.bean.View | The View bean is used when you need to bind objects to the view. | return Views.forward("account/view")     .bind("account", account);
+com.geemvc.view.bean.Result | The View bean is used when you need to bind objects to the view. | return Results.view("account/view")     .bind("account", account);
 
 We'll continue with the account example and add another two methods to demonstrate forwarding to a view.
 
@@ -29,7 +29,7 @@ We'll continue with the account example and add another two methods to demonstra
 #####Binding Objects to your View
 ```java
     @Request("/view/{id}")
-    public View viewAccount(@PathParam Long id) {
+    public Result viewAccount(@PathParam Long id) {
         AccountBean account = null;
 
         // If an id exists we'll pretend to get an account object from the database.
@@ -42,8 +42,8 @@ We'll continue with the account example and add another two methods to demonstra
         }
 
         // Finally we'll bind the account object to the view.
-        return Views.forward("account/view")
-                .bind("account", account);
+        // View method from statically imported Results object (import static com.geemvc.Results.*;).
+        return view("account/view").bind("account", account);
     }
 ```
 
@@ -106,7 +106,7 @@ Redirecting to another URI or request handler works in a similar fashion to _for
 Redirect Type | Description | Example
 --- | --- | ---
 java.lang.String | Simple redirect String when there is no need to bind a parameter. | return "redirect: /accounts/view";
-com.geemvc.view.bean.View | The View bean is used when you need to flash-bind objects to the (redirect) view, thereby ensuring their existence on the redirected page. | return Views.redirect("/accounts/view")     .flash("account", account);
+com.geemvc.view.bean.Result | The Result bean is used when you need to flash-bind objects to the (redirect) result, thereby ensuring their existence on the redirected page. | return Results.redirect("/accounts/view")     .flash("account", account);
 
 In the following example we will simply redirect to another request handler. As we are not doing anything special here a redirect _String_ is sufficient at this point. Add the following handler method to your _AccountController_ to see it in action.
 
@@ -122,7 +122,7 @@ Sometimes you need to redirect to another page without losing the view data alon
 
 ```java
     @Request("/redirect-and-flash-account/{id}")
-    public View redirectAndFlashAccount(@PathParam Long id) {
+    public Result redirectAndFlashAccount(@PathParam Long id) {
         AccountBean account = null;
 
         // If an id exists we'll pretend to get an account object from the database.
@@ -135,8 +135,8 @@ Sometimes you need to redirect to another page without losing the view data alon
         }
 
         // Finally we'll flash-bind the account object to the redirect view.
-        return Views.redirect("/accounts/view-flashed-account")
-                .flash("account", account);
+        // Redirect method from statically imported Results object (import static com.geemvc.Results.*;).
+        return redirect("/accounts/view-flashed-account").flash("account", account);
     }
 
     @Request("/view-flashed-account")
@@ -153,7 +153,7 @@ Whether you are working with extensive JavaScript frameworks or making simple AJ
 
 ```java
     @Request(path = "/api/{id}", produces = "application/json")
-    public AccountBean accounrAsJson(@PathParam Long id) {
+    public AccountBean accountAsJson(@PathParam Long id) {
         AccountBean account = null;
 
         // If an id exists we'll pretend to get an account object from the database.
@@ -188,16 +188,18 @@ On occasions you will need to dynamically load files and stream them to the clie
 
 ```java
     @Request(path = "/view-file", produces = MediaType.WILDCARD)
-    public View viewFile(@Param("name") String relativeFilePath, ServletContext servletContext) {
+    public Result viewFile(@Param("name") String relativeFilePath, ServletContext servletContext) {
         // Load the file from the system in the form of an InputStream.
         InputStream is = servletContext.getResourceAsStream("/media/" + relativeFilePath);
 
         if (is != null)
-            return Views.stream(mimeType(relativeFilePath), is);
+            // Stream method from statically imported Results object (import static com.geemvc.Results.*;).
+            return stream(mimeType(relativeFilePath), is);
 
         // If the file cannot be found we simply return a 404 status code.
         else
-            return Views.status(HttpServletResponse.SC_NOT_FOUND, relativeFilePath);
+            // Status method from statically imported Results object (import static com.geemvc.Results.*;).
+            return status(HttpServletResponse.SC_NOT_FOUND, relativeFilePath);
     }
 
     /**
