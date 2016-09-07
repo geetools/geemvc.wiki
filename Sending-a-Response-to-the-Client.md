@@ -42,7 +42,7 @@ We'll continue with the account example and add another two methods to demonstra
         }
 
         // Finally we'll bind the account object to the view.
-        // View method from statically imported Results object (import static com.geemvc.Results.*;).
+        // View method from statically imported Results object (import static com.geemvc.Results.*).
         return view("account/view").bind("account", account);
     }
 ```
@@ -135,7 +135,7 @@ Sometimes you need to redirect to another page without losing the view data alon
         }
 
         // Finally we'll flash-bind the account object to the redirect view.
-        // Redirect method from statically imported Results object (import static com.geemvc.Results.*;).
+        // Redirect method from statically imported Results object (import static com.geemvc.Results.*).
         return redirect("/accounts/view-flashed-account").flash("account", account);
     }
 
@@ -193,12 +193,12 @@ On occasions you will need to dynamically load files and stream them to the clie
         InputStream is = servletContext.getResourceAsStream("/media/" + relativeFilePath);
 
         if (is != null)
-            // Stream method from statically imported Results object (import static com.geemvc.Results.*;).
+            // Stream method from statically imported Results object (import static com.geemvc.Results.*).
             return stream(mimeType(relativeFilePath), is);
 
         // If the file cannot be found we simply return a 404 status code.
         else
-            // Status method from statically imported Results object (import static com.geemvc.Results.*;).
+            // Status method from statically imported Results object (import static com.geemvc.Results.*).
             return status(HttpServletResponse.SC_NOT_FOUND, relativeFilePath);
     }
 
