@@ -4,7 +4,7 @@ If you are an experienced Java webapp developer and just want to quickly paste t
 <dependency>
     <groupId>com.geetools.geemvc</groupId>
     <artifactId>geemvc</artifactId>
-    <version>0.9.1-rc8</version>
+    <version>0.9.1-rc9</version>
 </dependency>
 ```
 
