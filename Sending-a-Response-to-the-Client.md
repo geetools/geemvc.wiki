@@ -13,8 +13,8 @@ geeMVC provides two ways for forwarding to a view.
 
 Forward Type | Description | Example
 --- | --- | ---
-java.lang.String | Simple forward String when there is no need to bind a parameter. | return "forward: account/view";
-com.geemvc.view.bean.Result | The View bean is used when you need to bind objects to the view. | return Results.view("account/view")     .bind("account", account);
+java.lang.String | Simple view String when there is no need to bind a parameter. | return "view: account/view";
+com.geemvc.view.bean.Result | The Result bean is used when you need to bind objects to the view. | return Results.view("account/view")     .bind("account", account);
 
 We'll continue with the account example and add another two methods to demonstrate forwarding to a view.
 
@@ -22,7 +22,7 @@ We'll continue with the account example and add another two methods to demonstra
 ```java
     @Request("/view/without-binding")
     public String viewAccountWithoutBinding() {
-        return "forward: account/view";
+        return "view: account/view";
     }
 ```
 
@@ -63,7 +63,7 @@ Although we previously mentioned that the _View_ Object lets you bind parameters
         // Manually add account bean to ServletRequest object.
         request.setAttribute("account", account);
         
-        return "forward: account/view";
+        return "view: account/view";
     }
 ```
 
@@ -143,7 +143,7 @@ Sometimes you need to redirect to another page without losing the view data alon
     public String viewFlashedAccount() {
         // The flash-variables have already been recovered automatically
         // by geeMVC, so we'll just forward to the view here.
-        return "forward: account/view";
+        return "view: account/view";
     }
 ```
 **&#x2912;** [Back to the top](#view-options)
