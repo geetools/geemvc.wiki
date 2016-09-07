@@ -192,7 +192,7 @@ public class CustomerController {
             errors.add("Login incorrect! Please try again.");
 
             // Forward back to the login-form.
-            return "forward: /customers/login-form";
+            return "view: /customers/login-form";
         }
     }
 ```
@@ -246,12 +246,12 @@ public class HelloWorld {
                 errors.add("form.temperature", "Sorry, too hot!");
 
             // Forward back to JSP or template.
-            return "forward: /some/form/page";
+            return "view: /some/form/page";
         } else {
             // Add notice and redirect to success page.
             notices.add("Well done, there are no errors!");
 
-            return "forward: /some/success/page";
+            return "view: /some/success/page";
         }
     }
 }
