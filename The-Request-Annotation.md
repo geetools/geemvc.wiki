@@ -222,8 +222,8 @@ public class ProductController {
         return "view";
     }
 
-    // Groovy matching.
-    @Request(path = "view", headers = "groovy: (version as int) >= 2")
+    // Groovy matching (default scripting language).
+    @Request(path = "view", headers = "(version as int) >= 2")
     public String view() {
         return "view";
     }
@@ -258,8 +258,8 @@ public class ProductController {
         return "view";
     }
 
-    // Groovy matching.
-    @Request(path = "view", cookies = "groovy: (version as int) >= 2")
+    // Groovy matching (default scripting language).
+    @Request(path = "view", cookies = "(version as int) >= 2")
     public String view() {
         return "view";
     }
@@ -281,46 +281,55 @@ The "handles" element lets you completely freely define whether the handler meth
 @Controller
 @Request("/controller12")
 public class TestController12 {
+    // JavaScript:
     @Request(handles = "js: 1 == 0 || ( /handler[a]+/igm.test( Java.from( req.cookies ).filter( function(c) c.name == 'cookieOne' )[0].value ) )")
     public void handler12a() {
 
     }
 
-    @Request(handles = "groovy: 1 == 0 || ( req.cookies.findAll({ c -> c.name == 'cookieOne' })[0].value ==~ /(?im)handler[b]+/ )")
+    // Groovy (default scripting language):
+    @Request(handles = "1 == 0 || ( req.cookies.findAll({ c -> c.name == 'cookieOne' })[0].value ==~ /(?im)handler[b]+/ )")
     public void handler12b() {
 
     }
 
+    // MVEL:
     @Request(handles = "mvel: 1 == 0 || (($ in Arrays.asList(req.cookies) if $.name == 'cookieOne')[0].value ~= '(?im)handler[c]+')")
     public void handler12c() {
 
     }
 
+    // JavaScript:
     @Request(handles = "js: 1 == 0 || (/handler[d]+/igm.test(req.parameterMap['paramOne'][0]))")
     public void handler12d() {
 
     }
 
-    @Request(handles = "groovy: 1 == 0 || (req.parameterMap['paramOne'][0] ==~ /(?im)handler[e]+/)")
+    // Groovy (default scripting language):
+    @Request(handles = "1 == 0 || (req.parameterMap['paramOne'][0] ==~ /(?im)handler[e]+/)")
     public void handler12e() {
 
     }
 
+    // MVEL:
     @Request(handles = "mvel: 1 == 0 || (req.parameterMap['paramOne'][0] ~= '(?im)handler[f]+')")
     public void handler12f() {
 
     }
 
+    // JavaScript:
     @Request(handles = "js: 1 == 0 || (/handler[g]+/igm.test(req.getHeader('headerOne')))")
     public void handler12g() {
 
     }
 
-    @Request(handles = "groovy: 1 == 0 || (req.getHeader('headerOne') ==~ /(?im)handler[h]+/)")
+    // Groovy (default scripting language):
+    @Request(handles = "1 == 0 || (req.getHeader('headerOne') ==~ /(?im)handler[h]+/)")
     public void handler12h() {
 
     }
 
+    // MVEL:
     @Request(handles = "mvel: 1 == 0 || (req.getHeader('headerOne') ~= '(?im)handler[i]+')")
     public void handler12i() {
 
@@ -399,16 +408,16 @@ import static com.geemvc.Results.*;
 @Request("/contact")
 public class ContactController {
 
-    // Maps to /contact/view-form
+    // Maps to /contact/view-form.
     @Request(path = "view-form")
     public String viewForm() {
-        return "/forms/form-page";
+        return "view: forms/form-page";
     }
 
-    // Maps to /contact/process-form
-    @Request(path = "process-form", onError = "/forms/form-page")
+    // Maps to /contact/process-form.
+    @Request(path = "process-form", onError = "forms/form-page")
     public String processForm() {
-        return "/forms/success-page";
+        return "view: forms/success-page";
     }
 
     // Maps to /contact/process-form-with-bindings
@@ -416,10 +425,10 @@ public class ContactController {
     public String processFormWithBindings(Bindings bindings) {
         if (bindings.hasErrors()) {
             // Forward to view using the statically imported Results object.
-            return view("/forms/form-page")
+            return view("forms/form-page")
                     .bind(bindings.typedValues());
         } else {
-            return "/forms/success-page";
+            return "view: forms/success-page";
         }
     }
 
@@ -428,9 +437,9 @@ public class ContactController {
     public String processFormWithErrors(Errors errors) {
         if (!errors.isEmpty()) {
             // Forward to view using the statically imported Results object.
-            return view("/forms/form-page");
+            return view("forms/form-page");
         } else {
-            return "/forms/success-page";
+            return "view: forms/success-page";
         }
     }
 }
