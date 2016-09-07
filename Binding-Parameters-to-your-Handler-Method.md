@@ -33,8 +33,7 @@ public class ProductController {
 
         // Forward to the view page and make the product 
         // object available to the JSP or template.
-        return view("product/view")
-            .bind("product", product);
+        return view("product/view").bind("product", product);
     }
 
     // Maps to /products/another-view/12345.
@@ -45,8 +44,7 @@ public class ProductController {
         // Fetch the product from some service or repository.
         Product product = products.havingId(anotherId);
 
-        return view("product/view")
-            .bind("product", product);
+        return view("product/view").bind("product", product);
     }
 }
 ```
@@ -73,8 +71,7 @@ public class ProductController {
 
         // Forward to the view page and make the product 
         // object available to the JSP or template.
-        return view("product/view")
-            .bind("product", product);
+        return view("product/view").bind("product", product);
     }
 }
 ```
@@ -100,8 +97,7 @@ public class ProductController {
 
         // Forward to the list page and make the product 
         // objects available to the JSP or template.
-        return view("product/list")
-            .bind("products", products);
+        return view("product/list").bind("products", products);
     }
 }
 ```
@@ -176,8 +172,7 @@ public class CustomerController {
         } else {
             // Forward to the account page and make the customer
             // objects available to the JSP or template.
-            return view("customer/account") // /WEB-INF/jsp/pages/customer/account.jsp
-                    .bind("customer", customer);
+            return view("customer/account").bind("customer", customer); // /WEB-INF/jsp/pages/customer/account.jsp
         }
     }
 
