@@ -41,7 +41,7 @@ public class AccountController {
 
     @Request("form")
     public String showForm() {
-        return "forward: account/form";
+        return "view: account/form";
     }
 
     @Request(path = "add", onError = "account/form")
@@ -49,7 +49,7 @@ public class AccountController {
 
         // Form bean is processed and saved to database ...
 
-        return "forward: account/success";
+        return "view: account/success";
     }
 
     // Here we set the @Check validation rule on the method handler level.
@@ -60,7 +60,7 @@ public class AccountController {
 
         // Account bean is processed and saved to database ...
 
-        return "forward: account/success";
+        return "view: account/success";
     }
 }
 ```
@@ -232,7 +232,7 @@ When you are using form beans it makes sense to add your validation rules direct
 
         // Form bean is processed and saved to database ...
 
-        return "forward: account/success";
+        return "view: account/success";
     }
 ```
 
@@ -332,7 +332,7 @@ public class AccountValidator implements Validator {
         }
 
         // If errors were found we return the user back to the form page.
-        return e.isEmpty() ? null : "forward: account/update-form";
+        return e.isEmpty() ? null : "view: account/update-form";
     }
 }
 ```
