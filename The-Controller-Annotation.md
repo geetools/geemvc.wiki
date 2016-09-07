@@ -13,7 +13,7 @@ public class HelloWorld {
 	
 	@Request("/hello/world")
 	public String sayHello() {
-		return "forward: hello-world";
+		return "view: hello-world";
 	}
 }
 ```
