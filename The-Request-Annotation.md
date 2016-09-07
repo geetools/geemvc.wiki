@@ -415,6 +415,7 @@ public class ContactController {
     @Request(path = "process-form-with-bindings")
     public String processFormWithBindings(Bindings bindings) {
         if (bindings.hasErrors()) {
+            // Forward to view using the statically imported Results object.
             return view("/forms/form-page")
                     .bind(bindings.typedValues());
         } else {
@@ -426,6 +427,7 @@ public class ContactController {
     @Request(path = "process-form-with-errors")
     public String processFormWithErrors(Errors errors) {
         if (!errors.isEmpty()) {
+            // Forward to view using the statically imported Results object.
             return view("/forms/form-page");
         } else {
             return "/forms/success-page";
