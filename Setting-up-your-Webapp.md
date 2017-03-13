@@ -1,12 +1,12 @@
 For the purpose of this wiki we will be setting up a simple hello-world project and then adding new bits and pieces in subsequent sections. By the end of the tutorial we should have a small, simple CRUD application and hopefully you will have learnt how easy it is to use geeMVC.
 
-> If you have not set up the JDK or Maven yet, please follow the instructions on the [prerequisites](https://github.com/commerceboard/geemvc/wiki/Prerequisites) page before starting with this guide.
+> If you have not set up the JDK or Maven yet, please follow the instructions on the [prerequisites](https://github.com/geetools/geeMVC-Java-MVC-Framework/wiki/Prerequisites) page before starting with this guide.
 
 A good standard way to set up a web-application is to use Maven for building, packaging and resolving dependencies. We will therefore start by creating a simple, typical Maven directory structure.
 
-![Basic Maven webapp directory structure](https://raw.githubusercontent.com/commerceboard/geemvc/master/extras/wiki/img/webapp_directory_structure.PNG)
+![Basic Maven webapp directory structure](https://github.com/geetools/geeMVC-Java-MVC-Framework/master/extras/wiki/img/webapp_directory_structure.PNG)
 
-In order to have a more simplistic view of the directory structure we created a normal none-java project here. Before moving on, if you are using eclipse and did the same, it is highly recommended to [convert the project into a Maven-Java one](https://github.com/commerceboard/geemvc/wiki/Converting-your-Project-into-a-Maven-Project).
+In order to have a more simplistic view of the directory structure we created a normal none-java project here. Before moving on, if you are using eclipse and did the same, it is highly recommended to [convert the project into a Maven-Java one](https://github.com/geetools/geeMVC-Java-MVC-Framework/wiki/Converting-your-Project-into-a-Maven-Project).
 
 Below you will find the 2 only files currently existing in the project. Just copy&paste them for now and add them to the locations shown in the screenshot above.
 
@@ -141,5 +141,5 @@ _**web.xml**_:
 
 ***
 
-Now that we have successfully created our project directory structure, lets move on to [creating our first controller](https://github.com/commerceboard/geemvc/wiki/Your-first-Controller).
+Now that we have successfully created our project directory structure, lets move on to [creating our first controller](https://github.com/geetools/geeMVC-Java-MVC-Framework/wiki/Your-first-Controller).
 
