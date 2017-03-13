@@ -4,7 +4,7 @@ For the purpose of this wiki we will be setting up a simple hello-world project 
 
 A good standard way to set up a web-application is to use Maven for building, packaging and resolving dependencies. We will therefore start by creating a simple, typical Maven directory structure.
 
-![Basic Maven webapp directory structure]https://github.com/geetools/geeMVC-Java-MVC-Framework/blob/master/extras/wiki/img/webapp_directory_structure.PNG)
+![Basic Maven webapp directory structure](https://github.com/geetools/geeMVC-Java-MVC-Framework/blob/master/extras/wiki/img/webapp_directory_structure.PNG)
 
 In order to have a more simplistic view of the directory structure we created a normal none-java project here. Before moving on, if you are using eclipse and did the same, it is highly recommended to [convert the project into a Maven-Java one](https://github.com/geetools/geeMVC-Java-MVC-Framework/wiki/Converting-your-Project-into-a-Maven-Project).
 
