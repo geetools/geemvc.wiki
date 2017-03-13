@@ -17,4 +17,4 @@ You do not need anything else at this point as Maven will be downloading all the
 
 ***
 
-Eager to get started? Then jump straight to our [Getting-Started](https://github.com/commerceboard/geemvc/wiki/Getting-Started) guide.
+Eager to get started? Then jump straight to our [Getting-Started](https://github.com/geetools/geeMVC-Java-MVC-Framework/wiki/Getting-Started) guide.
