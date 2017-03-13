@@ -52,6 +52,6 @@ Then register the geeMVC servlet as follows:
 	</servlet-mapping>
 ```
 
-Although not recommended, there is of course nothing to stop you from just downloading the [latest release](https://github.com/commerceboard/geemvc/releases/latest) and copying it manually into your WEB-INF/lib directory.
+Although not recommended, there is of course nothing to stop you from just downloading the [latest release](https://github.com/geetools/geeMVC-Java-MVC-Framework/releases/latest) and copying it manually into your WEB-INF/lib directory.
 
-It is highly recommended however to follow our simple [step by step guide](https://github.com/commerceboard/geemvc/wiki/Setting-up-your-Webapp) - you should be able to open up the first page in your browser within 10 minutes.
+It is highly recommended however to follow our simple [step by step guide](https://github.com/geetools/geeMVC-Java-MVC-Framework/wiki/Setting-up-your-Webapp) - you should be able to open up the first page in your browser within 10 minutes.
