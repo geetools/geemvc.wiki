@@ -222,7 +222,7 @@ If you add the missing id parameter to the URI (```http://localhost:8080/account
 
 **&#x2912;** [Back to the top](#validation-methods)
 
-####Using validation annotations directly on bean properties.
+#### Using validation annotations directly on bean properties.
 When you are using form beans it makes sense to add your validation rules directly on the fields or properties. In this section we will improve our form bean by adding some validation rules. In the following example we will begin by extending our _createAccount()_ handler method. If we want geeMVC to ensure the validity of our bean, we must tell it to do so with the @Valid annotation. 
 
 ```java
