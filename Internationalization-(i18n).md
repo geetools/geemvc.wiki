@@ -23,7 +23,7 @@ geeMVC will attempt to find the translated text in a specific order, starting wi
 
 > To ensure that there is always a text message available, it is advisable to have a default resource bundle to fallback to. So if the default language is English, then the filename would be &raquo;messages.properties&laquo; and not &raquo;messages_en.properties&laquo;. Any additional language files would of course contain the locale information.
 
-####Retrieving and Displaying i18n Messages
+#### Retrieving and Displaying i18n Messages
 
 There are two recommended ways of getting messages from resource bundles, depending on where you need them. 
 
@@ -32,7 +32,7 @@ Context | Method | Example
 JSP or template | [Taglib](#taglib) | &lt;h:message key="welcome.message" p1="Tom" /&gt;
 Controller | [Messages object](#messages-object) | messages.getString("welcome.message", "Tom");
 
-#####Taglib
+##### Taglib
 The taglib is fairly straightforward if you have worked with the technology before. The possible parameters are:
 
 Attribute Name | Type | Mand. | Description | Example
@@ -43,7 +43,7 @@ lang | String | N | The language in which the message should be displayed in. Ca
 country | String | N | See "lang". | country="US"
 p[NUMBER] | Object | N | Enables you to pass any number of parameters. Just add the index number to the p (parameter) keyword. The index starts at 1. | p1="Tom" p2="Smith"
 
-#####Example JSP Page
+##### Example JSP Page
 ```JSP
 <!-- /WEB-INF/jsp/pages/account/update-success.jsp -->
 
@@ -54,7 +54,7 @@ p[NUMBER] | Object | N | Enables you to pass any number of parameters. Just add 
 <p><h:message key="account.success.message" p1="${account.forename}" p2="${account.surname}" /></p>
 ```
 
-#####Messages Object
+##### Messages Object
 Sometimes you need to access the resource bundles from within your controller. You can do this by injecting the _Messages_ object as follows:
 
 ```Java
