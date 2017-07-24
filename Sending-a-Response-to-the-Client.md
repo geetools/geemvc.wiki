@@ -8,7 +8,7 @@ Once your request handler has done all the work, you will want to send a respons
 
 geeMVC can deal with all these scenarios for you. When forwarding to a JSP page or template you will often want to bind parameters beforehand to use therein. Alternatively, when redirecting to another page, you may want to pass parameters to it. Ensuring that objects survive a redirect can be tedious or even a challenge in some cases. geeMVC relieves you from the burden of creating unnecessary boiler-plate code to handle this by making use of flash-variables. Flash variables are added to the HTTP session shortly before the redirection takes place and then recovered prior to calling the next request handler. The _flashed_ variables are now ready for use in the current view.
 
-####Forwarding to a JSP page or template
+#### Forwarding to a JSP page or template
 geeMVC provides two ways for forwarding to a view.
 
 Forward Type | Description | Example
@@ -18,7 +18,7 @@ com.geemvc.view.bean.Result | The Result bean is used when you need to bind obje
 
 We'll continue with the account example and add another two methods to demonstrate forwarding to a view.
 
-#####Using a Forward String
+##### Using a Forward String
 ```java
     @Request("/view/without-binding")
     public String viewAccountWithoutBinding() {
@@ -26,7 +26,7 @@ We'll continue with the account example and add another two methods to demonstra
     }
 ```
 
-#####Binding Objects to your View
+##### Binding Objects to your View
 ```java
     @Request("/view/{id}")
     public Result viewAccount(@PathParam Long id) {
@@ -49,7 +49,7 @@ We'll continue with the account example and add another two methods to demonstra
 
 Although we previously mentioned that the _View_ Object lets you bind parameters and the String does not, there is also a way of binding parameters when returning a String, as you can see in the following example:
 
-#####Using a Forward String and Binding Parameters
+##### Using a Forward String and Binding Parameters
 ```java
     @Request("/view/with-request-binding")
     public String viewAccountUsingRequestBinding(ServletRequest request) {
@@ -100,7 +100,7 @@ We have already created the view in a previous section, but we'll make a note of
 ```
 **&#x2912;** [Back to the top](#view-options)
 
-#####Redirecting to Another Request Handler
+##### Redirecting to Another Request Handler
 Redirecting to another URI or request handler works in a similar fashion to _forwarding_ as we saw above. Depending on whether you just want to do a simple redirect or pass parameters to the next page, geeMVC offers the following possibilities:
 
 Redirect Type | Description | Example
@@ -117,7 +117,7 @@ In the following example we will simply redirect to another request handler. As 
     }
 ```
 
-#####Flashing Variables Before Redirecting to Another Request Handler
+##### Flashing Variables Before Redirecting to Another Request Handler
 Sometimes you need to redirect to another page without losing the view data along the way. To achieve this we will use flash-variables. In contrast to the previous example we will now swap the processing order, i.e. we will _first_ get the account bean and then redirect to a view only request handler, not forgetting to flash the bean beforehand. Try the following example by adding the two new methods to your _AccountController_.
 
 ```java
@@ -148,7 +148,7 @@ Sometimes you need to redirect to another page without losing the view data alon
 ```
 **&#x2912;** [Back to the top](#view-options)
 
-####Automatically Converting Objects to a Particular Media Type, such as JSON
+#### Automatically Converting Objects to a Particular Media Type, such as JSON
 Whether you are working with extensive JavaScript frameworks or making simple AJAX calls, sometimes you need to get your data in a specific format - in this case most likely in JSON. Thanks to the JAX-RS functionality, streaming your data directly in a specific format to the client is very easy. Simply return the object in your request handler and let geeMVC know which format or media type it supports. Again we'll use the AccountController to demonstrate a simple example.
 
 ```java
@@ -183,7 +183,7 @@ In this example we used a Chrome plugin, which looks like the following after th
 
 **&#x2912;** [Back to the top](#view-options)
 
-####Streaming Images and Files to the Client.
+#### Streaming Images and Files to the Client.
 On occasions you will need to dynamically load files and stream them to the client. Again geeMVC makes this very easy to do. In the following example we will be streaming a text file and an image to the browser. Although this has little to do with the _AccountController_, we have added the handler methods here anyway to keep things simple. Take a look at the following code:
 
 ```java
