@@ -2,7 +2,7 @@ In the [previous section](https://github.com/commerceboard/geemvc/wiki/Mapping-R
 
 The following parameters come out of the box, although it is easily possible to define your own parameter annotations:
 
-#####Parameter Annotations
+##### Parameter Annotations
 Parameter Annotation | Description
 --- | ---
 [@PathParam](#pathparam-annotation) | Makes a path parameter available to the handler method.
@@ -12,7 +12,7 @@ Parameter Annotation | Description
 [@Header](#header-annotation) | Makes a header value available to the handler method.
 [@Context](#context-annotation) | Makes a context object available to the handler method.
 
-#####@PathParam Annotation
+##### @PathParam Annotation
 
 Sometimes paths themselves can contain useful information, like the id of an object that we want to retrieve. In the following example we have included the id _12345_ in our path, which could be our productId. With the @PathParam we can now retrieve this id and make our service call to the backend to fetch the requested object.
 
@@ -50,7 +50,7 @@ public class ProductController {
 ```
 **&#x2912;** [Back to the top](#parameter-annotations)
 
-#####@PathParam with Regular Expressions
+##### @PathParam with Regular Expressions
 
 When a static parameter mapping is not sufficient you can add more flexibility with regular expressions. Check the following example to see how. The parameter here is made up of two parts. The left part is the name of the parameter and on the right we have the actual regular expression.
 
@@ -77,7 +77,7 @@ public class ProductController {
 ```
 **&#x2912;** [Back to the top](#parameter-annotations)
 
-#####@Param Annotation for Retrieving Query String Parameters
+##### @Param Annotation for Retrieving Query String Parameters
 
 Quite often you will be dealing with query string parameters, e.g. /my-uri/**?my-param=someValue&another-param=anotherValue**. geeMVC also makes it very easy to retrieve these. Simply use @Param instead of @PathParam and specify the name of the parameter that you want.
 
@@ -103,7 +103,7 @@ public class ProductController {
 ```
 **&#x2912;** [Back to the top](#parameter-annotations)
 
-#####@Cookie Annotation
+##### @Cookie Annotation
 
 Retrieving cookie values is just as trivial. All you need is the @Cookie annotation. Setting cookies is also very straightforward, but requires some extra code. First you will need to add the _HttpServletResponse_ object to your method-signature, which geeMVC will then automatically inject for you. You can then use the _HttpServletResponse_ object for setting your cookie.
 
@@ -152,7 +152,7 @@ public class ProductController {
 ```
 **&#x2912;** [Back to the top](#parameter-annotations)
 
-#####@Session Annotation
+##### @Session Annotation
 
 If you need to retrieve objects out of the current HTTP session, just do the same as above, but this time use the @Session annotation. In order to add objects to the session, you need to add the _HttpSession_ object to your method signature and geeMVC will automatically inject it for you. Then set your values as shown in the example below:
 
@@ -198,7 +198,7 @@ public class CustomerController {
 ```
 **&#x2912;** [Back to the top](#parameter-annotations)
 
-#####@Header Annotation
+##### @Header Annotation
 
 The _@Header_ annotation allows you to pass header values to your handler method. See below for a simple example:
 
@@ -214,7 +214,7 @@ public class HelloWorld {
 ```
 **&#x2912;** [Back to the top](#parameter-annotations)
 
-#####@Context Annotation
+##### @Context Annotation
 
 The _@Context_ annotation allows you to pass context values, such as _HttpServletRequest_, _HttpServletResponse_ etc., to your handler method. The following objects will be injected automatically when you use _@Context_, although geeMVC will also inject them without the annotation.
 
