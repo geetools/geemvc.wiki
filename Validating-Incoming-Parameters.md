@@ -1,17 +1,17 @@
 We have seen how easy it is to bind parameters to our handler method. On numerous occasions you will want to ensure that  incoming parameters are valid. geeMVC offers various possibilities for validating your data. These include:
 
-###Validation Methods
+### Validation Methods
 
 1. [Using the @Check annotation in your request handler.](#using-the-check-annotation-in-your-request-handler)
 2. [Using validation annotations directly on request handler parameters.](#using-validation-annotations-directly-on-request-handler-parameters)
 3. [Using validation annotations directly on bean properties.](#using-validation-annotations-directly-on-bean-properties)
 4. [Using a custom validator to check bean.](#using-a-custom-validator-to-check-bean)
 
-####Using the @Check annotation in your request handler.
+#### Using the @Check annotation in your request handler.
 
 Incoming request data can be validated by annotating the request handler method using the _@Check_ annotation. _@Check_ provides the following elements:
 
-#####@Check
+##### @Check
 |Element|Type|Default|Description|
 |---|---|---|---|
 |param|java.lang.String[]|Empty array|List of parameter names to be validated.|
@@ -132,11 +132,11 @@ The form is still not very pretty but this is easy to change with CSS as the gen
 ```
 **&#x2912;** [Back to the top](#validation-methods)
 
-####Using validation annotations directly on request handler parameters.
+#### Using validation annotations directly on request handler parameters.
 
 In this section you will learn how to validate handler method parameters. Although you can use the _@Check_ annotation here too, a recommended practice is to use the javax.validation.constraints annotations. geeMVC comes with an additional annotation with the name _@Required_ as javax.validation.constraints.NotNull is not very useful when parameters are mostly not null anyway. _@Required_ will check for emptiness, rather than not-null. The following javax.validation.constraints annotations are currently supported by geeMVC:
 
-#####javax.validation.contraints annotations
+##### javax.validation.contraints annotations
 
 Annotation|Description|Example
 ---|---|---
@@ -154,7 +154,7 @@ Annotation|Description|Example
 @Size|Checks that a String, Collection or Map has a minimum and/or maximum length of the specified value.|@Size(min=2, max=30) String forename;
 @Required|Additional annotation that checks for a none-empty value.|@Required String username;
 
-#####Example
+##### Example
 Let's start again by creating a concrete example. First we will add a new handler method to our AccountController:
 
 ```java
@@ -285,13 +285,13 @@ Again, you can check the result by running ```mvn jetty:run``` and then opening 
 
 **&#x2912;** [Back to the top](#validation-methods)
 
-####Using a custom validator to check bean
+#### Using a custom validator to check bean
 
 Sometimes you need more flexibility to cover complex validation rules. geeMVC gives you complete freedom by letting you create custom validators. Let's dive straight into an example.
 
 We will be making a couple of changes to our existing update handler to turn it into a working i18n example. Then we'll create the actual custom validator for our bean. First let's get acquainted with the _@CheckBean_ annotation that we will need.
 
-#####@CheckBean
+##### @CheckBean
 |Element|Type|Default|Description|Example|
 |---|---|---|---|---|
 |value|java.lang.Class|Object.class|The bean type to be validated. Must be set when the type element is empty.|AccountBean.class|
@@ -299,7 +299,7 @@ We will be making a couple of changes to our existing update handler to turn it 
 |on|java.lang.String[]|Empty array|Array of paths to validate|POST /update/{id}, /accounts/update/{id}, /accounts/add|
 |weight|int|0|Defines the importance of the validator. The validator with the highest weight is used if more than one validator is found for the specified type and path.|10|
 
-#####The Validator
+##### The Validator
 Your custom validator must comply with two things:
 
 1. Your custom validator must be annotated with _@CheckBean_.
@@ -339,7 +339,7 @@ public class AccountValidator implements Validator {
 
 As in the previous example, we need to tell geeMVC to validate our bean using the _@Valid_ annotation in the handler method signature. Note that we also need to remove the _@Data_ attribute for now as we have not set up JPA yet, which would lead to geeMVC not being able to find the JPA EntityManager. Below is our new _showUpdateForm()_ request handler and the altered version of our _updateAccount()_.
 
-#####AccountController
+##### AccountController
 
 ```java
     @Request("update-form/{id}")
@@ -365,7 +365,7 @@ As in the previous example, we need to tell geeMVC to validate our bean using th
 
 Next we will need to create our JSP pages so that we have a working example:
 
-#####/WEB-INF/jsp/pages/account/update-form.jsp
+##### /WEB-INF/jsp/pages/account/update-form.jsp
 ```jsp
 <%@ taglib uri="http://geetools.com/jsp/geemvc/form" prefix="f" %>
 <%@ taglib uri="http://geetools.com/jsp/geemvc/html" prefix="h" %>
@@ -383,7 +383,7 @@ Next we will need to create our JSP pages so that we have a working example:
 </f:form>
 ```
 
-#####/WEB-INF/jsp/pages/account/update-success.jsp
+##### /WEB-INF/jsp/pages/account/update-success.jsp
 ```jsp
 <!-- geeMVC taglibs. -->
 <%@ taglib uri="http://geetools.com/jsp/geemvc/html" prefix="h"%>
@@ -437,10 +437,10 @@ account.error.surname.empty=Bitte geben Sie Ihren Nachnamen ein. Er muss mindest
 
 As you can see we have created an English and a German version of our properties file. When you switch the "Accept-Language" header in your browser you should see different text being displayed. We used the Chrome extension [quick language switcher](https://chrome.google.com/webstore/detail/quick-language-switcher/pmjbhfmaphnpbehdanbjphdcniaelfie) here to keep it nice and simple. If you want to try it for yourself, just execute ```mvn clean jetty:run``` and open up ```http://localhost:8080/accounts/update-form/123``` in your browser. You will hopefully see something like this after sending off the form with incorrect data:
 
-#####Accept-Language: en
+##### Accept-Language: en
 ![Page with i18n messages in English](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/account-update-form-en.png)
 
-#####Accept-Language: de
+##### Accept-Language: de
 ![Page with i18n messages in German](https://raw.githubusercontent.com/commerceboard/geeMVC-Java-MVC-Framework/master/extras/wiki/img/account-update-form-de.png)
 
 **&#x2912;** [Back to the top](#validation-methods)
